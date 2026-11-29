@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-11-28",
-  "total": 51,
+  "last_updated": "2026-11-29",
+  "total": 53,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -1439,6 +1439,55 @@
         "适用产品：Qoder CN 与 Qoder CN IDE；JetBrains 插件、CLI、QoderWake、Cloud Agents、移动端与网页版暂不支持。",
         "国际版：公众号推送称 Qoder / Qoder IDE（CN 版与国际版）同步开放同一窗口，国际版细则以其模型列表与实际计费为准。",
         "模型身份暂未公布，官方称将在合适时间公布；活动结束后按届时公示的计费系数收费。"
+      ]
+    },
+    {
+      "name": "商汤 SenseNova Token Plan（公测免费 API）",
+      "vendor": "商汤",
+      "category": "tool",
+      "free_type": "免费层",
+      "quota": "公测期注册免费申请 API Key，6.8 Flash 每 5 小时 1500 次请求；U1.6 Lite 同步限免，OpenAI 兼容，未公布截止日。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://platform.sensenova.ai",
+      "intel_url": "https://www.sensetime.com/hk/news/sensenova-6-8-flash-release-20261103-1421",
+      "signup": "注册 platform.sensenova.ai 账号申请 API Key，公测期免费、无需绑卡；Base URL https://token.sensenova.cn/v1。",
+      "modality": "SenseNova 6.8 Flash（对话/办公/设计生成）· U1.6 Lite（生图，11-26 上架）· OpenAI 兼容接口",
+      "last_verified": "2026-11-29",
+      "update_source": "自动更新 2026-11-29（新增扫描：商汤官网 11-03/11-26 新闻稿确认 Token Plan 公测免费 API）",
+      "detail_slug": "0145jacr",
+      "added": "2026-11-29",
+      "source_urls": [
+        "https://www.sensetime.com/hk/news/sensenova-6-8-flash-release-20261103-1421",
+        "https://www.sensetime.com/hk/news/sensenova-u1-6-open-source-20261126-1007",
+        "https://platform.sensenova.ai"
+      ]
+    },
+    {
+      "name": "Articul8 Bivia（前 1 万名送 10 亿 tokens）",
+      "vendor": "Articul8",
+      "category": "model",
+      "free_type": "注册赠送",
+      "quota": "前 1 万名早期用户注册即送 10 亿 tokens、无需订阅；零输出决策模型，按输入 token 计费，OpenAI 兼容 API。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://articul8.ai/bivia/",
+      "intel_url": "https://articul8.ai/bivia/",
+      "signup": "在 articul8.ai/bivia 点击 Claim yours 注册并获取 API Key，无需订阅、无绑卡要求。",
+      "modality": "Bivia 决策模型（Choice/Boolean/Score 等 9 类决策、7 种模态输入）· 0 输出 tokens · OpenAI 兼容",
+      "last_verified": "2026-11-29",
+      "update_source": "自动更新 2026-11-29（新增扫描：官方页面确认前 1 万名早期用户送 10 亿 tokens、无需订阅）",
+      "detail_slug": "0146gltq",
+      "added": "2026-11-29",
+      "source_urls": [
+        "https://articul8.ai/bivia/",
+        "https://perq.sh/offers/articul8-bivia-launch"
       ]
     }
   ],
