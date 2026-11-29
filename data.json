@@ -2,7 +2,7 @@
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
   "last_updated": "2026-11-28",
-  "total": 52,
+  "total": 51,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -1333,37 +1333,6 @@
       "added": "2026-11-09"
     },
     {
-      "name": "麦块云 · 每日签到送 1 亿 Token（DeepSeek）",
-      "vendor": "四川麦块信息科技有限公司",
-      "category": "tool",
-      "free_type": "每日赠送",
-      "quota": "每日签到得 10 鱼币可兑 1 亿 Token（DeepSeek V4.1 Flash 优先通道），当日 24:00 清零；用尽自动转不限量通道。",
-      "validity": "",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://minekuai.cn",
-      "intel_url": "https://minekuai.cn",
-      "signup": "",
-      "modality": "DeepSeek V4.1 Flash · GLM 系列（麦块本地部署）",
-      "last_verified": "2026-11-10",
-      "update_source": "用户指定 2026-11-10（用户提供控制台「按量额度」截图：签到 10 鱼币兑 1 亿 Token/日，DeepSeek V4.1 Flash 优先通道）",
-      "promo_url": "https://minekuai.cn/r/8HPQ72GD",
-      "promo_net": "麦块云 邀请注册（另送 10 鱼币）",
-      "invite_text": "通过邀请链接注册麦块云，另送 10 鱼币（可兑 1 亿 Token）。",
-      "invite_url": "https://minekuai.cn/r/8HPQ72GD",
-      "invite_code": "8HPQ72GD",
-      "activity_rules": [
-        "每日签到得 10 鱼币，可兑换 1 亿 Token 当日按量额度，当日 24:00 前有效，未用完不结转。",
-        "该额度走 DeepSeek V4.1 Flash 的按量优先通道，不参与不限量通道的高峰排队；额度用尽后自动切换至不限量通道继续调用。",
-        "可在控制台开启「每日自动兑换」，每天首次调用时自动把鱼币兑成当日额度，无需手动操作。",
-        "邀请好友、完成新手任务（实名认证、首次调用等）可获得永久额度，可累计使用。"
-      ],
-      "detail_slug": "0137lekw",
-      "added": "2026-11-10"
-    },
-    {
       "name": "LG EXAONE API Platform（K-EXAONE 2.5）",
       "vendor": "LG AI 研究院（LG AI Research）",
       "category": "model",
@@ -1675,6 +1644,13 @@
       "url": "https://developer.ant-ling.com/",
       "reason": "首发限免已于 2026-11-19 结束：官方定价页自 11-20 起恢复 Ling-3.2-flash 按量计费（输入 2 元、输出 6 元、缓存命中 0.4 元每百万 Token），限时优惠名单中已不含该模型，暂无免费额度；仍想免费调用该模型可看 OpenRouter 的 :free 通道。",
       "detail_slug": "0134gfaz",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "麦块云 · 每日签到送 1 亿 Token（DeepSeek）",
+      "url": "https://minekuai.cn",
+      "reason": "用户实际使用后要求下架并永不上架（2026-11-29）：体验与服务未达预期，不再收录，未获用户明确同意不得重新收录。",
+      "detail_slug": "0137lekw",
       "legacy_detail_paths": []
     }
   ],
