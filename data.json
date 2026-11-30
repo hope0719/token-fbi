@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-11-29",
-  "total": 53,
+  "last_updated": "2026-11-30",
+  "total": 52,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -311,7 +311,7 @@
       "vendor": "",
       "category": "model",
       "free_type": "免费层",
-      "quota": "免费仅剩 embedding/语音识别/OCR/翻译/Kolors 生图（对话类小模型永久免费已于 2026-09 取消）；新用户注册赠约 16 元无门槛代金券（活动至 2026-12-31），可抵扣付费大模型调用。",
+      "quota": "Xing4.1-Preview（285B、17B 激活、1M 上下文）免费调用至 12-15，12-16–12-20 限 2 折；embedding/ASR/OCR/翻译/Kolors 生图免费；新户赠约 16 元券（至 12-31）。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -319,8 +319,8 @@
       "sponsored": false,
       "entry_url": "https://cloud.siliconflow.cn/i/HgdEna2e",
       "intel_url": "https://cloud.siliconflow.cn/i/HgdEna2e",
-      "last_verified": "2026-10-28",
-      "modality": "DeepSeek V4 Pro · GLM-5.3 · Kimi K3 · 千问 3.8 等",
+      "last_verified": "2026-11-30",
+      "modality": "Xing4.1-Preview · DeepSeek V4 Pro · GLM-5.3 · Kimi K3",
       "signup": "",
       "detail_slug": "0013uppn",
       "legacy_detail_paths": [
@@ -331,7 +331,7 @@
         "/intel/item-017-硅基流动-siliconflow/",
         "/intel/item-021-硅基流动-siliconflow/"
       ],
-      "update_source": "自动更新 2026-10-28（巡检：多方信源确认小模型永久免费 2026-09 已取消，仅剩辅助模型免费 + 16 元代金券；纠正原「长期免费小模型」表述）"
+      "update_source": "自动更新 2026-11-30（源 diff：官方公众号上线 Xing4.1-Preview 限免至 12-15）"
     },
     {
       "name": "Agnes AI",
@@ -912,38 +912,6 @@
       "added": "2026-10-09"
     },
     {
-      "name": "智谱 AutoClaw 登录送 Token 福利（GLM-5.3-Flash）",
-      "vendor": "",
-      "category": "event",
-      "free_type": "限时活动",
-      "quota": "11/23–11/29 登录即领 1 亿 Tokens（1 万积分），11-29 23:59 失效，每账号限领一次；上周同期福利已于 11-22 23:59 结束。",
-      "validity": "2026-11-29",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://autoclaw.zhipuai.cn",
-      "intel_url": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-      "signup": "",
-      "modality": "GLM-5.3-Flash · 桌面 Agent",
-      "last_verified": "2026-11-23",
-      "update_source": "自动更新 2026-11-23（巡检：M11W4 于 11-23 00:00 当期生效，100M Tokens=1 万积分、11-29 23:59 失效）",
-      "detail_slug": "0085puck",
-      "added": "2026-10-11",
-      "source_urls": [
-        "https://autoclaw.zhipuai.cn",
-        "https://autoclaw.z.ai/blog/news/Weekly-Perks-M10W3/",
-        "https://autoclaw.zhipuai.cn/blog/news/M11W3/",
-        "https://autoclaw.zhipuai.cn/blog/news/M11W4/"
-      ],
-      "activity_rules": [
-        "本期福利（11 月 23 日 00:00 至 11 月 29 日 23:59，北京时间）登录 AutoClaw 即得 100M Tokens（相当于 10,000 积分），每个账号限领一次，奖励于 11 月 29 日 23:59 失效。",
-        "上一期（11 月 16 日至 11 月 22 日，同为 100M Tokens）已于 11 月 22 日 23:59 结束，每账号限领一次，未领取不再补发。",
-        "更早各期（11 月 9 日至 15 日 5000 万 Tokens 双十一福利、11 月 2 日至 8 日 5000 万、10 月 26 日至 11 月 1 日 1 亿）均已结束。",
-        "另有一项升级礼：升级至 2.2.0 版本、完成旧版数据迁移可领 5000 积分（约 5000 万 tokens），积分发放后 7 天内有效。"
-      ]
-    },
-    {
       "name": "联通云 Coding Plan（免费体验）",
       "vendor": "联通云",
       "category": "tool",
@@ -976,8 +944,8 @@
       "name": "ZCode",
       "vendor": "",
       "category": "tool",
-      "free_type": "免费层",
-      "quota": "注册送 5 天体验（GLM-5.3 300 万 + 200 万/天）；每日 3 亿 GLM-5.3-Flash，19:00 领取、23:00–次日 9:00 用。",
+      "free_type": "注册赠送",
+      "quota": "新户登录领 Start Plan 体验 5 天：GLM-5.4 300 万/日 + GLM-5.3-Flash 500 万/日，期满即失效、非长期；原每晚 3 亿 GLM-5.3-Flash 夜投已于 11-23 停止。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -985,8 +953,8 @@
       "sponsored": false,
       "entry_url": "https://zcode.z.ai/cn",
       "intel_url": "https://zcode.z.ai/cn/docs",
-      "last_verified": "2026-11-25",
-      "modality": "GLM-5.3 · GLM-5.3-Flash",
+      "last_verified": "2026-11-30",
+      "modality": "GLM-5.4 · GLM-5.3-Flash",
       "signup": "新手任务领「夜间蹭蹭卡」：打开邀请链接 https://zcode.z.ai/invite/MWE6YM36 绑定邀请码，登录 ZCode 客户端并发送一条消息，三个任务完成后即可领取 1 亿 GLM-5.3-Flash Token。",
       "activity_rules": [
         "新用户首次使用可享 5 天免费体验：GLM-5.3 300 万 + GLM-5-turbo 200 万 Token/天，5 天后失效（官方文档口径）。",
@@ -997,7 +965,7 @@
         "受邀注册另得被邀方权益：5 天每天 800 万 Token（邀新活动至 11/13，以客户端活动页为准）。",
         "具体额度与发放概率以官方活动页 / 客户端实时显示为准。"
       ],
-      "update_source": "自动更新 2026-11-25（巡检：原情报链接智谱体验卡页已 404，改指官方文档；docs 已整体切换 GLM-5.4，「每日 3 亿」口径未再出现，额度待人工确认）",
+      "update_source": "自动更新 2026-11-30（巡检：官方 docs 改为 5 天 Start Plan，GLM-5.4 300 万/日+GLM-5.3-Flash 500 万/日；每日 3 亿夜投已停）",
       "detail_slug": "0003dfyo",
       "legacy_detail_paths": [
         "/intel/item-002-zcode/",
@@ -1700,6 +1668,13 @@
       "url": "https://minekuai.cn",
       "reason": "用户实际使用后要求下架并永不上架（2026-11-29）：体验与服务未达预期，不再收录，未获用户明确同意不得重新收录。",
       "detail_slug": "0137lekw",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "智谱 AutoClaw 登录送 Token 福利（GLM-5.3-Flash）",
+      "url": "https://autoclaw.zhipuai.cn",
+      "reason": "每周福利 M11W4（11/23–11/29）已于 2026-11-29 23:59 结束；M11W5（11-30 起）至 2026-11-30 09:30 官方博客与资讯页均未发布，本周福利未开档，无有效免费额度，移入已下架，待官方发布后重新收录。",
+      "detail_slug": "0085puck",
       "legacy_detail_paths": []
     }
   ],
