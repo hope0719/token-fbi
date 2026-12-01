@@ -36,6 +36,12 @@ PAID_GROUP_URL = "https://xiaobot.net/p/ainote01?refer=06461113-647f-4f7c-895b-2
 # 联系方式（首页「联系方式」区块 / 「订阅」页 / 刊例页共用同一组，改这里即可全站同步）
 WECHAT_ID = "lmfh2022"          # 免费微信群：加这个微信号，备注「情报」
 CONTACT_MAIL = "1821522570@qq.com"
+
+# 首页用户引文（真实原话，已获授权；换句只改这里，保留用户原话不代改措辞）
+TESTIMONIAL_QUOTE = "就你网站那些，搞一遍哪里用得完？？？？用了网站后，token 根本用不完，通过信息，我还赚了几千。"
+TESTIMONIAL_NAME = "苏小萨"
+TESTIMONIAL_ROLE = "GEO 专家 · 北京"
+TESTIMONIAL_MONTH = "2026 年 12 月"
 SPONSOR_MAIL = CONTACT_MAIL     # 合作赞助咨询邮箱
 
 # ---------- 访问统计（默认关闭：两项都留空时，全站不注入任何统计脚本，站点维持隐私优先） ----------
@@ -501,6 +507,24 @@ retired_html = f'''
   </ul>
 </div></section>'''
 
+# ---------- 用户引文 ----------
+# 全角问号连排会撑出空洞，单独包一层收紧字距（文字本身不改）
+_quote_html = esc(TESTIMONIAL_QUOTE).replace(
+    "？？？？", '<span class="q-bang">？？？？</span>')
+testimonial_html = f'''
+<section class="section" id="voices"><div class="wrap">
+  <h2 class="sec-title">用户怎么说</h2>
+  <div class="quote">
+    <p class="q-text">“{_quote_html}”</p>
+    <p class="q-meta">
+      <span class="q-ava">{esc(TESTIMONIAL_NAME[:1])}</span>
+      <span class="q-name">{esc(TESTIMONIAL_NAME)}</span>
+      <span class="q-dot">·</span>{esc(TESTIMONIAL_ROLE)}
+      <span class="q-dot">·</span>{esc(TESTIMONIAL_MONTH)}
+    </p>
+  </div>
+</div></section>'''
+
 # ---------- 全部资料：完整情报表 ----------
 data_rows = []
 for it in editorial:
@@ -805,6 +829,14 @@ img{max-width:100%}
 .r-why b{display:inline-block;margin-right:7px;font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:2px 7px}
 .r-date{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--text3);white-space:nowrap}
 .contact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote{max-width:820px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-left:3px solid var(--accent-deep);border-radius:var(--r);padding:22px 26px;box-shadow:var(--shadow)}
+.q-text{font-size:16.5px;line-height:1.8;color:var(--text);margin:0 0 14px;letter-spacing:.01em;text-wrap:balance}
+.q-bang{letter-spacing:-.24em;padding-right:.24em}
+.q-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--text2);margin:0}
+.q-ava{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);font-size:12px;font-weight:800;flex:none}
+.q-name{font-weight:800;color:var(--text)}
+.q-dot{color:var(--text3)}
+@media(max-width:600px){.quote{padding:18px 18px}.q-text{font-size:15.5px}}
 .contact-card{display:flex;flex-direction:column;gap:8px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);transition:.18s}
 .contact-card:hover{border-color:var(--accent);transform:translateY(-2px)}
 .ct-tag{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--accent-deep);background:var(--accent-soft);border-radius:7px;padding:3px 10px}
@@ -888,6 +920,8 @@ img{max-width:100%}
   </div>
 </div></section>
 
+{TESTIMONIAL}
+
 <section class="section" id="contact"><div class="wrap">
   <h2 class="sec-title">联系方式</h2>
   <p class="sec-lead" style="text-align:center;max-width:820px;margin:0 auto 22px">想加群交流、提交情报或系统学习，可以直接联系站长：微信 <b>{WECHAT_ID}</b>、邮箱 <b>{CONTACT_MAIL}</b>；付费社群 99 元/年。</p>
@@ -960,6 +994,7 @@ index_html = (TEMPLATE
        .replace("{SPONSOR}", sponsor_html)
        .replace("{WATCHLIST}", watchlist_html)
        .replace("{OFFICIAL}", retired_html)
+       .replace("{TESTIMONIAL}", testimonial_html)
        .replace("{DATA_TABLE}", data_table_html)
        .replace("{N_TOTAL}", str(len(editorial)))
        .replace("{N_MODEL}", str(n_model))
