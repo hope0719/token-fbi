@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "total": 52,
   "items": [
     {
@@ -39,22 +39,22 @@
       "vendor": "",
       "category": "tool",
       "free_type": "限时活动",
-      "quota": "Hy4 flash 限时免费 0.00×（至 11-30，每日发放固定额度、用尽转积分），Hy4 0.29×；新户注册送 2000 积分（至 11-30）；免费档每月 500 积分、签到每日补 100。",
-      "validity": "2026-11-30",
+      "quota": "Hy4 flash 限免延至 12-31（每日分配免费额度、订阅用户更高，用尽转积分）；免费档每月 500 积分、签到每日补 100。",
+      "validity": "2026-12-31",
       "region": "",
       "gates": [],
       "note": "国际版与国内版基本一致，没有可免费使用的国外模型；两边额度不通用，统一用国内版即可。",
       "sponsored": false,
       "entry_url": "https://www.codebuddy.cn/events/invite/?inviteCode=854sf4qiw",
       "intel_url": "https://www.codebuddy.cn/events/invite/?inviteCode=854sf4qiw",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-01",
       "modality": "Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
       "signup": "新用户注册送 2000 积分；Hy4 正式版 2026 年 11 月 4 日上线，客户端模型列表选中即可使用；Step 5 Preview 已不在免费范围，现按 0.33× 正常计费。",
       "activity_rules": [
         "Step 5 Preview：2026-10-12 上线，限时免费已于 2026-10-25 结束，现按 0.33× 正常计费。",
-        "Hy4 flash（2026-11-16 发布）：224B 总参数／12B 激活、100 万上下文、支持多模态输入，客户端标「限时免费」0.00×，官方口径为 11 月 30 日前在 WorkBuddy 限时免费；生图生视频仍另切多模态模型计费。",
-        "邀请活动（至 2026 年 11 月 30 日）：每邀请 1 位新注册好友完成一次对话或任务得 50 积分；好友注册后 7 天内活跃满 3 天再得 100 积分。",
-        "受邀新人在 2026 年 11 月 30 日前注册并完成一次对话或任务，即得 2,000 积分礼包；好友 30 天内首次付费升级个人版，双方各得 500 积分。",
+        "Hy4 flash（2026-11-16 发布）：224B 总参数／12B 激活、100 万上下文、支持多模态输入，客户端标「限时免费」0.00×；官方 2026-11-30 公告将限免延期至 12 月 31 日，生图生视频仍另切多模态模型计费。",
+        "邀请活动（已于 2026 年 11 月 30 日结束）：每邀请 1 位新注册好友完成一次对话或任务得 50 积分；好友注册后 7 天内活跃满 3 天再得 100 积分。",
+        "受邀新人礼（已于 2026 年 11 月 30 日结束）：新人 11-30 前注册并完成一次对话或任务即得 2,000 积分；好友 30 天内首次付费升级个人版，双方各得 500 积分。",
         "Hy3 已于 2026-11-16 复核时从客户端模型列表移除，此前的限免窗口在 11 月 15 日 23:59 结束、未续期；官方未说明是下线还是收起，暂按不可选处理。",
         "HY4 正式版（770B 参数，首次支持视觉理解与电脑操作）于 2026 年 11 月 4 日上线并接替 HY4 preview；11 月 4 日至 11 月 15 日 23:59 的免费额度（0.00×）已到期结束，未续期，现按正常倍率计费；生图生视频始终不在免费范围。",
         "HY4 preview 已于 2026 年 11 月 4 日被正式版替代，客户端模型列表不再单列 preview；其夜间免费时段（23:00—次日 08:00）已于 2026 年 10 月 31 日结束。",
@@ -62,11 +62,12 @@
         "Buddy One（2026-10-29 发布）：WorkBuddy 积分默认升级为 Buddy One 积分，在 WorkBuddy / 腾讯文档 / ima / 腾讯网盘通用、余额共享；PC 端 5.9.0 以上「设置 → 个人主页 → 前往管理中心」免费关联账号，近期完成可得 100 积分（暂不支持解绑）。",
         "个人版体验版每月 500 积分免费，Auto 模型调度标注「限免全模型」、代码补全限免无限次，具体以定价页为准。",
         "2026-11-05 官方将 Hy4 推理集群扩容 10 倍并上调免费额度；免费用户额度低于订阅用户，高峰时段仍可能排队，额度刷新时间以客户端提示为准。",
-        "2026-11-16 复核：Hy3/Hy4 限免到期后官方未发布新一轮免费公告；当前可白拿的是新户 2000 积分（注册后 30 天内首付费双方各 500 积分口径不变）与免费档每月 500 积分 + Buddy 签到每日 100 积分。",
+        "2026-12-01 复核：Hy4 flash 限免已延期至 12-31；新户 2,000 积分与邀请奖励均于 11-30 到期结束，现可白拿的是免费档每月 500 积分 + Buddy 签到每日 100 积分。",
         "当前客户端可选倍率：Hy4 0.29×、Hy4 flash 0.00×（限时免费）、均衡 0.50×、极致 1.00×；倍率与免费档额度以客户端实时提示为准。",
-        "2026-11-17 起国际版已与国内版合并，本站只保留国内版卡片；国际版模型清单与倍率同国内版，没有可免费使用的国外模型（GPT/Claude/Gemini 等均不在免费范围）。"
+        "2026-11-17 起国际版已与国内版合并，本站只保留国内版卡片；国际版模型清单与倍率同国内版，没有可免费使用的国外模型（GPT/Claude/Gemini 等均不在免费范围）。",
+        "2026-11-30 延期公告要点：官方对每日免费额度做合理分配、订阅用户额度更高；触及免费限额后可消耗积分继续使用，页面会提示额度重置时间；当日资源繁忙时进入排队。Hy4 flash 具视觉理解能力，但生图/生视频任务会切到多模态模型并正常扣积分。"
       ],
-      "update_source": "自动更新 2026-11-19（巡检：Hy4 flash 限免 11/16–11/30 复核，补每日额度上限口径）",
+      "update_source": "自动更新 2026-12-01（巡检：官方 11-30 公告 Hy4 flash 限免延期至 12-31）",
       "detail_slug": "0001hgwg",
       "legacy_detail_paths": [
         "/intel/item-000-workbuddy/",
@@ -824,7 +825,7 @@
       "vendor": "Google",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费档（Free / AI Plus）额度每周刷新并设周上限，按 Agent 实际工作量扣减；可用 Gemini 4 Hydrogen 与 Gemini 3.8 Flash（后者 2026-11-30 下架），具体额度官方不公布。",
+      "quota": "免费档（Free / AI Plus）额度每周刷新并设周上限；现仅 Gemini 4 Hydrogen 可用（Gemini 3.8 Flash 已按公告于 11-30 下架），具体额度官方不公布。",
       "validity": "每周免费额度；以官方当前方案为准",
       "region": "",
       "gates": [],
@@ -832,23 +833,24 @@
       "sponsored": false,
       "entry_url": "https://antigravity.google/download",
       "intel_url": "https://antigravity.google/pricing",
-      "last_verified": "2026-11-24",
-      "modality": "Gemini 4 Hydrogen · Gemini 3.8 Flash（11-30 下架）· Claude Sonnet 4.6 / Opus 4.6 · GPT-OSS 120b",
+      "last_verified": "2026-12-01",
+      "modality": "Gemini 4 Hydrogen（免费档唯一）· Gemini 4 Neon / Carbon / Orchestrator（仅 Pro/Ultra）· Claude Sonnet 5.5 / Opus 5.5（thinking，付费档）",
       "signup": "下载客户端并使用 Google 账号登录，选择免费个人方案。",
       "activity_rules": [
         "免费档（Google AI 免费方案与 Google AI Plus）不收费，额度每周刷新并设每周上限；付费 Pro 与 Ultra 为每 5 小时刷新一次，同时受每周上限约束，用满周上限后 5 小时刷新不再累加。",
         "Gemini 模型与 Claude / GPT 模型分两组计额度，各自有周上限与 5 小时窗口；在客户端设置页或 CLI 输入 /usage（或 /quota）可查剩余额度。",
-        "免费档可用 Gemini 4 Hydrogen、Gemini 3.8 Flash，以及 Claude Sonnet 4.6、Claude Opus 4.6、GPT-OSS 120b；后四款将于 2026-11-30 下架，下架后免费档主要剩 Gemini 4 Hydrogen。",
+        "免费档（Free 与 Google AI Plus）现仅可用 Gemini 4 Hydrogen；Gemini 3.8 Flash 与 Claude Sonnet 4.6／Opus 4.6／GPT-OSS 120b 已于 2026-11-30 按官方公告下架，免费档不再提供。",
         "Gemini 4 Neon / Carbon / Argon 与 Orchestrator 仅对付费 Pro、Ultra 及符合条件设备试用开放；Argon 原独立额度池已并入通用 Gemini 额度池（2026-11-24 起分批推送）。",
         "2026-11-24 官方重置了所有用户的 Gemini 额度（补回已用量，不提高上限），未公布固定重置周期；额度上限与可用模型以账号实际显示为准。",
-        "下载客户端并用 Google 账号登录即可使用免费档，无需绑定支付方式。"
+        "下载客户端并用 Google 账号登录即可使用免费档，无需绑定支付方式。",
+        "2026-12-01 复核：官方矩阵新增 Claude Sonnet 5.5／Opus 5.5（thinking）与 Gemini 3.7 Flash 等，均仅对 Google AI Pro／Ultra 或 Enterprise 开放，免费档仍只有 Gemini 4 Hydrogen。"
       ],
       "source_urls": [
         "https://antigravity.google/pricing",
         "https://antigravity.google/docs/models/",
         "https://antigravity.google/docs/plans"
       ],
-      "update_source": "自动更新 2026-11-24（源 diff + 巡检：官方 docs/models 与 docs/plans 确认免费档仅 Gemini 4 Hydrogen 与 3.8 Flash、按周刷新；Claude 4.6/Opus 4.6/GPT-OSS 于 11-30 下架；11-24 Gemini 额度全员重置一次）",
+      "update_source": "自动更新 2026-12-01（巡检：官方可用性矩阵确认免费档仅剩 Gemini 4 Hydrogen，3.8 Flash 已于 11-30 下架）",
       "detail_slug": "0039ysko",
       "legacy_detail_paths": [
         "/intel/item-039-google-antigravity-反重力/",
@@ -1276,8 +1278,8 @@
       "vendor": "国家超算互联网",
       "category": "event",
       "free_type": "限时活动",
-      "quota": "新户注册领 1 亿词元智能体额度（仅客户端内，网页端与 API 不适用）；客户端旗舰模型词元不限量；活动至 11-30。",
-      "validity": "2026-11-30",
+      "quota": "新户注册领 1 亿词元智能体额度（仅客户端内，网页与 API 不适用）；客户端旗舰模型词元不限量；年终钜惠延至 12-31。",
+      "validity": "2026-12-31",
       "region": "",
       "gates": [],
       "note": "",
@@ -1286,15 +1288,15 @@
       "intel_url": "https://news.sciencenet.cn/htmlnews/2026/11/574358.shtm",
       "signup": "",
       "modality": "科学计算智能体 · 旗舰级大模型（客户端）",
-      "last_verified": "2026-11-16",
-      "update_source": "自动更新 2026-11-16（巡检：补充 SCNet MaaS「新客尝鲜 1000 万 Token 量包」口径，8-13 至 12-31 期间新注册账号可领、到账后 30 天有效，与双 11 的 1 亿词元为两个量包）",
+      "last_verified": "2026-12-01",
+      "update_source": "自动更新 2026-12-01（巡检：官方 11-30 稿确认 11.11 年终钜惠延至 12-31，1 亿词元新人专享继续）",
       "activity_rules": [
-        "活动期：2026 年 11 月 6 日至 11 月 30 日，下载最新版 SCNet 客户端可享旗舰级模型词元不限量、AI 调用不受限。",
+        "活动期：2026 年 11 月 6 日至 12 月 31 日（原定 11 月 30 日结束，官方 2026-11-30 稿确认延至 12-31），下载最新版 SCNet 客户端可享旗舰级模型词元不限量、AI 调用不受限。",
         "新户礼：11 月 9 日起在 SCNet 官网完成注册，可领 1 亿词元科学计算智能体应用额度，用于文献梳理、参数试算、结果解释等环节。",
         "智能体覆盖材料研发、生物医药、工业仿真、气象模拟等场景，支持安装技能、接入 MCP 与插件，可接飞书、钉钉协同。",
         "同活动另有 0.1 元秒杀 5000 万词元包、Token Plan 5.4 折起、满减券等付费权益，不属于免费额度。",
         "新用户还可在 Seedance 2.5、光影智创、赤乌漫创、TRAE 教育版中任选一款享限时免费/特价；文档智能解析限时免费。",
-        "注意：1 亿词元与客户端不限量仅在官方客户端内生效，网页端与 API 走单独计费；11-30 是本批免费词元的期限，会场页的 12-31 属推荐官活动档期，勿混淆。",
+        "注意：1 亿词元与客户端不限量仅在官方客户端内生效，网页端与 API 走单独计费；该批免费权益原定 11-30 结束，现已随年终钜惠整期延至 12-31。",
         "另有 SCNet MaaS「新客尝鲜」量包：2026-08-13 至 12-31 期间首次注册的账号可领 1000 万 GLM-5.3-Flash Tokens（1024K 上下文），到账后 30 天内有效，每账号 1 份、先到先得，与双 11 的 1 亿词元额度互不冲抵；实际发放模型可能按供给调整。"
       ],
       "detail_slug": "0136ggaf",
@@ -1376,40 +1378,6 @@
       ]
     },
     {
-      "name": "Qoder HungerG 匿名模型限免（CN 个人用户）",
-      "vendor": "",
-      "category": "event",
-      "free_type": "限时活动",
-      "quota": "11/23–11/30 调用 HungerG 不消耗 Credits、无需领取；单账号设每日合理上限（付费用户更高），高峰可能排队。",
-      "validity": "2026-11-30",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://qoder.com.cn",
-      "intel_url": "https://docs.qoder.cn/events/hungerg-free.md",
-      "signup": "",
-      "modality": "匿名 HungerG（身份未公布）· 思考强度 Low/Medium/High/Max · Qoder CN 与 Qoder CN IDE",
-      "last_verified": "2026-11-25",
-      "update_source": "自动更新 2026-11-25（源 diff + 巡检：官方活动文档新增「单账号每日合理使用上限」条款，纠正原「不限次数」表述；活动窗口与适用产品未变）",
-      "detail_slug": "0142dzha",
-      "added": "2026-11-24",
-      "source_urls": [
-        "https://mp.weixin.qq.com/s/VhcglOceH15bysZcAwsBtw",
-        "https://docs.qoder.cn/events/hungerg-free.md"
-      ],
-      "activity_rules": [
-        "活动时间：2026 年 11 月 23 日 24:00 至 11 月 30 日 24:00（北京时间）。",
-        "适用用户：Qoder CN 新老个人用户（体验版、专业版、高级版、旗舰版及会员卡用户）；企业订阅（团队版、企业标准版、企业专属版）不适用，模型选择器中不显示。",
-        "免费范围：调用 HungerG 不消耗 Credits、无需领取；Credits 余额为 0 的账号同样可用。官方明确单账号设有较高的每日合理使用上限（付费订阅用户上限更高），达到当日上限后次日自动刷新。支持低/中/高/最大（Low/Medium/High/Max）四档思考强度，调至最大亦按 0 消耗。",
-        "计费边界：仅实际由 HungerG 完成的调用免费；部分功能运行时会调用其他模型，这部分按对应模型的正常系数计费。",
-        "排队规则：高峰时段付费订阅用户享有更高排队优先级，可能遇到响应变慢或排队；官方保留按资源情况调整规则或活动时间的权利，变更通过更新活动文档通知。",
-        "适用产品：Qoder CN 与 Qoder CN IDE；JetBrains 插件、CLI、QoderWake、Cloud Agents、移动端与网页版暂不支持。",
-        "国际版：公众号推送称 Qoder / Qoder IDE（CN 版与国际版）同步开放同一窗口，国际版细则以其模型列表与实际计费为准。",
-        "模型身份暂未公布，官方称将在合适时间公布；活动结束后按届时公示的计费系数收费。"
-      ]
-    },
-    {
       "name": "商汤 SenseNova Token Plan（公测免费 API）",
       "vendor": "商汤",
       "category": "tool",
@@ -1456,6 +1424,32 @@
       "source_urls": [
         "https://articul8.ai/bivia/",
         "https://perq.sh/offers/articul8-bivia-launch"
+      ]
+    },
+    {
+      "name": "GitHub Copilot Free（免费档）",
+      "vendor": "GitHub",
+      "category": "tool",
+      "free_type": "免费层",
+      "quota": "个人开发者免费档：每月 2,000 次代码补全 + 有限的 chat/agent 用量，可用 Claude Haiku 4.5、GPT-5 mini 等入门模型；免绑卡。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://github.com/features/copilot/plans",
+      "intel_url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+      "signup": "用 GitHub 个人账号登录 github.com/settings/copilot 启用 Copilot Free，无需信用卡；IDE 内装 Copilot 插件并登录同一账号即可使用。",
+      "modality": "Claude Haiku 4.5 · GPT-5 mini 等入门模型（Free 档）",
+      "last_verified": "2026-12-01",
+      "update_source": "自动更新 2026-12-01（新增扫描：官方 plans 页确认免费档 2,000 次补全/月、免绑卡）",
+      "detail_slug": "0147kwbg",
+      "added": "2026-12-01",
+      "activity_rules": [
+        "免费档仅面向个人开发者，不适用于已通过组织获得 Copilot 的账号。",
+        "每月 2,000 次代码补全；chat 与 agent 用量受限，超出后当月不可继续，下月重置。",
+        "Free 档支持 CLI 与 agent 模式，但调用量受限；可用模型为入门级（Claude Haiku 4.5、GPT-5 mini 等）。",
+        "官方未公布截止日期，属于长期免费层；额度和模型以 plans 页实时说明为准。"
       ]
     }
   ],
@@ -1675,6 +1669,13 @@
       "url": "https://autoclaw.zhipuai.cn",
       "reason": "每周福利 M11W4（11/23–11/29）已于 2026-11-29 23:59 结束；M11W5（11-30 起）至 2026-11-30 09:30 官方博客与资讯页均未发布，本周福利未开档，无有效免费额度，移入已下架，待官方发布后重新收录。",
       "detail_slug": "0085puck",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "Qoder HungerG 匿名模型限免（CN 个人用户）",
+      "url": "https://qoder.com.cn",
+      "reason": "HungerG 匿名模型限免窗口为 2026-11-23 24:00 至 11-30 24:00（北京时间），官方活动文档 2026-12-01 仍为该口径、未发布延期；窗口结束后该模型恢复按 Credits 计费，暂无免费额度，移入已下架。Qoder CN 每日 10:00 领 100 Credits 与新户 300 Credits 体验仍在，见 Qoder 卡。",
+      "detail_slug": "0142dzha",
       "legacy_detail_paths": []
     }
   ],
