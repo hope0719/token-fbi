@@ -1,16 +1,16 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-01",
-  "total": 52,
+  "last_updated": "2026-12-03",
+  "total": 53,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
       "vendor": "阿里",
       "category": "tool",
-      "free_type": "限时活动",
-      "quota": "11/26 11:00–12/2 23:59 MiniMax-M3.1-Flash 限免 0 积分、无需领取；同选择器内 Qwen4-Max、GLM-5.4 等其余模型仍按各自系数扣积分。",
-      "validity": "2026-12-02",
+      "free_type": "免费层",
+      "quota": "免费版 0 元：新户赠 300 积分（3 个月有效）+ 每月 1 日 100 积分；MiniMax-M3.1-Flash 限免已于 12-02 23:59 结束。",
+      "validity": "",
       "region": "",
       "gates": [],
       "note": "",
@@ -21,17 +21,16 @@
       "intel_url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486046&idx=1&sn=fb35459c8e94c6a3ae155f195afa231a",
       "signup": "",
       "modality": "MiniMax-M3.1-Flash（限免）· Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · GLM-5.4 · Kimi-K3.1-Pro · DeepSeek-V4-Pro · Ling-3.1-Flash",
-      "last_verified": "2026-11-27",
-      "update_source": "用户指定 2026-11-27（官方公众号确认 MiniMax-M3.1-Flash 于北京时间 11-26 11:00 至 12-02 23:59 限免；同批自查观区转正并置首）",
+      "last_verified": "2026-12-03",
+      "update_source": "自动更新 2026-12-03（巡检：MiniMax 限免 12-02 到期未延期，改按阿里云帮助中心个人版积分口径）",
       "detail_slug": "0098zpea",
       "added": "2026-11-27",
       "activity_rules": [
-        "活动时间：北京时间 2026 年 11 月 26 日 11:00 至 12 月 2 日 23:59，MiniMax-M3.1-Flash 限免一整周。",
-        "使用方式：下载并打开千问办公客户端（Windows / macOS），在模型选择器中选择带「限免」标记的 MiniMax-M3.1-Flash，正常发起对话即可，无需领取、无兑换码。",
-        "免费范围：仅 MiniMax-M3.1-Flash 在该窗口内不消耗积分；模型选择器内的 Qwen4-Max、Qwen3.8-Max、Qwen3.8-Flash、GLM-5.4、Kimi-K3.1-Pro、DeepSeek-V4-Pro、Ling-3.1-Flash 等仍按各自积分系数正常扣费，看到「限免」仅指该单一模型。",
-        "模型能力：MiniMax-M3.1-Flash 为 MoE 架构（总参约 428B、每 Token 激活约 23B），支持原生多模态输入（图片、图表、截图、视频），覆盖文档成稿、图表解读、视频分镜、调研与估值表等办公场景。",
-        "同期活动：官方同步开启「千仔小M的章鱼游戏」创意征集，带话题 #千问办公 #MiniMax 在公众号 / 视频号 / 小红书投稿，各平台点赞前 5 名赠周边，12 月 4 日开奖。",
-        "边界说明：本次限免是千问办公客户端内的体验权益，不是 MiniMax 开放平台 API 免费；官方未公布账号范围与次数上限，以客户端活动弹窗说明为准，官方保留调整权利。"
+        "MiniMax-M3.1-Flash 限免窗口为 2026-11-26 11:00 至 12-02 23:59，已结束，现该模型恢复正常积分系数扣费。",
+        "个人免费版 0 元/月：新用户首次进入个人版（我的 AI 团队）赠 300 积分，有效期 3 个月。",
+        "每月 1 日额外赠送 100 积分；2026-11-01 18:00 起，新注册与付费个人用户不再有每日登录赠积分。",
+        "积分通用：文本对话、文档、PPT、网页等能力共用同一积分池；联网搜索、图片生成等附加能力另行扣费。",
+        "个人版各档：基础版 28 元/月（连续包月 22 元、500 积分）、标准版 98 元/月（2,000 积分）、高级版 198 元/月（4,000 积分）。"
       ]
     },
     {
@@ -373,8 +372,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-11-23",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · ERNIE-5.5-Flash-Preview · Ling-3.2-flash · LFM-3 1.7B · Particle-1 · Flint v1.0 等 11 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-03",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · ERNIE-5.5-Flash-Preview · Flint v1.1 · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -385,7 +384,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-11-23（巡检：/api/v1/models 实测 :free 14→11 款，Inkling 2 Small 等下线，总数 476 个模型）"
+      "update_source": "自动更新 2026-12-03（巡检：/api/v1/models 实测 :free 仍 11 款、总数 469，Ling-3.2-flash 与 Particle-1 已下线，新增 Flint v1.1 与 Scaledown Toolcall）"
     },
     {
       "name": "BazaarLink",
@@ -1208,8 +1207,8 @@
       "name": "商汤小浣熊（办公 Agent）",
       "vendor": "商汤",
       "category": "tool",
-      "free_type": "注册赠送",
-      "quota": "网页/桌面/移动三端各送 3000 积分（共 9000，有效期 1 年），每日登录再领 300；6.8 Flash 等模型限免至 12-01。",
+      "free_type": "每日赠送",
+      "quota": "免费版 0 元/永久：每日 300 积分（0 点重置、不累计、仅限标准模型）；6.8 Flash 限免已于 12-01 结束。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -1219,14 +1218,20 @@
       "intel_url": "https://xiaohuanxiong.com/",
       "signup": "手机号或微信登录 xiaohuanxiong.com 得 3000 积分，桌面端、移动端各登录一次再各得 3000；无需绑定支付方式。",
       "modality": "SenseNova 6.8 Flash · 办公/表格/PPT",
-      "last_verified": "2026-11-03",
-      "update_source": "自动更新 2026-11-03（新增扫描：商汤 11-02 发布 SenseNova 6.8 Flash，小浣熊模型限免至 12-01）",
+      "last_verified": "2026-12-03",
+      "update_source": "自动更新 2026-12-03（巡检：官方定价页改「300 积分/日」，6.8 Flash 限免 12-01 已到期）",
       "source_urls": [
         "https://xiaohuanxiong.com/",
         "https://www.sensenova.cn/token-plan"
       ],
       "detail_slug": "0131ltlx",
-      "added": "2026-11-03"
+      "added": "2026-11-03",
+      "activity_rules": [
+        "SenseNova 6.8 Flash 等模型的小浣熊限免已于 2026-12-01 结束，现按积分消耗。",
+        "免费版 0 元/永久：每日赠送 300 积分，每日 0 点重置、不累计，仅限标准模型调用。",
+        "个人升级版 29.9 元/月起：每日 500 积分 + 每月 10,000 积分，可用升级模型并导出 PPTX 源文件。",
+        "额度与可用模型以客户端模型列表和控制台用量页为准。"
+      ]
     },
     {
       "name": "腾讯云 TokenHub（大模型服务平台）",
@@ -1450,6 +1455,33 @@
         "每月 2,000 次代码补全；chat 与 agent 用量受限，超出后当月不可继续，下月重置。",
         "Free 档支持 CLI 与 agent 模式，但调用量受限；可用模型为入门级（Claude Haiku 4.5、GPT-5 mini 等）。",
         "官方未公布截止日期，属于长期免费层；额度和模型以 plans 页实时说明为准。"
+      ]
+    },
+    {
+      "name": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
+      "vendor": "中国电信",
+      "category": "model",
+      "free_type": "限时活动",
+      "quota": "10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。",
+      "validity": "2026-12-15",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://www.teleai.com.cn/",
+      "intel_url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169720.html",
+      "signup": "手机号注册天翼 AI 开放平台并完成实名，首页横幅点「立即领取」得券；10 日内在 PC 端星辰 MaaS → 开通管理用券核销 0 元开通资源包，再建 API Key。",
+      "modality": "Xing4.1-Preview（285B/激活 17B、约 1M 上下文、OpenAI 兼容）",
+      "last_verified": "2026-12-03",
+      "update_source": "自动更新 2026-12-03（新增扫描：中国电信官方稿 + 领券页，11-27–12-15 每账号 10 亿 Tokens 券）",
+      "detail_slug": "0148iskk",
+      "added": "2026-12-03",
+      "activity_rules": [
+        "领券窗口：2026-11-27 00:00 至 12-15 23:59，每个账号限领一次，重复领取不再发放。",
+        "领到的是核销券不是额度：须在 10 日内于 PC 端「星辰 MaaS 模型服务平台 → 开通管理」用券核销，逾期作废。",
+        "核销后资源包有效期 1 个月，额度仅可用于 Xing4.1-Preview，其他模型无法使用。",
+        "Xing4.1-Preview 为文本模型，不支持图片输入；接口兼容 OpenAI，Base URL 为 https://api-maas.teleai.com.cn/v1。",
+        "核销时注意勿勾选「按量后付费」，否则额度用尽会自动转按量计费。"
       ]
     }
   ],
