@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "total": 53,
   "items": [
     {
@@ -121,7 +121,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "注册赠送",
-      "quota": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 19.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
+      "quota": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 29.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
       "validity": "官方未公布（以客户端为准）",
       "region": "",
       "gates": [],
@@ -129,19 +129,19 @@
       "sponsored": false,
       "entry_url": "https://t.aliyun.com/U/Ob4f6l",
       "intel_url": "https://t.aliyun.com/U/Ob4f6l",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-04",
       "modality": "Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · DeepSeek-V4-Pro · DeepSeek-Flash · GLM-5.3 · GLM-5.3-Flash · Kimi-K3.1-Pro · Kimi-K2.8-Preview · MiniMax-M3.1-Flash · Step-5-Preview",
       "signup": "",
       "activity_rules": [
         "新用户（体验版）权益：官方文档明确「为期 2 周的专业版试用及 300 Credits」，每账号一次，需绑定手机号并实名；试用到期后不自动续费，仍可用免费基础模型但受每日与每月限额。",
         "每日 100 通用 Credits：自 2026-11-19 10:00 起仅向试用期用户、个人付费订阅（专业版/高级版/旗舰版）与会员卡用户开放，体验版（免费）用户不再发放；调整前已领取的不受影响，仍在各自 30 天有效期内可用。领取需在 Qoder CN 桌面端/移动端/IDE 主动领取，每轮 100 枚、30 天有效、可跨天累积，结束时间另行公告。",
         "当前 Credits 用量参考系数（Auto/Fast 自 2026-11-18 10:00 起下调，指定模型倍率不变）：Auto 0.3×、Fast 0.6×；Qwen4-Max 0.4×、Qwen3.8-Max 0.5×、Qwen3.8-Flash 0.1×、DeepSeek-V4-Pro 0.5×、DeepSeek-Flash 0.1×、GLM-5.3 0.8×、GLM-5.3-Flash 0.1×、MiniMax-M3.1-Flash 0.1×、Step-5-Preview 0.3×、Kimi-K3.1-Pro 1.0×、Kimi-K2.8-Preview 0.8×；以客户端模型选择器显示为准。",
-        "首购特价（双十一限时、份额先到先得）：专业版月付 19.9 元（原价 59）含 2,000 Credits；高级版月付 169 元含 6,000 Credits 另加赠 6,000 Qwen 专属 Credits；年付专业版首月 4,000、高级版首月 12,000。仅限从未成功付费的 Qoder CN 账户，团队版/企业版/会员卡不适用，结束时间官方另行公告，能否享 19.9 元以价格页与实际支付为准。",
+        "首购特价（2026-12-01 10:00 起，专业版月付 29.9 元份额有限、先到先得）：专业版月付 29.9 元（原价 59）含 2,000 Credits；高级版月付 169 元含 6,000 Credits 另加赠 6,000 Qwen 专属 Credits；年付专业版 637.2 元、高级版 1,825.2 元，首月同样按上表加赠。仅限从未成功付费的 Qoder CN 账户，团队版/企业版/会员卡不适用，能否享 29.9 元以价格页与实际支付为准。",
         "错峰折扣：每日 22:00 至次日 08:00（北京时间），Qwen3.8-Max 0.2×、Qwen3.8-Flash 0.04×，相当于标准倍率 4 折；仅 Pro Trial 及付费档自动生效，免费用户不享受，结束时间官方未公布。",
         "Credits 耗尽后仍可使用免费基础模型，但有每日与每月使用限额；模型倍率即积分折扣（0.5× = 半价），实际可用模型与倍率以客户端为准。",
         "同期并行活动：匿名模型 HungerG 于 2026-11-23 24:00 至 11 月 30 日 24:00 限时免费（不消耗 Credits、不限次数、无需领取），与本卡注册/首购权益互不影响。"
       ],
-      "update_source": "自动更新 2026-11-24（巡检：补充同期 HungerG 匿名模型限免说明，其余权益与倍率未变）",
+      "update_source": "自动更新 2026-12-04（巡检：官方 12-01 起首购专业版月付 19.9→29.9 元，高级版首购加赠 6,000 Qwen Credits）",
       "detail_slug": "0002eanr",
       "legacy_detail_paths": [
         "/intel/item-001-qoder-cn/",
@@ -372,8 +372,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-03",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · ERNIE-5.5-Flash-Preview · Flint v1.1 · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-04",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · ERNIE-5.5-Flash-Preview · Particle-1 · Flint v1.1 · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -384,7 +384,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-03（巡检：/api/v1/models 实测 :free 仍 11 款、总数 469，Ling-3.2-flash 与 Particle-1 已下线，新增 Flint v1.1 与 Scaledown Toolcall）"
+      "update_source": "自动更新 2026-12-04（巡检：/api/v1/models 实测 :free 11→12 款、总数 468，Particle-1 重回清单）"
     },
     {
       "name": "BazaarLink",
@@ -451,7 +451,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费模型 12 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、Big Pickle 等），均标 limited time、未公布截止日。",
+      "quota": "免费模型 11 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、Big Pickle 等），均标 limited time、未公布截止日。",
       "validity": "免费名单滚动轮换，以 /models 实时列表为准",
       "region": "",
       "gates": [],
@@ -459,8 +459,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-11-28",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Big Pickle · Tidepool Alpha · Iceman · Beam · Flint 40B · Jev 1.13",
+      "last_verified": "2026-12-04",
+      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -471,15 +471,15 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-11-28（巡检：docs/zen 免费池 11→12 款，新增 Seaglass Alpha Free，LongCat 2.5 仍在 Deprecated 列表）",
+      "update_source": "自动更新 2026-12-04（巡检：docs/zen 免费池 12→11 款，Beam 移出免费表、Seaglass Alpha 仍在列）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/zen 的 Free models 段为准，共 11 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Tidepool Alpha、Iceman、Beam、Flint 40B、Jev 1.13。",
+        "免费模型以 docs/zen 的 Free models 段为准，共 11 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
-        "Beam Free 不支持中国大陆（含香港、澳门）及俄罗斯、伊朗等地区；其余免费模型未公布地域限制，但均标注 limited time、未公布截止日。",
+        "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
       ]
     },
@@ -2335,8 +2335,8 @@
     {
       "name": "Devin（$0 Free 档）",
       "url": "https://devin.ai/",
-      "reason": "2026-10-29 用户提供 X 截图（@Fei2411，10-28）后核实：Cognition 的 Devin 除 $20 Pro 外有 $0 Free 档，官方定价页写「Light daily and weekly quota、limited model availability、unlimited inline edits and Tab completions」，注册即用、无需绑卡。2026-11-26 复核：官方 11-24 发布 SWE-2.1（官方博客卡片明写「Free through 12/8 on Desktop and CLI」，Cloud 不在免费内；12/9 起至 1/30 在 Desktop/Cloud/CLI 均为折扣价，非免费）。只入观望原因：① 免费档额度官方始终写「light quota」、未公布具体数字；② SWE-2.1 免费窗口是否覆盖 $0 Free 档仍未公布（官方只写 Desktop 与 CLI，未写适用套餐，11-04 SWE-2 Flash 口径同此）；③ 国际站、需海外网络。待额度口径透明化或免费档明确开放旗舰模型后再评估上架。",
-      "reviewed_at": "2026-11-26",
+      "reason": "2026-10-29 用户提供 X 截图（@Fei2411，10-28）后核实：Cognition 的 Devin 除 $20 Pro 外有 $0 Free 档，官方定价页写「Light daily and weekly quota、limited model availability、unlimited inline edits and Tab completions」，注册即用、无需绑卡。2026-12-04 复核：SWE-2 Flash 免费窗口至 2026-12-04 18:00 UTC（=北京 12-05 02:00）结束，之后按输入 $0.10／输出 $0.50 每百万计费；SWE-2.1 仍在 Desktop 与 CLI 免费至 12-08（太平洋时间），12/9 起至 1/30 为折扣价；Cloud 会话始终不在免费内。只入观望原因：① 免费档额度官方始终写「light quota」、未公布具体数字；② 免费窗口是否覆盖 $0 Free 档仍未公布（官方只写 Desktop 与 CLI）；③ 国际站、需海外网络。待额度口径透明化后再评估上架。",
+      "reviewed_at": "2026-12-04",
       "detail_slug": "0127dyyv",
       "added": "2026-10-29"
     },
