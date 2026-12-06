@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-04",
-  "total": 53,
+  "last_updated": "2026-12-06",
+  "total": 54,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -451,7 +451,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费模型 11 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、Big Pickle 等），均标 limited time、未公布截止日。",
+      "quota": "免费模型 13 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、SubQ Savant 1.4 等），均标 limited time、未公布截止日。",
       "validity": "免费名单滚动轮换，以 /models 实时列表为准",
       "region": "",
       "gates": [],
@@ -459,8 +459,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-04",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
+      "last_verified": "2026-12-06",
+      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Tinsel Alpha Free · SubQ Savant 1.4 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -471,13 +471,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-04（巡检：docs/zen 免费池 12→11 款，Beam 移出免费表、Seaglass Alpha 仍在列）",
+      "update_source": "自动更新 2026-12-06（巡检：docs/zen 免费池 11→13 款，新增 Tinsel Alpha Free 与 SubQ Savant 1.4 Free）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/zen 的 Free models 段为准，共 11 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13。",
+        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、Tinsel Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
@@ -1483,6 +1483,37 @@
         "Xing4.1-Preview 为文本模型，不支持图片输入；接口兼容 OpenAI，Base URL 为 https://api-maas.teleai.com.cn/v1。",
         "核销时注意勿勾选「按量后付费」，否则额度用尽会自动转按量计费。"
       ]
+    },
+    {
+      "name": "智谱 AutoClaw（澳龙）新用户注册送 Token",
+      "vendor": "智谱",
+      "category": "tool",
+      "free_type": "注册赠送",
+      "quota": "新用户注册登录领 2 亿 Tokens（约 2 万积分、价值 120 元），每账号一次；周更登录福利已停发。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://autoclaw.zhipuai.cn",
+      "intel_url": "https://autoclaw.zhipuai.cn/",
+      "signup": "官网下载 AutoClaw 桌面端（macOS/Windows/Linux），注册并登录同一账号即可在客户端查收到账的 2 亿 Tokens 福利用量。",
+      "modality": "GLM-5.4 · GLM-5.3-Flash · 桌面 Agent",
+      "last_verified": "2026-12-06",
+      "update_source": "自动更新 2026-12-06（巡检：周更福利停发后官方首页改为新户注册领 2 亿 Tokens，重新收录）",
+      "detail_slug": "0085puck",
+      "added": "2026-10-11",
+      "activity_rules": [
+        "2026-12-06 复核：官方首页与下载页均标「新用户注册领取福利：领取 2 亿 tokens，价值 120 元」，未公布截止日期；国际站同口径为 200-million tokens（$24）。",
+        "每周登录送 1 亿 Tokens 的周更福利（最后两期 11/16–11/22、11/23–11/29）自 11-30 起未再发布，官方资讯页 12 月仅有产品与教程稿，视为停发。",
+        "升级礼：升级至 2.2.0 版本并完成旧版数据迁移可领 5,000 积分（约 5,000 万 tokens），积分发放后 7 天内有效。",
+        "换算口径：100M Tokens ≈ 10,000 积分；新户赠礼为一次性发放，实际到账与有效期以客户端权益页为准。"
+      ],
+      "source_urls": [
+        "https://autoclaw.zhipuai.cn/",
+        "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
+        "https://autoclaw.z.ai/"
+      ]
     }
   ],
   "retired": [
@@ -1694,13 +1725,6 @@
       "url": "https://minekuai.cn",
       "reason": "用户实际使用后要求下架并永不上架（2026-11-29）：体验与服务未达预期，不再收录，未获用户明确同意不得重新收录。",
       "detail_slug": "0137lekw",
-      "legacy_detail_paths": []
-    },
-    {
-      "name": "智谱 AutoClaw 登录送 Token 福利（GLM-5.3-Flash）",
-      "url": "https://autoclaw.zhipuai.cn",
-      "reason": "每周福利 M11W4（11/23–11/29）已于 2026-11-29 23:59 结束；M11W5（11-30 起）至 2026-11-30 09:30 官方博客与资讯页均未发布，本周福利未开档，无有效免费额度，移入已下架，待官方发布后重新收录。",
-      "detail_slug": "0085puck",
       "legacy_detail_paths": []
     },
     {
