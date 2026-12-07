@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-06",
-  "total": 54,
+  "last_updated": "2026-12-07",
+  "total": 55,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -1513,6 +1513,36 @@
         "https://autoclaw.zhipuai.cn/",
         "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
         "https://autoclaw.z.ai/"
+      ]
+    },
+    {
+      "name": "ScaleDown（5 款任务型模型 12 月免费）",
+      "vendor": "ScaleDown",
+      "category": "model",
+      "free_type": "限时活动",
+      "quota": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
+      "validity": "2026-12-31",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://scaledown.ai",
+      "intel_url": "https://docs.scaledown.ai/introduction",
+      "signup": "在 scaledown.ai 注册后于控制台自助创建 API Key，无需绑卡；Base URL 为 https://api.scaledown.ai。",
+      "modality": "Classify · Extract · Toolcall · Summarize · Compress（任务型约束解码模型，单次上下文上限 100 万 tokens）",
+      "last_verified": "2026-12-07",
+      "update_source": "自动更新 2026-12-07（新增扫描：官方 docs 写明自助建 Key「free for December」，首页 50M free tokens、免绑卡）",
+      "detail_slug": "0149cepi",
+      "added": "2026-12-07",
+      "activity_rules": [
+        "免费窗口为 2026 年 12 月整月（官方 docs 原文 free for December），结束后按每百万 tokens 0.05 美元计费。",
+        "五个模型均为任务型约束解码模型，不生成自由文本：Classify 按标签体系分类、Extract 按自定义字段抽取、Toolcall 选工具、Summarize 摘要、Compress 压缩上下文。",
+        "新账号另赠 5,000 万 tokens 起步额度，与 12 月免费窗口并行，无需绑定信用卡。",
+        "单次请求上下文上限 100 万 tokens，适合批量分类、抽取等重复性文本处理。"
+      ],
+      "source_urls": [
+        "https://scaledown.ai",
+        "https://docs.scaledown.ai/introduction"
       ]
     }
   ],
