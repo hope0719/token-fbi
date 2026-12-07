@@ -1,4 +1,19 @@
-# 🔍 Token 情报局
+# 🔍 Token FBI (Token 情报局) — Free LLM API & AI Credits Directory
+
+> **English** · [Live English Directory (`token-fbi.com/en/`)](https://token-fbi.com/en/) · [Free DeepSeek APIs](https://token-fbi.com/en/models/deepseek/) · [No-Credit-Card APIs](https://token-fbi.com/en/free/no-credit-card/) · [Free AI Coding IDEs](https://token-fbi.com/en/free/ai-coding-ide/) · [Token Value Calculator](https://token-fbi.com/en/tools/token-calculator/) · [Open JSON Dataset](https://token-fbi.com/data.json)
+
+**Token FBI** is an open-source, daily-verified directory of **50+ free LLM APIs, permanent free tiers, signup credits, and AI coding IDE quotas** (DeepSeek, Qwen, GLM, Kimi, Gemini, MiniMax, OpenRouter, NVIDIA NIM, Cline, Kilo Code, TRAE, GitHub Copilot Free, and more). No login, no credit card traps—direct links to official portals.
+
+| Quick Entry (English) | Quick Entry (中文专题) |
+| :--- | :--- |
+| 🌐 [All Free LLM APIs & AI Tools](https://token-fbi.com/en/) | 🌐 [Token FBI 中文首页（53+ 渠道）](https://token-fbi.com/) |
+| 🧠 [Free APIs by Model (DeepSeek / Qwen / GLM / Kimi)](https://token-fbi.com/en/models/) | 🧠 [按模型找免费 API（DeepSeek / Qwen / GLM / Kimi）](https://token-fbi.com/models/) |
+| 💳 [No Credit Card Required APIs](https://token-fbi.com/en/free/no-credit-card/) | 💳 [免绑卡免费大模型 API 汇总](https://token-fbi.com/free/no-credit-card/) |
+| 💻 [Free AI Coding IDEs & Agents](https://token-fbi.com/en/free/ai-coding-ide/) | 💻 [免费 AI 编程工具 / IDE 对比](https://token-fbi.com/free/ai-coding-ide/) |
+| ⚖️ [Provider Comparisons (SiliconFlow vs OpenRouter)](https://token-fbi.com/en/compare/siliconflow-vs-openrouter/) | ⚖️ [平台横向对比（硅基流动 vs OpenRouter）](https://token-fbi.com/compare/siliconflow-vs-openrouter/) |
+| 🧮 [AI Token Value Calculator](https://token-fbi.com/en/tools/token-calculator/) | 🎯 [AI 活动雷达（250+ 黑客松/算力/资助）](https://token-fbi.com/ai-pick/) |
+
+---
 
 ### Token FBI · 我们在调查哪家的 token 最香
 
@@ -10,7 +25,7 @@
 
 **直接打开即可使用，无需注册、无需安装：**
 
-👉 **[https://token-fbi.com/](https://token-fbi.com/)** （正式域名；Cloudflare Pages 从 GitHub `main` 自动部署）
+👉 **[https://token-fbi.com/](https://token-fbi.com/)** （中文主站） · **[https://token-fbi.com/en/](https://token-fbi.com/en/)** （English Edition）
 
 > ⭐ **请保存我们的官网 `token-fbi.com`，防止失联。**
 > 本站此前因托管平台调整换过多次地址（旧链接已失效）。现在官网域名已固定，不会再变；
@@ -18,7 +33,7 @@
 
 ![Token FBI 站点截图](screenshot.png)
 
-站点实时展示 **大模型类 8 家、工具类 13 家、项目类 1 家**（共 22 张）的最新免费 token 情报，支持按分类筛选（全部 / 大模型 / 工具），限时活动会标注截止日期角标。进入「观望名单」的平台已不再展示官网大卡。
+站点每日自动巡检更新，实时展示 **53+ 个免费大模型 API 与 AI 编程工具渠道** 及 **250+ 条 AI 活动雷达机会**，支持首页实时关键词搜索与分类筛选、按模型/场景聚合专题、中英双语切换，限时活动自动标注截止日期。进入「观望名单」的平台已不再展示官网大卡。
 
 ---
 
