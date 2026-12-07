@@ -7,6 +7,7 @@ on:
       - ai-pick/**
       - data.json
       - build.py
+      - seo_engine.py
       - robots.txt
       - assets/**
       - package.json

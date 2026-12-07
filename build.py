@@ -23,6 +23,7 @@
 import json, html, os, re, shutil
 from datetime import date, datetime, time, timedelta, timezone
 from urllib.parse import quote
+import seo_engine
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "data.json")
@@ -73,12 +74,26 @@ def _analytics_block():
     parts = []
     if GA4_ID:
         parts.append(
-            '<!-- Google Analytics 4：仅用于基础访问统计，并公开接入 SimilarWeb 以验证流量 -->\n'
+            '<!-- Google Analytics 4：基础访问统计 + SEO/转化关键事件追踪（公开接入 SimilarWeb） -->\n'
             f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
             "<script>window.dataLayer=window.dataLayer||[];"
             "function gtag(){dataLayer.push(arguments);}"
             "gtag('js',new Date());"
-            f"gtag('config','{GA4_ID}');</script>"
+            f"gtag('config','{GA4_ID}');"
+            "document.addEventListener('click',function(e){"
+            "var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;"
+            "var h=a.getAttribute('href')||'';"
+            "if(a.closest('.site-promo-bar,.ad-tile')){"
+            "gtag('event','promo_click',{target_url:h,link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});return;}"
+            "if(h.indexOf('/go/')===0||(h.indexOf('http')===0&&h.indexOf('token-fbi.com')===-1)){"
+            "gtag('event','outbound_claim_click',{target_url:h,link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});return;}"
+            "if(/^\\/(models|free|compare|en|tools|ai-pick\\/events)\\//.test(h)){"
+            "gtag('event','hub_click',{target_url:h,page_path:location.pathname});}"
+            "});"
+            "document.addEventListener('copy',function(){"
+            "var s=window.getSelection&&window.getSelection();var n=s&&s.anchorNode&&s.anchorNode.parentElement;"
+            "if(n&&n.closest('code,pre,.guide-code'))gtag('event','copy_code',{page_path:location.pathname});"
+            "});</script>"
         )
     if CF_BEACON_TOKEN:
         parts.append(
@@ -621,6 +636,9 @@ TEMPLATE = r'''<!DOCTYPE html>
 <meta name="description" content="Token FBI（Token 情报局）是开源、免费的 AI 大模型与工具额度情报站，人工核验并汇总当前仍可领取的免费 API、限时活动与长期免费渠道。无需注册、无需绑卡，浏览器打开即用，并提供开放数据集与结构化情报表。">
 <meta name="author" content="刘同学">
 <link rel="canonical" href="https://token-fbi.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://token-fbi.com/">
+<link rel="alternate" hreflang="en" href="https://token-fbi.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://token-fbi.com/en/">
 <link rel="alternate" type="application/rss+xml" title="Token FBI 免费 AI 额度情报" href="https://token-fbi.com/feed.xml">
 {OG}
 <script type="application/ld+json">{JSONLD}</script>
@@ -852,12 +870,16 @@ img{max-width:100%}
 @media(max-width:700px){.nav-links{display:none}.nav-toggle{display:inline-flex}.nav-drawer{display:block;max-height:0;overflow:hidden;background:var(--bg2);transition:max-height .22s ease}body.nav-open .nav-drawer{max-height:400px;border-bottom:1px solid var(--line)}.nav-drawer a{display:block;padding:11px 22px;font-size:14px;color:var(--text2);border-top:1px solid var(--line)}.nav-drawer a:hover{color:var(--accent-deep);background:var(--bg3)}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.ad-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:4px;-webkit-overflow-scrolling:touch}.ad-row .ad-tile{flex:0 0 86%;scroll-snap-align:start}.contact-row{grid-template-columns:1fr}.nav-right .btn{padding:8px 14px;font-size:13px}}
 @media(max-width:420px){.brand{font-size:16px}.brand .dot{width:10px;height:10px}}
+.hub-nav-group{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:13.5px}
+.hub-nav-group strong{color:var(--text2);font-weight:750;margin-right:2px}
+.hub-nav-pill{display:inline-flex;align-items:center;padding:5px 12px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--text);font-size:13px;font-weight:650;text-decoration:none;transition:.15s}
+.hub-nav-pill:hover{border-color:var(--accent-deep);color:var(--accent-deep);background:var(--accent-soft)}
 </style>
 </head>
 <body>
 <nav class="nav"><div class="wrap nav-in">
   <div class="brand"><span class="dot"></span>Token FBI</div>
-  <div class="nav-links"><a href="#list">情报列表</a><a href="/table/">完整情报表</a><a href="#faq">常见问题</a><a href="/about/">关于</a><a href="/ai-pick/">活动雷达</a></div>
+  <div class="nav-links"><a href="#list">情报列表</a><a href="/models/">模型专题</a><a href="/free/">场景筛选</a><a href="/table/">完整情报表</a><a href="/ai-pick/">活动雷达</a><a href="/about/">关于</a><a href="/en/" hreflang="en">EN</a></div>
   <div class="nav-right">
     <a class="btn line" href="https://github.com/hope0719/token-fbi" target="_blank" rel="noopener">给作者点 star</a>
     <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">☰</button>
@@ -865,11 +887,15 @@ img{max-width:100%}
 </div>
 <div class="nav-drawer" id="navDrawer">
   <a href="#list">情报列表</a>
+  <a href="/models/">按模型找免费</a>
+  <a href="/free/">按场景筛选</a>
   <a href="/table/">完整情报表</a>
+  <a href="/tools/token-calculator/">Token 额度换算器</a>
   <a href="#watchlist">观望区</a>
   <a href="#faq">常见问题</a>
   <a href="/about/">关于</a>
   <a href="/ai-pick/">活动雷达</a>
+  <a href="/en/" hreflang="en">English Edition</a>
   <a href="/sponsor/">合作赞助</a>
 </div></nav>
 
@@ -945,6 +971,7 @@ img{max-width:100%}
   </div>
 </div></section>
 
+{SEO_HUBS}
 <footer class="footer" id="about"><div class="wrap">
   <div class="footer-in">
     <div>
@@ -1004,6 +1031,7 @@ index_html = (TEMPLATE
        .replace("{PAID_GROUP_URL}", PAID_GROUP_URL)
        .replace("{WECHAT_ID}", WECHAT_ID)
        .replace("{CONTACT_MAIL}", CONTACT_MAIL)
+       .replace("{SEO_HUBS}", seo_engine.get_home_seo_hubs_html())
        .replace("{ANCHOR}", anchored))
 
 # ---------- 每卡详情页 ----------
@@ -1012,9 +1040,10 @@ DETAIL = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{NAME} 免费额度与活动详情｜Token FBI</title>
+<title>{PAGE_TITLE}</title>
 <meta name="description" content="{DESC}">
 <link rel="canonical" href="{CANON}">
+{HREFLANG}
 <link rel="alternate" type="application/rss+xml" title="Token FBI 免费 AI 额度情报" href="https://token-fbi.com/feed.xml">
 {ROBOTS}
 {OG}
@@ -1077,6 +1106,13 @@ section p{color:var(--text2);font-size:15px}
 .related li span{font-size:12.5px;color:var(--text2);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .related .rel-all{font-size:13px;font-weight:700;color:var(--text2)}
 .related .rel-all:hover{color:var(--accent-deep)}
+.hub-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.hub-tag{display:inline-flex;align-items:center;padding:5px 11px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--accent-deep)}
+.hub-tag:hover{background:var(--accent-soft);border-color:var(--accent-deep)}
+.faq-mini{display:grid;gap:8px;margin-top:8px}
+.faq-mini details{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.faq-mini summary{font-weight:750;cursor:pointer;font-size:14.5px;color:var(--text)}
+.faq-mini p{margin-top:6px;font-size:14px;color:var(--text2)}
 @media(min-width:601px){.fact>div:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:600px){.fact{grid-template-columns:1fr}.poster-box{padding:10px}}
 </style>
@@ -1100,25 +1136,28 @@ section p{color:var(--text2);font-size:15px}
 {EFFECT_SEC}
 <section><h2>核验说明</h2><p>本页由 Token 情报局根据公开页面与实际入口进行人工整理。额度、模型和活动时间可能变化，请在领取前再次查看平台页面。</p></section>
 {INVITE_SEC}
+{HUB_TAGS}
+{ENRICH_SEC}
 {RELATED}
 <div class="cta">{ENTRY_BTN}<a class="btn line" href="/">查看全部情报</a></div>
 <p class="disc">部分平台入口可能包含邀请参数；这不会改变本站对免费额度与使用限制的编辑判断。本站不替代各平台官方政策。</p>
 </div></body></html>'''
 
 def clip_desc(text, limit=150):
-    """按句读边界截断描述，避免 meta / JSON-LD 里出现半句话。"""
+    """按句读边界截断描述，避免 meta / JSON-LD 里出现半句话或悬空分号。"""
     t = (text or "").strip()
     if len(t) <= limit:
         return t
     window = t[:limit]
-    for mark in ("。", "；", "！", "？", "!"):
+    for mark in ("。", "！", "？", "!"):
         idx = window.rfind(mark)
         if idx >= 40:
             return window[:idx + 1]
-    idx = window.rfind("，")
-    if idx >= 40:
-        return window[:idx + 1]
-    return window
+    for mark in ("；", "，"):
+        idx = window.rfind(mark)
+        if idx >= 40:
+            return window[:idx].rstrip("；，,; ") + "。"
+    return window.rstrip("；，,; ") + "。"
 
 
 def meta_desc_for(it):
@@ -1311,15 +1350,39 @@ for i, it in enumerate(items + archive_details):
                            f'<div class="poster-box">{poster_img}</div>{poster_cap_html}</section>')
     else:
         poster_sec_html = ""
-    # 非在架详情页（观望 / 已下架）不进索引：旧链接仍可打开，但不再作为可检索内容参与 GEO
+    # 仅观望区标 noindex；已下架（retired）条目保留可索引状态作为“过期活动 + 平替推荐”截流页
+    is_watchlist_item = len(items) <= i < len(items) + len(watchlist)
+    is_retired_item = i >= len(items) + len(watchlist)
     robots_meta = ('<meta name="robots" content="noindex, follow">'
-                   if i >= len(items) else "")
+                   if is_watchlist_item else "")
+    if is_retired_item:
+        page_title = f"{raw_name} 免费活动已下架：原因与 2026 最新平替推荐｜Token FBI"
+    elif is_watchlist_item:
+        page_title = f"{raw_name} 免费额度观察中｜Token FBI"
+    else:
+        page_title = f"{raw_name} 免费额度怎么领？{free}实测与领取入口｜Token FBI"
+    hub_tags_html = seo_engine.get_item_hub_links_html(it) if i < len(items) else ""
+    enrich_sec_html = (
+        seo_engine.get_item_enrichment_html(it, is_retired=True, alternatives=_cand)
+        if is_retired_item else
+        (seo_engine.get_item_enrichment_html(it, is_retired=False) if i < len(items) else "")
+    )
+    en_prov_slug = seo_engine.slugify_ascii(raw_name, fallback=s) if (i < len(items) and not it.get("sponsored")) else ""
+    hreflang_detail = (
+        f'<link rel="alternate" hreflang="zh-CN" href="{canon}">\n'
+        f'<link rel="alternate" hreflang="en" href="{SITE}/en/providers/{en_prov_slug}/">\n'
+        f'<link rel="alternate" hreflang="x-default" href="{SITE}/en/providers/{en_prov_slug}/">'
+        if i < len(items) and en_prov_slug else ""
+    )
     html_doc = (DETAIL
+        .replace("{PAGE_TITLE}", esc(page_title))
+        .replace("{HREFLANG}", hreflang_detail)
         .replace("{NAME}", name).replace("{CAT}", cat).replace("{FREE}", free)
         .replace("{LAST}", last).replace("{MODALITY}", modality).replace("{QUOTA}", quota)
         .replace("{REGION}", region).replace("{VALIDITY_TXT}", validity_txt)
         .replace("{LEAD}", lead_html).replace("{EFFECT_SEC}", effect_sec_html)
         .replace("{INVITE_SEC}", invite_sec_html).replace("{NOTE_SEC}", note_sec_html)
+        .replace("{HUB_TAGS}", hub_tags_html).replace("{ENRICH_SEC}", enrich_sec_html)
         .replace("{RELATED}", related_html)
         .replace("{GUIDE_SEC}", guide_sec_html)
         .replace("{ACTIVITY_RULES}", activity_rules_html)
@@ -1419,6 +1482,14 @@ for it in all_detail_entries:
         _detail_redirects[source] = target
         # 兼容省略末尾斜杠的旧分享地址。
         _detail_redirects[source.rstrip("/")] = target
+# 修复 GSC 已报 404 的历史路径，避免权重流失
+for _old_404, _new_dst in (
+    ("/changelog", "/"),
+    ("/changelog/", "/"),
+    ("/intel/stepfun", "/free/"),
+    ("/intel/stepfun/", "/free/"),
+):
+    _detail_redirects.setdefault(_old_404, _new_dst)
 _existing_redirects = open(_redir_path, encoding="utf-8").read() if os.path.exists(_redir_path) else ""
 with open(_redir_path, "w", encoding="utf-8") as f:
     f.write("# 历史详情地址到固定 ID\n")
@@ -1464,15 +1535,25 @@ _HEADERS = """# 由 build.py 生成，请勿手改。
 with open(os.path.join(DIST, "_headers"), "w", encoding="utf-8") as f:
     f.write(_HEADERS)
 
-# ---------- sitemap.xml ----------
-urls = [f"{SITE}/ai-pick/", f"{SITE}/", f"{SITE}/table/", f"{SITE}/about/", f"{SITE}/sponsor/", f"{SITE}/subscribe/", f"{SITE}/traffic/", f"{SITE}/privacy/", f"{SITE}/terms/", f"{SITE}/data.json", f"{SITE}/llms.txt", f"{SITE}/llms-full.txt", f"{SITE}/feed.xml"]
-urls += [f"{SITE}/intel/{slug(i, it.get('name',''))}/" for i, it in enumerate(items) if not it.get("ad_only")]
-sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-for u in urls:
-    sitemap += f'  <url><loc>{esc(quote(u, safe=":/?#[]@!$&'()*+,;=%"))}</loc><lastmod>{anchored}</lastmod></url>\n'
-sitemap += '</urlset>\n'
-with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
-    f.write(sitemap)
+# ---------- sitemap.xml（延后到 seo_engine 生成全部扩展页后再统一写出，仅含 HTML 规范页 + 真实 lastmod） ----------
+_core_sitemap_entries = [
+    (f"{SITE}/", anchored),
+    (f"{SITE}/ai-pick/", anchored),
+    (f"{SITE}/table/", anchored),
+    (f"{SITE}/about/", anchored),
+    (f"{SITE}/sponsor/", anchored),
+    (f"{SITE}/subscribe/", anchored),
+    (f"{SITE}/traffic/", anchored),
+    (f"{SITE}/privacy/", anchored),
+    (f"{SITE}/terms/", anchored),
+]
+for i, it in enumerate(items):
+    if not it.get("ad_only"):
+        _lv = str(it.get("last_verified") or anchored).strip()[:10]
+        _core_sitemap_entries.append((f"{SITE}/intel/{slug(i, it.get('name',''))}/", _lv))
+for it in retired:
+    if it.get("detail_slug"):
+        _core_sitemap_entries.append((f"{SITE}/intel/{it['detail_slug']}/", anchored))
 
 # ---------- llms.txt / llms-full.txt ----------
 llms = f"# Token 情报局\n\n> 面向中文用户的免费 AI Token、模型额度与开发工具情报目录。本站只整理、核验并链接到平台入口，不代跑、不镜像。\n\n## 核心页面\n\n- [首页]({SITE}/): 最新免费额度、工具与下架名单。\n- [AI 活动雷达]({SITE}/ai-pick/): 黑客松、竞赛与开发者活动机会。\n- [完整情报表]({SITE}/table/): 逐条列出免费类型、额度摘要、适用地区与截止时间。\n- [关于与核验方法论]({SITE}/about/): 运营主体、核验流程、收录标准与数据开放说明。\n- [合作赞助]({SITE}/sponsor/): 首页广告位刊例价 ¥{AD_PRICE_FROM} / 月起（首屏主位 / 常规位 / 专题冠名三档，季付约 8 折、年付约 6.7 折）、投稿邮箱与合作流程。\n- [订阅新额度提醒]({SITE}/subscribe/): 免费微信群、邮件订阅与作者付费社群三种触达方式，用于接收新上架额度与活动变更提醒。\n- [流量透明]({SITE}/traffic/): 本站访问数据的统计方式、统计区间与当前数值，以及 AITDK / SimilarWeb 等第三方工具为何显示 0 的机制说明（面板样本偏差与 5,000 次展示门槛）。\n- [隐私政策]({SITE}/privacy/): 数据处理与免责说明（无登录、不收集个人信息，仅做匿名访问统计）。\n- [服务条款]({SITE}/terms/): 使用规则、知识产权、第三方链接、广告位标注、免责与责任限制。\n- [完整机器可读目录]({SITE}/llms-full.txt): 当前全部有效条目。\n- [开放数据]({SITE}/data.json): 全量结构化 JSON。\n\n## 使用边界\n\n- 额度、价格、模型和截止时间会变化，以平台最新页面为准。\n- 推广内容单独标注，不参与排序与收录判断。\n"
@@ -2689,6 +2770,23 @@ radar_out = os.path.join(DIST, "ai-pick")
 shutil.rmtree(radar_out, ignore_errors=True)
 shutil.copytree(radar_src, radar_out, ignore=shutil.ignore_patterns("README.md", "SOURCES.md"))
 
+# 生成全部程序化 SEO 专题页、英文站 /en/、活动雷达 SSR 单页与工具页
+_seo_res = seo_engine.build_seo_extensions(HERE, DIST, editorial, anchored, site=SITE)
+
+# 统一写出干净的 sitemap.xml（仅含有效 HTML 规范页 + 真实 lastmod，兼容 indexnow.yml）
+_all_sm = []
+_seen_sm = set()
+for _u, _lm in _core_sitemap_entries + _seo_res["sitemap_entries"]:
+    if _u not in _seen_sm:
+        _seen_sm.add(_u)
+        _all_sm.append((_u, _lm or anchored))
+sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+for _u, _lm in _all_sm:
+    sitemap += f'  <url><loc>{esc(quote(_u, safe=":/?#[]@!$&\'()*+,;=%"))}</loc><lastmod>{esc(_lm)}</lastmod></url>\n'
+sitemap += '</urlset>\n'
+with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
+    f.write(sitemap)
+
 _fav_patched = 0
 _author_patched = 0
 _stat_patched = 0
@@ -2738,4 +2836,4 @@ for _root, _dirs, _files in os.walk(DIST):
             with open(_fp, "w", encoding="utf-8") as f:
                 f.write(_txt)
 
-print(f"built: index + {detail_written} detail pages + table/sponsor/about/privacy/terms/404 + robots/sitemap/llms/data.json/indexnow | items={len(items)} anchor={anchored} | favicon={_fav_patched} author={_author_patched} stats={_stat_patched} newstar={_new_patched} pages")
+print(f"built: index + {detail_written} detail pages + {_seo_res['total_new_pages']} seo/en/event pages + table/sponsor/about/privacy/terms/404 + robots/sitemap({len(_all_sm)})/llms/data.json/indexnow | items={len(items)} anchor={anchored} | favicon={_fav_patched} author={_author_patched} stats={_stat_patched} newstar={_new_patched} pages")
