@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "total": 55,
   "items": [
     {
@@ -121,7 +121,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "注册赠送",
-      "quota": "体验版注册送 300 Credits + 2 周 Pro 试用（每人一次）；每日 100 Credits 自 11-19 起仅向试用期与付费订阅用户开放，免费用户已停发；首购专业版月付 29.9 元（原价 59）含 2,000 Credits；DeepSeek-Flash、Qwen3.8-Flash、GLM-5.3-Flash 均 0.1× 倍率。",
+      "quota": "体验版注册送 300 Credits + 2 周 Pro 试用；MiniMax M4 限免至 12-12 24:00（新注册/付费老用户每日额度内 0×，超出 0.16×）；每日 100 Credits 仅限试用期与付费用户；首购专业版月付 29.9 元含 2,000 Credits。",
       "validity": "官方未公布（以客户端为准）",
       "region": "",
       "gates": [],
@@ -129,8 +129,8 @@
       "sponsored": false,
       "entry_url": "https://t.aliyun.com/U/Ob4f6l",
       "intel_url": "https://t.aliyun.com/U/Ob4f6l",
-      "last_verified": "2026-12-04",
-      "modality": "Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · DeepSeek-V4-Pro · DeepSeek-Flash · GLM-5.3 · GLM-5.3-Flash · Kimi-K3.1-Pro · Kimi-K2.8-Preview · MiniMax-M3.1-Flash · Step-5-Preview",
+      "last_verified": "2026-12-08",
+      "modality": "Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · DeepSeek-V4-Pro · DeepSeek-Flash · GLM-5.3 · GLM-5.3-Flash · Kimi-K3.1-Pro · Kimi-K2.8-Preview · MiniMax-M4（限免） · MiniMax-M3.1-Flash · Step-5-Preview",
       "signup": "",
       "activity_rules": [
         "新用户（体验版）权益：官方文档明确「为期 2 周的专业版试用及 300 Credits」，每账号一次，需绑定手机号并实名；试用到期后不自动续费，仍可用免费基础模型但受每日与每月限额。",
@@ -139,9 +139,10 @@
         "首购特价（2026-12-01 10:00 起，专业版月付 29.9 元份额有限、先到先得）：专业版月付 29.9 元（原价 59）含 2,000 Credits；高级版月付 169 元含 6,000 Credits 另加赠 6,000 Qwen 专属 Credits；年付专业版 637.2 元、高级版 1,825.2 元，首月同样按上表加赠。仅限从未成功付费的 Qoder CN 账户，团队版/企业版/会员卡不适用，能否享 29.9 元以价格页与实际支付为准。",
         "错峰折扣：每日 22:00 至次日 08:00（北京时间），Qwen3.8-Max 0.2×、Qwen3.8-Flash 0.04×，相当于标准倍率 4 折；仅 Pro Trial 及付费档自动生效，免费用户不享受，结束时间官方未公布。",
         "Credits 耗尽后仍可使用免费基础模型，但有每日与每月使用限额；模型倍率即积分折扣（0.5× = 半价），实际可用模型与倍率以客户端为准。",
-        "同期并行活动：匿名模型 HungerG 于 2026-11-23 24:00 至 11 月 30 日 24:00 限时免费（不消耗 Credits、不限次数、无需领取），与本卡注册/首购权益互不影响。"
+        "同期并行活动：匿名模型 HungerG 于 2026-11-23 24:00 至 11 月 30 日 24:00 限时免费（不消耗 Credits、不限次数、无需领取），与本卡注册/首购权益互不影响。",
+        "MiniMax M4 限时免费（2026-12-08 01:00 至 12-12 24:00，北京时间）：Qoder CN 面向新注册用户与个人版付费老用户（专业版/高级版/旗舰版及会员卡）每日自动发放专属免费额度，额度内按 0× 计费、不消耗任何 Credits，余额为 0 亦可调用；额度每日 00:00 重置、当日不结转，同一账号在各 Qoder CN 产品间共享。超出额度可按限时 8 折（0.16×）续用；非试用期的体验版用户与团队版/企业版不参与限免，活动期间仍为 0.16×。自动生效、无需领取。"
       ],
-      "update_source": "自动更新 2026-12-04（巡检：官方 12-01 起首购专业版月付 19.9→29.9 元，高级版首购加赠 6,000 Qwen Credits）",
+      "update_source": "自动更新 2026-12-08（源 diff：Qoder CN 新增 events/minimax-m4-discount，MiniMax M4 于 12-08 01:00–12-12 24:00 限时免费）",
       "detail_slug": "0002eanr",
       "legacy_detail_paths": [
         "/intel/item-001-qoder-cn/",
@@ -372,8 +373,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-04",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · ERNIE-5.5-Flash-Preview · Particle-1 · Flint v1.1 · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-08",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -384,7 +385,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-04（巡检：/api/v1/models 实测 :free 11→12 款、总数 468，Particle-1 重回清单）"
+      "update_source": "自动更新 2026-12-08（巡检：/api/v1/models 实测 :free 12→11 款、总数 471，ERNIE-5.5-Flash 下线、新增 Flint latest 别名）"
     },
     {
       "name": "BazaarLink",
@@ -897,7 +898,7 @@
       "vendor": "",
       "category": "model",
       "free_type": "免费层",
-      "quota": "匿名档免注册、免 API Key 直接调用（约 2 次/分钟）；注册账号后额度更高。免费覆盖 Qwen3.8-27B、Qwen3.5-397B-A17B、Mistral-Small-3.2-24B、Llama-3.3-70B 等 8 款开源模型。",
+      "quota": "匿名免注册、免 API Key 直接调用（每 IP 每模型 2 次/分钟）；API Key 档 400 次/分钟（需 Public Cloud 项目）。覆盖 Qwen3.8-27B、Qwen3.5-397B-A17B、Mistral-Small-3.2-24B、Llama-3.3-70B、Olala-v1.0 系列等开源模型。",
       "validity": "",
       "region": "国际",
       "gates": [],
@@ -906,9 +907,9 @@
       "entry_url": "https://endpoints.ai.cloud.ovh.net/",
       "intel_url": "https://freellm.net/providers/ovhcloud-ai-endpoints",
       "signup": "",
-      "modality": "Qwen3.8-27B · Qwen3.5-397B-A17B · Mistral-Small-3.2-24B · Llama-3.3-70B",
-      "last_verified": "2026-10-09",
-      "update_source": "自动更新 2026-10-09",
+      "modality": "Qwen3.8-27B · Qwen3.5-397B-A17B · Mistral-Small-3.2-24B · Llama-3.3-70B · Olala-v1.0（mini-7A1B / summarise / translate）· Qwen3Guard-Gen 8B / 0.6B",
+      "last_verified": "2026-12-08",
+      "update_source": "自动更新 2026-12-08（巡检：官方目录新增 Olala-v1.0 三款与 Qwen3Guard-Gen 两款；匿名 2 次/分钟免费档不变，400 次/分钟需 Public Cloud 项目）",
       "detail_slug": "0077hrui",
       "added": "2026-10-09"
     },
@@ -1308,11 +1309,11 @@
       "added": "2026-11-09"
     },
     {
-      "name": "LG EXAONE API Platform（K-EXAONE 2.5）",
+      "name": "LG EXAONE API Platform（K-EXAONE）",
       "vendor": "LG AI 研究院（LG AI Research）",
       "category": "model",
       "free_type": "免费层",
-      "quota": "API 现免费开放，K-EXAONE 2.5（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。",
+      "quota": "API 现免费开放，K-EXAONE（750B/激活 31B、512K 上下文）与 EXAONE Tabular 均可调用；每日 86,400 次、每分钟 60 次上限。",
       "validity": "",
       "region": "国际",
       "gates": [],
@@ -1321,11 +1322,11 @@
       "entry_url": "https://docs.exaone.ai/",
       "intel_url": "https://docs.exaone.ai/docs/changelog",
       "signup": "",
-      "modality": "K-EXAONE 2.5（文本 / 工具调用 / 结构化输出 / 代码）· EXAONE Tabular（表格数据预测）",
-      "last_verified": "2026-11-12",
-      "update_source": "自动更新 2026-11-12（新增扫描：官方 changelog 2026-11-09 明确「본 서비스는 현재 무료로 제공됩니다」，现免费开放、未公布截止日）",
+      "modality": "K-EXAONE（文本 / 工具调用 / 结构化输出 / 代码）· EXAONE Tabular（表格数据预测）",
+      "last_verified": "2026-12-08",
+      "update_source": "自动更新 2026-12-08（巡检：官方 changelog 12-07 将 K-EXAONE 2.5 统一更名为 K-EXAONE，额度与限速未变）",
       "activity_rules": [
-        "2026-11-09 起 EXAONE API Platform 开放，官方 changelog 写明「本服务目前免费提供」，覆盖 K-EXAONE 2.5（750B）与 EXAONE Tabular，未公布截止日。",
+        "2026-11-09 起 EXAONE API Platform 开放，官方 changelog 写明「本服务目前免费提供」，覆盖 K-EXAONE（750B，原 K-EXAONE 2.5，2026-12-07 更名）与 EXAONE Tabular，未公布截止日。",
         "注册 LG 账号后在控制台申请 API Key 即可调用，无需绑卡；文档与接口说明为韩文/英文。",
         "限速示例：每分钟 60 次、每日 86,400 次（x-day-rate-limit），超限返回 429；在个人资料「同意及通知管理」中同意使用记录分析可获得更高每日额度。",
         "K-EXAONE 2.5 偏韩语/英语，官方未公布中文能力；文本模型，不支持图像输入。"
@@ -1543,6 +1544,36 @@
       "source_urls": [
         "https://scaledown.ai",
         "https://docs.scaledown.ai/introduction"
+      ]
+    },
+    {
+      "name": "雄安国际 TOKEN 服务平台（个人 1 亿 Tokens）",
+      "vendor": "雄安智算科技 × 中国移动",
+      "category": "model",
+      "free_type": "注册赠送",
+      "quota": "注册实名后 0 元订购个人 Free 档领 1 亿 Tokens（折算额度，对标 100 元/月 Max 档），仅限一次、有效期 1 个月；额度按模型抵扣系数折算（DeepSeek-V4-Flash 约 0.6×、Kimi-K2.6 约 15×）。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://xatokenhub.com",
+      "intel_url": "https://xatokenhub.com",
+      "signup": "注册后完成个人实名（手机扫码人脸识别），在「模型订购 → Token Plan 订阅」选个人版 Free（0 元/个/月）下单，再到该套餐行的「API Key 管理」创建密钥，无需绑卡。",
+      "modality": "ZHENZE/DeepSeek-V4-Flash-0731 · CMSS/GLM-5.3-Flash · ZHENZE/GLM-5.1/5.2/5.3 · CMSS/Kimi-K2.6 等 300+ 模型（OpenAI 兼容）",
+      "last_verified": "2026-12-08",
+      "update_source": "自动更新 2026-12-08（新增扫描：官方域名在线，多源实测口径一致——个人 0 元 1 亿 Tokens、有效期 1 个月、仅限一次、免绑卡）",
+      "detail_slug": "0150uygt",
+      "added": "2026-12-08",
+      "activity_rules": [
+        "额度口径：个人新注册用户 0 元领 1 亿 Tokens、企业新注册用户 0 元领 10 亿 Tokens，均为 Free 套餐、每账号仅限一次、领取后有效期 1 个月，到期清零不结转。企业档需对公打款验证，本卡只写个人档。",
+        "额度按「折算 Tokens」扣减：套餐实际扣减 = 基础 Tokens × 模型抵扣系数（官方示例 Kimi K3 系数 20）。实测低系数模型更耐用，DeepSeek-V4-Flash-0731 约 0.6×、GLM-5.3-Flash 约 0.6×、GLM-5.1/5.2 约 3.5×、GLM-5.3 约 5×、Kimi-K2.6 约 15×，选模型前先看帮助中心的系数表。",
+        "使用范围限制：订购页写明仅限在 Claude Code、OpenCode、OpenClaw 等兼容 AI 工具中交互使用，不可用于自动化脚本或应用后端，违规可停号并追回额度。",
+        "接入方式：OpenAI 兼容，接口地址为 http://xatokenhub.com:30080/tokenplan/v1（http 协议、端口 30080），模型名需带供应商前缀（如 ZHENZE/DeepSeek-V4-Flash-0731）。",
+        "创建 API Key 时「Tokens 数量」需手动填满额（100000000），留空等于给该 Key 设了很小的额度上限；密钥只在创建时完整显示一次。"
+      ],
+      "source_urls": [
+        "https://xatokenhub.com"
       ]
     }
   ],
@@ -2462,6 +2493,14 @@
       "added": "2026-11-27",
       "reviewed_at": "2026-11-27",
       "detail_slug": "0144ovjz"
+    },
+    {
+      "name": "SubQ Savant（Subquadratic 直连 API）",
+      "url": "https://subq.ai",
+      "reason": "官方 pricing 页 2026-12-08 写明「free to use until December 13」（免费窗仅 5 天），但未说明注册是否需绑卡；该模型 1.4 版已由 OpenCode Zen 免费池覆盖（0021agqn），先观望，待官方 FAQ 明确免绑卡或窗口延长再转正。",
+      "reviewed_at": "2026-12-08",
+      "detail_slug": "0151unur",
+      "added": "2026-12-08"
     }
   ],
   "hidden": [
