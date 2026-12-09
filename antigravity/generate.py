@@ -1,5 +1,6 @@
 """Build the screenshot-led Antigravity help page without network dependencies."""
 import html
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -79,6 +80,7 @@ def build(here, dist):
             faq.append({"@type": "Question", "name": i["title"], "acceptedAnswer": {"@type": "Answer", "text": i["summary"] + " " + " ".join(s["text"] for s in i["steps"])}})
     template = (source / "template.html").read_text(encoding="utf-8")
     for key, value in {
+        "ASSET_VERSION": hashlib.sha256((source / "app.js").read_bytes() + (source / "style.css").read_bytes()).hexdigest()[:12],
         "ARTICLES": "\n".join(articles), "TOC": "\n".join(toc), "CATALOG": "\n".join(catalog), "COUNT": str(len(issues)),
         "UPDATED": updated, "UPDATED_LABEL": updated.replace("-", "."),
         "SCHEMA": json.dumps({"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "反重力 Antigravity 使用指南", "url": "https://token-fbi.com/antigravity/", "hasPart": [{"@type": "Article", "headline": i["title"], "url": "https://token-fbi.com/antigravity/#" + i["id"]} for i in issues]}, {"@type": "FAQPage", "mainEntity": faq}]}, ensure_ascii=False).replace("<", "\\u003c"),
