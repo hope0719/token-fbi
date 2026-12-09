@@ -31,3 +31,14 @@
 - 二维码登录：https://support.google.com/accounts/answer/9283368?hl=zh-Hans
 
 Starter Quota 的正文明确区分账号不一致、年龄验证、账号类型和权益同步，不承诺年龄验证解决所有同名报错。关于年龄验证后的实测反馈，参考上述 Deus_Wali 帖子。
+
+## 招行办卡补充
+
+2026-12-09 作者要求补充 Visa 信用卡与储蓄卡的区别和办理经验。储蓄卡当天办理、信用卡顺利时可能约 3 天下卡，标明为作者经验并保留银行审核条件，不写成时效承诺。未提供卡片实拍，不配造假的卡片或操作截图。官方资料用于核对卡种、审核流程和付款条件：
+
+- https://cmbchina.com/ykzn/index.html
+- https://cc.cmbchina.com/card/ty/apply-prods.htm
+- https://xyk.cmbchina.com/LatteSubsite/zhishi/0069.html （2015 年发布的流程说明，不据此承诺当前固定天数）
+- https://support.google.com/googleone/answer/9003634?hl=zh-Hans
+
+按作者要求删除邮件反馈入口。

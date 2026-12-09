@@ -16,7 +16,15 @@
           "height": 526,
           "alt": "Antigravity 提示 Further action is required to use Antigravity，下方有 Verify 与 Sign in again 按钮",
           "caption": "先认准提示：Please verify your account。红框是 Verify（验证），右边的 Sign in again 是重新登录。",
-          "marks": [{"x": 39.9, "y": 34.6, "w": 8.5, "h": 8.2, "label": "Verify（验证）按钮"}],
+          "marks": [
+            {
+              "x": 39.9,
+              "y": 34.6,
+              "w": 8.5,
+              "h": 8.2,
+              "label": "Verify（验证）按钮"
+            }
+          ],
           "source": "https://discuss.ai.google.dev/t/cannot-login-to-antigravity-app-after-browser-auth-asks-verify-but-sms-for-verification-is-not-being-send/169036",
           "source_label": "Google AI 开发者论坛 · 用户界面截图"
         },
@@ -31,13 +39,27 @@
         }
       ],
       "steps": [
-        {"title": "先在 iPhone 的 YouTube 登录同一个账号", "text": "安装官方 YouTube，点头像核对当前 Google 账号。它应当与你正在登录 Antigravity 的账号一致。"},
-        {"title": "用 iPhone 系统自带的“相机”扫描", "text": "在 Antigravity 点 Verify，打开电脑上的当次二维码。拿 iPhone 原相机扫码，点相机识别出的链接；不要使用微信或支付宝扫一扫。"},
-        {"title": "跳到 YouTube 后，完成确认", "text": "按手机上的提示确认，再回到电脑继续登录 Antigravity。只扫到二维码、没有完成手机端确认，还没有走完验证流程。"}
+        {
+          "title": "先在 iPhone 的 YouTube 登录同一个账号",
+          "text": "安装官方 YouTube，点头像核对当前 Google 账号。它应当与你正在登录 Antigravity 的账号一致。"
+        },
+        {
+          "title": "用 iPhone 系统自带的“相机”扫描",
+          "text": "在 Antigravity 点 Verify，打开电脑上的当次二维码。拿 iPhone 原相机扫码，点相机识别出的链接；不要使用微信或支付宝扫一扫。"
+        },
+        {
+          "title": "跳到 YouTube 后，完成确认",
+          "text": "按手机上的提示确认，再回到电脑继续登录 Antigravity。只扫到二维码、没有完成手机端确认，还没有走完验证流程。"
+        }
       ],
       "note": "这条处理的是扫码身份验证。若报错明确写的是地区不支持或年龄未验证，需要处理对应的资格条件；完成扫码本身不等于开通了所有使用资格。",
       "result": "电脑端不再要求这次身份验证，能进入 Antigravity 并发送一条消息。",
-      "sources": [{"label": "Google 官方：使用二维码登录", "url": "https://support.google.com/accounts/answer/9283368?hl=zh-Hans"}]
+      "sources": [
+        {
+          "label": "Google 官方：使用二维码登录",
+          "url": "https://support.google.com/accounts/answer/9283368?hl=zh-Hans"
+        }
+      ]
     },
     {
       "id": "agent-terminated",
@@ -47,22 +69,48 @@
       "summary": "这类实测案例先查节点漂移和实际路由，不要只看节点名字显示的地区。",
       "keywords": "智能体 终止 错误 节点 漂移 路由 地区 重试 网络 Agent terminated error 调试 WorkBuddy Codex",
       "confirmation": "作者已确认案例原因 · 2026-12-09",
-      "images": [{
-        "file": "agent-error.png", "width": 1024, "height": 642,
-        "alt": "反重力会话连续出现智能体执行终止，底部提示框有复制调试信息和重试按钮",
-        "caption": "这是作者教程中的实际报错图。红框是“复制调试信息”，右边是“重试”按钮，不需要反复重试来收集报错。",
-        "marks": [{"x": 51.3, "y": 84.7, "w": 7.6, "h": 3.8, "label": "复制调试信息按钮"}],
-        "source_label": "作者教程原始截图"
-      }],
+      "images": [
+        {
+          "file": "agent-error.png",
+          "width": 1024,
+          "height": 642,
+          "alt": "反重力会话连续出现智能体执行终止，底部提示框有复制调试信息和重试按钮",
+          "caption": "这是作者教程中的实际报错图。红框是“复制调试信息”，右边是“重试”按钮，不需要反复重试来收集报错。",
+          "marks": [
+            {
+              "x": 51.3,
+              "y": 84.7,
+              "w": 7.6,
+              "h": 3.8,
+              "label": "复制调试信息按钮"
+            }
+          ],
+          "source_label": "作者教程原始截图"
+        }
+      ],
       "steps": [
-        {"title": "先检查实际出口，不只看节点名称", "text": "作者已确认的原因是节点漂移，或节点标称在某地区，实际却路由到其他地区。节点列表写着“美国”或“日本”，不能据此确认实际出口。"},
-        {"title": "固定稳定线路，检查自动切换", "text": "检查网络工具是否自动选择最低延迟、自动故障切换，或在后台更换了出口。固定一条实际出口符合服务支持范围的稳定线路，再回到客户端验证。"},
-        {"title": "复制调试信息，交给 WorkBuddy / Codex 核对", "text": "点击截图中的“复制调试信息”，让工具重点检查实际出口与路由。先核对具体错误，不把重启或重装当成已经确定的解法。分享前检查调试信息中是否包含账号或凭据。"}
+        {
+          "title": "先检查实际出口，不只看节点名称",
+          "text": "作者已确认的原因是节点漂移，或节点标称在某地区，实际却路由到其他地区。节点列表写着“美国”或“日本”，不能据此确认实际出口。"
+        },
+        {
+          "title": "固定稳定线路，检查自动切换",
+          "text": "检查网络工具是否自动选择最低延迟、自动故障切换，或在后台更换了出口。固定一条实际出口符合服务支持范围的稳定线路，再回到客户端验证。"
+        },
+        {
+          "title": "复制调试信息，交给 WorkBuddy / Codex 核对",
+          "text": "点击截图中的“复制调试信息”，让工具重点检查实际出口与路由。先核对具体错误，不把重启或重装当成已经确定的解法。分享前检查调试信息中是否包含账号或凭据。"
+        }
       ],
       "prompt": "请帮我分析下面这条 Antigravity 调试信息。先只读排查，重点检查节点是否漂移、节点标称地区与实际出口或路由是否一致。请区分日志已证明的事实与仍需确认的原因；不要修改系统网络设置，也不要重装或删除数据。\n\n调试信息：\n[在这里粘贴已检查过的调试信息]",
       "note": "这里的节点原因来自作者对这类案例的实测确认。相同的通用错误标题也可能出现在其他故障里；如果修正线路后仍报错，继续根据调试信息定位。",
       "result": "确认实际出口稳定后，重新发送一条短消息，智能体能正常返回结果。",
-      "sources": [{"label": "Google 官方：服务地区与登录条件", "url": "https://antigravity.google/docs/faq/"}]
+      "sources": [
+        {
+          "label": "Google 官方：服务地区与登录条件",
+          "url": "https://antigravity.google/docs/faq/"
+        }
+      ]
     },
     {
       "id": "starter-quota",
@@ -72,25 +120,52 @@
       "summary": "先核对订阅账号，再检查年龄验证，重新登录后确认权益是否同步。",
       "keywords": "Pro 付费 订阅 会员 Starter Quota ineligible higher rate limits 年龄 验证 权益 免费",
       "confirmation": "教程与官方资料交叉核对 · 2026-12-09",
-      "images": [{
-        "file": "starter-quota.png", "width": 779, "height": 610,
-        "crop": {"x": 32, "y": 329, "w": 630, "h": 92},
-        "alt": "账号设置的套餐区域显示 Your Plan: Antigravity Starter Quota，并提示不符合更高限额资格",
-        "caption": "对照的是“Your Plan: Antigravity Starter Quota”这一行。图中提示只说明当前权益未生效，不能仅凭这句话确定原因。",
-        "source": "https://discuss.ai.google.dev/t/urgent-quota-lockout-on-new-account/191839",
-        "source_label": "Google AI 开发者论坛 · 套餐区域截图"
-      }],
+      "images": [
+        {
+          "file": "starter-quota.png",
+          "width": 779,
+          "height": 610,
+          "crop": {
+            "x": 32,
+            "y": 329,
+            "w": 630,
+            "h": 92
+          },
+          "alt": "账号设置的套餐区域显示 Your Plan: Antigravity Starter Quota，并提示不符合更高限额资格",
+          "caption": "对照的是“Your Plan: Antigravity Starter Quota”这一行。图中提示只说明当前权益未生效，不能仅凭这句话确定原因。",
+          "source": "https://discuss.ai.google.dev/t/urgent-quota-lockout-on-new-account/191839",
+          "source_label": "Google AI 开发者论坛 · 套餐区域截图"
+        }
+      ],
       "steps": [
-        {"title": "确认付款账号和反重力账号一致", "text": "打开 Google One 检查有效订阅，再核对 Antigravity 当前登录的账号。先排除订阅买在 A 账号、客户端却登录 B 账号的情况。"},
-        {"title": "检查同一个 Google 账号的年龄验证", "text": "打开下方 Google 官方年龄验证页面，核对当前账号，按页面支持的方式完成真实年龄验证。资料中存在验证后恢复权益的案例；成年生日不一定等于已完成年龄核验。"},
-        {"title": "退出后重新登录，再看当前套餐", "text": "完成核对或验证后，退出 Antigravity 并重新登录。仍显示 Starter 时，检查账号类型、地区和订阅具体权益，并联系 Google One 支持核查权益同步；不要因此重复购买订阅。"}
+        {
+          "title": "确认付款账号和反重力账号一致",
+          "text": "打开 Google One 检查有效订阅，再核对 Antigravity 当前登录的账号。先排除订阅买在 A 账号、客户端却登录 B 账号的情况。"
+        },
+        {
+          "title": "检查同一个 Google 账号的年龄验证",
+          "text": "打开下方 Google 官方年龄验证页面，核对当前账号，按页面支持的方式完成真实年龄验证。资料中存在验证后恢复权益的案例；成年生日不一定等于已完成年龄核验。"
+        },
+        {
+          "title": "退出后重新登录，再看当前套餐",
+          "text": "完成核对或验证后，退出 Antigravity 并重新登录。仍显示 Starter 时，检查账号类型、地区和订阅具体权益，并联系 Google One 支持核查权益同步；不要因此重复购买订阅。"
+        }
       ],
       "note": "年龄验证是排查项，不是所有 Starter Quota 问题的唯一原因。Workspace、试用或促销订阅的权益也可能不同。",
       "result": "当前套餐和可用权益与该账号的有效订阅相符。若仍不同，保留套餐截图与版本号提交支持。",
       "sources": [
-        {"label": "Google 官方年龄验证", "url": "https://myaccount.google.com/age-verification"},
-        {"label": "Google 官方：套餐权益", "url": "https://antigravity.google/docs/plans/"},
-        {"label": "开发者论坛：Starter Quota 排查与成功反馈", "url": "https://discuss.ai.google.dev/t/urgent-quota-lockout-on-new-account/191839"}
+        {
+          "label": "Google 官方年龄验证",
+          "url": "https://myaccount.google.com/age-verification"
+        },
+        {
+          "label": "Google 官方：套餐权益",
+          "url": "https://antigravity.google/docs/plans/"
+        },
+        {
+          "label": "开发者论坛：Starter Quota 排查与成功反馈",
+          "url": "https://discuss.ai.google.dev/t/urgent-quota-lockout-on-new-account/191839"
+        }
       ]
     },
     {
@@ -101,21 +176,95 @@
       "summary": "先打开模型菜单里的“查看用量”，区分短周期限额与每周限额。",
       "keywords": "配额 额度 用量 每周 5小时 五小时 刷新 重置 模型 查看用量 usage weekly limit quota Claude Gemini",
       "confirmation": "截图按钮已核对 · 2026-12-09",
-      "images": [{
-        "file": "model-and-quota.png", "width": 1024, "height": 642,
-        "alt": "反重力输入框的模型菜单已打开，菜单底部有查看用量，右侧展示每周和五小时配额剩余",
-        "caption": "作者截图中的入口在输入框旁的模型菜单底部：“查看用量”。右侧面板同时显示每周与 5 小时的剩余额度和刷新时间。",
-        "marks": [{"x": 35.0, "y": 91.5, "w": 18.5, "h": 3.6, "label": "模型菜单底部的查看用量"}],
-        "source_label": "作者教程原始截图；模型名称以当前客户端为准"
-      }],
+      "images": [
+        {
+          "file": "model-and-quota.png",
+          "width": 1024,
+          "height": 642,
+          "alt": "反重力输入框的模型菜单已打开，菜单底部有查看用量，右侧展示每周和五小时配额剩余",
+          "caption": "作者截图中的入口在输入框旁的模型菜单底部：“查看用量”。右侧面板同时显示每周与 5 小时的剩余额度和刷新时间。",
+          "marks": [
+            {
+              "x": 35.0,
+              "y": 91.5,
+              "w": 18.5,
+              "h": 3.6,
+              "label": "模型菜单底部的查看用量"
+            }
+          ],
+          "source_label": "作者教程原始截图；模型名称以当前客户端为准"
+        }
+      ],
       "steps": [
-        {"title": "点开输入框旁的模型名称", "text": "在会话底部打开模型选择菜单，找到截图中的“查看用量”。若新版本布局不同，查看设置中的模型／用量页面。"},
-        {"title": "同时看短周期与每周限额", "text": "分别确认当前模型的剩余额度和刷新时间。短周期额度恢复，不代表已经触达的每周限额也会一起恢复；不要只盯其中一个数字。"},
-        {"title": "按当前账号的提示安排任务", "text": "等待面板提示的刷新时间，或选择当前仍可用、适合任务的模型。具体额度与模型权限以当天客户端和官方套餐说明为准，不套用截图里的百分比。"}
+        {
+          "title": "点开输入框旁的模型名称",
+          "text": "在会话底部打开模型选择菜单，找到截图中的“查看用量”。若新版本布局不同，查看设置中的模型／用量页面。"
+        },
+        {
+          "title": "同时看短周期与每周限额",
+          "text": "分别确认当前模型的剩余额度和刷新时间。短周期额度恢复，不代表已经触达的每周限额也会一起恢复；不要只盯其中一个数字。"
+        },
+        {
+          "title": "按当前账号的提示安排任务",
+          "text": "等待面板提示的刷新时间，或选择当前仍可用、适合任务的模型。具体额度与模型权限以当天客户端和官方套餐说明为准，不套用截图里的百分比。"
+        }
       ],
       "note": "这是入口示意截图，界面和模型列表可能随版本变化。不要把旧截图中的模型、百分比或刷新间隔当成所有账号的固定权益。",
       "result": "你能找到所用模型的当前额度与刷新时间，并判断是额度耗尽还是其他报错。",
-      "sources": [{"label": "Google 官方：配额、刷新与套餐说明", "url": "https://antigravity.google/docs/plans/"}]
+      "sources": [
+        {
+          "label": "Google 官方：配额、刷新与套餐说明",
+          "url": "https://antigravity.google/docs/plans/"
+        }
+      ]
+    },
+    {
+      "id": "cmb-ai-pro",
+      "category": "订阅与额度",
+      "short": "买 Pro 办什么招行卡",
+      "title": "购买 Google AI Pro，招商银行要办什么卡？",
+      "summary": "准备招商银行 Visa 信用卡和储蓄卡：Visa 信用卡用于尝试订阅付款，储蓄卡用于日常资金管理及还款。",
+      "keywords": "购买 谷歌 Google AI Pro 招商银行 招行 Visa VISA 信用卡 储蓄卡 借记卡 办卡 申请 三天 3天 下卡 付款 支付",
+      "confirmation": "作者补充 · 办理条件以银行为准 · 2026-12-09",
+      "images": [],
+      "steps": [
+        {
+          "title": "储蓄卡：到网点办理",
+          "text": "带本人有效身份证件到招商银行网点申请储蓄卡（一卡通）。按作者的办理经验，符合开户条件、资料齐全时，一般到网点当天就能办理；具体材料和能否当场领卡，以网点核验及卡种为准。"
+        },
+        {
+          "title": "Visa 信用卡：需要单独申请",
+          "text": "向银行说明需要带 Visa 标识、支持境外网上支付的信用卡，按银行要求提交申请并等待审核。信用卡和储蓄卡是两张不同的卡，办了储蓄卡不等于已经有 Visa 信用卡。"
+        },
+        {
+          "title": "顺利时可能约 3 天，但要预留审核和寄送时间",
+          "text": "作者补充：Visa 信用卡申请顺利时，可能约 3 天就能下卡。这是可能情况，并非银行承诺；审核、制卡与寄送时间因人和渠道而异，以招行实际通知为准。"
+        },
+        {
+          "title": "收到并激活后，再核对订阅付款",
+          "text": "确认信用卡已激活且支持所需的境外网上交易，再在 Google AI Pro 结账页添加该卡。储蓄卡可用于信用卡还款；不要把普通银联储蓄卡当成 Visa 信用卡填写。"
+        }
+      ],
+      "note": "这是一种办卡准备方案，不表示 Google 要求必须同时持有这两张卡。能否支付成功还取决于具体卡片、Google 付款地区和交易审核，以实际结账结果为准。",
+      "result": "Visa 信用卡已激活、还款方式已安排，并且 Google 订阅页显示付款成功及有效会员资格。",
+      "sources": [
+        {
+          "label": "招商银行：一卡通用卡指南",
+          "url": "https://cmbchina.com/ykzn/index.html"
+        },
+        {
+          "label": "招商银行：信用卡申请产品列表",
+          "url": "https://cc.cmbchina.com/card/ty/apply-prods.htm"
+        },
+        {
+          "label": "招商银行：信用卡申请与审核流程",
+          "url": "https://xyk.cmbchina.com/LatteSubsite/zhishi/0069.html"
+        },
+        {
+          "label": "Google One：付款方式与付款问题",
+          "url": "https://support.google.com/googleone/answer/9003634?hl=zh-Hans"
+        }
+      ]
     }
   ]
 }
