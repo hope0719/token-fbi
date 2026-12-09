@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>反重力 Antigravity 问题答疑：扫码、执行报错与额度 | Token FBI</title>
-  <meta name="description" content="反重力卡住了？对照真实截图，查看扫码验证、智能体执行终止、Starter Quota 和剩余额度的处理方法。作者实测经验与官方资料交叉整理。">
-  <meta property="og:title" content="反重力问题答疑 | Token FBI">
-  <meta property="og:description" content="先对照截图，再按步骤处理。扫码、报错、订阅与额度，一条问题一份解法。">
+  <title>反重力 Antigravity 使用指南：入门教程、使用方法与问题排查 | Token FBI</title>
+  <meta name="description" content="从安装登录到完成第一个任务，按路线学习反重力 Antigravity。收录界面与模型用法、订阅准备，以及配真实截图的常见问题排查。">
+  <meta property="og:title" content="反重力使用指南 | Token FBI">
+  <meta property="og:description" content="入门有路线，使用有方法，遇到问题有图可查。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://token-fbi.com/antigravity/">
   <meta property="og:image" content="https://token-fbi.com/img/logo.png">
@@ -16,41 +16,45 @@
   <script type="application/ld+json">{{SCHEMA}}</script>
 </head>
 <body>
-  <a class="skip" href="#questions">跳到问题列表</a>
+  <a class="skip" href="#catalog">跳到内容目录</a>
   <header class="topbar"><div class="topbar-inner">
     <a class="brand" href="/" aria-label="Token FBI 首页"><img src="/img/logo.png" width="32" height="32" alt="">Token FBI</a>
-    <span class="section-name">反重力答疑</span>
-    <nav aria-label="站点导航"><a href="/">免费 AI 额度</a><a href="https://antigravity.google/docs/" target="_blank" rel="noopener noreferrer">官方文档</a></nav>
+    <a class="section-name" href="#home">反重力指南</a>
+    <nav aria-label="站点导航"><a href="#catalog">搜索内容</a><a href="https://antigravity.google/docs/" target="_blank" rel="noopener noreferrer">官方文档 ↗</a></nav>
   </div></header>
   <main class="page">
-    <div class="intro">
-      <p class="breadcrumb"><a href="/">Token FBI</a><span>/</span>Antigravity 帮助</p>
-      <h1>反重力<span>问题答疑</span></h1>
-      <p class="intro-text">对照截图找问题，照着步骤来解决。</p>
-      <p class="edition">刘同学整理 <span>·</span> {{COUNT}} 个常见问题 <span>·</span> 更新于 <time datetime="{{UPDATED}}">{{UPDATED_LABEL}}</time></p>
-      <div class="search-area" role="search">
-        <label for="question-search">你遇到了什么提示？</label>
-        <div class="search-input"><input id="question-search" type="search" placeholder="搜索报错、扫码、Starter Quota、额度…" autocomplete="off" spellcheck="false"><button id="clear-search" type="button" hidden>清空</button><kbd aria-hidden="true">/</kbd></div>
-      </div>
-      <div class="filters" role="group" aria-label="按问题类型筛选">
-        <button type="button" data-filter="全部" aria-pressed="true">全部问题 <span>{{COUNT}}</span></button>
-        <button type="button" data-filter="登录与验证" aria-pressed="false">登录与验证</button>
-        <button type="button" data-filter="网络与报错" aria-pressed="false">网络与报错</button>
-        <button type="button" data-filter="订阅与额度" aria-pressed="false">订阅与额度</button>
-      </div>
-    </div>
-    <div class="reading-layout">
-      <aside class="sidebar" aria-label="本页问题目录">
-        <div class="sidebar-sticky"><p class="sidebar-title">快速找到问题</p><nav>{{TOC}}</nav><p class="sidebar-note">先认准截图里的提示，<br>再看下面的解决方法。</p></div>
-      </aside>
-      <div id="questions" class="questions" tabindex="-1">
-        <p class="results" role="status" aria-live="polite">共 {{COUNT}} 个问题</p>
-        {{ARTICLES}}
-        <div id="empty-state" class="empty-state" hidden><h2>暂时没有找到这条问题</h2><p>试试报错里的英文关键词，或清空筛选查看全部。</p><button type="button" id="reset-all">查看全部问题</button></div>
+    <section class="intro" id="home" aria-labelledby="guide-title">
+      <p class="breadcrumb"><a href="/">Token FBI</a><span>/</span>Antigravity</p>
+      <h1 id="guide-title">反重力<span>使用指南</span></h1>
+      <p class="intro-text">从第一次打开，到用它完成自己的任务。</p>
+      <p class="edition">刘同学整理 <span>·</span> 入门教程 / 使用方法 / 问题排查 <span>·</span> <time datetime="{{UPDATED}}">{{UPDATED_LABEL}}</time> 更新</p>
+    </section>
+    <div class="guide-layout">
+      <aside class="sidebar" aria-label="指南目录"><div class="sidebar-sticky">
+        <a class="overview-link" href="#home">指南首页</a>
+        <p class="sidebar-title">内容目录</p><nav>{{TOC}}</nav>
+        <p class="sidebar-note">按顺序学会使用，<br>也可以直接查找一篇。</p>
+      </div></aside>
+      <div class="guide-main">
+        <div id="overview">
+          <section class="start-path" aria-labelledby="start-title">
+            <div class="path-heading"><p class="section-kicker">第一次用？从这里开始</p><h2 id="start-title">先完成一个任务，<br>再逐步用熟。</h2><p>先安装和登录，再用一个小任务认识工作方式。</p></div>
+            <ol class="path-list"><li><a href="#install-login"><span class="path-number">01</span><span><strong>安装与登录</strong><small>下载官方应用，进入工作台</small></span><span aria-hidden="true">↗</span></a></li><li><a href="#first-task"><span class="path-number">02</span><span><strong>完成第一个任务</strong><small>选一个文件夹，做一份资料索引</small></span><span aria-hidden="true">↗</span></a></li><li><a href="#interface-models"><span class="path-number">03</span><span><strong>认识界面与模型</strong><small>找到项目、会话与模型入口</small></span><span aria-hidden="true">↗</span></a></li></ol>
+          </section>
+          <section class="library" id="catalog" aria-labelledby="library-title">
+            <h2 id="library-title">找到你现在需要的那一篇</h2>
+            <div class="search-area" role="search"><label for="question-search">搜索教程、用法或报错</label><div class="search-input"><input id="question-search" type="search" placeholder="试试：安装、模型、扫码、Visa…" autocomplete="off" spellcheck="false"><button id="clear-search" type="button" hidden>清空</button><kbd aria-hidden="true">/</kbd></div></div>
+            <div class="filters" role="group" aria-label="按内容类型筛选"><button type="button" data-filter="全部" aria-pressed="true">全部内容 <span>{{COUNT}}</span></button><button type="button" data-filter="入门教程" aria-pressed="false">入门教程</button><button type="button" data-filter="使用方法" aria-pressed="false">使用方法</button><button type="button" data-filter="问题排查" aria-pressed="false">问题排查</button></div>
+            <p class="results" role="status" aria-live="polite">共 {{COUNT}} 篇内容</p>
+            <div class="catalog-grid">{{CATALOG}}</div>
+            <div id="empty-state" class="empty-state" hidden><h2>暂时没有找到相关内容</h2><p>试试更短的关键词，或清空筛选查看全部。</p><button type="button" id="reset-all">查看全部内容</button></div>
+          </section>
+        </div>
+        <div id="reader"><div class="reader-toolbar"><a href="#home">返回指南目录</a><span id="reading-label">阅读文章</span></div>{{ARTICLES}}<nav class="reader-next" aria-label="继续阅读"><a id="previous-article" href="#home">上一篇</a><a id="next-article" href="#home">下一篇</a></nav></div>
       </div>
     </div>
   </main>
-  <footer class="site-footer"><div><a class="brand-text" href="/">Token FBI</a><p>独立整理的反重力使用答疑，与 Google 无官方关联。<br>截图用于识别界面；版本、资格与权益以官方当前说明为准。</p></div><nav aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/terms/">服务条款</a><a href="#">回到顶部</a></nav></footer>
+  <footer class="site-footer"><div><a class="brand-text" href="/">Token FBI</a><p>独立整理的反重力使用指南，与 Google 无官方关联。<br>截图用于识别界面；版本、资格与权益以官方当前说明为准。</p></div><nav aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/terms/">服务条款</a><a href="#home">指南首页</a></nav></footer>
   <dialog id="image-dialog" aria-labelledby="image-title"><div class="dialog-bar"><p id="image-title">截图详情</p><button type="button" id="close-dialog" aria-label="关闭截图">关闭 <kbd>Esc</kbd></button></div><div id="dialog-frame"><img id="dialog-image" alt=""></div><p id="dialog-caption"></p></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>

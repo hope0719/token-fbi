@@ -42,3 +42,11 @@ Starter Quota 的正文明确区分账号不一致、年龄验证、账号类型
 - https://support.google.com/googleone/answer/9003634?hl=zh-Hans
 
 按作者要求删除邮件反馈入口。
+
+## 使用指南改版（2026-12-09）
+
+- 首页改为学习路线和内容目录，文章按入门教程、使用方法、问题排查组织，保留原有文章锚点。
+- 下载安装、项目和模型入口结合作者现有教程与当前官方文档整理。第一个资料索引任务为本站编写的入门练习，不宣称是作者原教程截图或真实案例。
+- 官方核对：https://antigravity.google/docs/getting-started/ 、https://antigravity.google/docs/projects/ 、https://antigravity.google/docs/models/ 、https://antigravity.google/download/ 。
+- 作者明确更正：储蓄卡是 Visa 储蓄卡，可直接用于付款；不再写成普通储蓄卡只用于还款。当地卡种供给、币种、余额要求需向银行确认，不推断。
+- 作者明确要求不设置中文，不推荐反重力汉化。删除该拟议教程，入门说明建议保留原版英文界面。

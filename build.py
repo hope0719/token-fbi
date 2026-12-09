@@ -1066,7 +1066,7 @@ img{max-width:100%}
     <div>
       <h2>资源</h2>
       <a href="/table/">完整情报表</a>
-      <a href="/antigravity/">反重力问题答疑</a>
+      <a href="/antigravity/">反重力使用指南</a>
       <a href="https://github.com/hope0719/token-fbi" target="_blank" rel="noopener">GitHub 仓库</a>
       <a href="/data.json" target="_blank" rel="noopener">开放数据 data.json</a>
       <a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a>
@@ -2892,7 +2892,7 @@ _seo_res = seo_engine.build_seo_extensions(HERE, DIST, editorial, anchored, site
 _antigravity_entries = build_antigravity(HERE, DIST)
 _core_sitemap_entries.extend(_antigravity_entries)
 with open(os.path.join(DIST, "llms.txt"), "a", encoding="utf-8") as _guide_llms:
-    _guide_llms.write(f"\n## 工具答疑\n\n- [反重力 Antigravity 问题答疑]({SITE}/antigravity/): 扫码验证、执行报错、Starter Quota 与额度查看，配真实界面截图和分步处理方法。\n")
+    _guide_llms.write(f"\n## 使用指南\n\n- [反重力 Antigravity 使用指南]({SITE}/antigravity/): 下载安装、入门教程、日常用法、订阅准备及常见问题排查。\n")
 
 # 统一写出干净的 sitemap.xml（仅含有效 HTML 规范页 + 真实 lastmod，兼容 indexnow.yml）
 _all_sm = []
