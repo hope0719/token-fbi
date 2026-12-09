@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "total": 55,
   "items": [
     {
@@ -460,8 +460,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-06",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Tinsel Alpha Free · SubQ Savant 1.4 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
+      "last_verified": "2026-12-09",
+      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13 Free",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -472,13 +472,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-06（巡检：docs/zen 免费池 11→13 款，新增 Tinsel Alpha Free 与 SubQ Savant 1.4 Free）",
+      "update_source": "自动更新 2026-12-09（巡检：docs/zen 免费池构成轮换，Tinsel Alpha 下线、新增 Muse Ember 1.1 Free、Jev 1.13 转免费，仍 13 款）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、Tinsel Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13。",
+        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13、Muse Ember 1.1。2026-12-09 复核：Tinsel Alpha 已下线，Jev 1.13 转为免费，Muse Ember 1.1 新增（仅部分地区、另设每日请求上限）。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
