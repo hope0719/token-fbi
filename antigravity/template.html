@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>反重力 Antigravity 问题答疑：扫码、执行报错与额度 | Token FBI</title>
+  <meta name="description" content="反重力卡住了？对照真实截图，查看扫码验证、智能体执行终止、Starter Quota 和剩余额度的处理方法。作者实测经验与官方资料交叉整理。">
+  <meta property="og:title" content="反重力问题答疑 | Token FBI">
+  <meta property="og:description" content="先对照截图，再按步骤处理。扫码、报错、订阅与额度，一条问题一份解法。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://token-fbi.com/antigravity/">
+  <meta property="og:image" content="https://token-fbi.com/img/logo.png">
+  <link rel="canonical" href="https://token-fbi.com/antigravity/">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script type="application/ld+json">{{SCHEMA}}</script>
+</head>
+<body>
+  <a class="skip" href="#questions">跳到问题列表</a>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="/" aria-label="Token FBI 首页"><img src="/img/logo.png" width="32" height="32" alt="">Token FBI</a>
+    <span class="section-name">反重力答疑</span>
+    <nav aria-label="站点导航"><a href="/">免费 AI 额度</a><a href="https://antigravity.google/docs/" target="_blank" rel="noopener noreferrer">官方文档</a></nav>
+  </div></header>
+  <main class="page">
+    <div class="intro">
+      <p class="breadcrumb"><a href="/">Token FBI</a><span>/</span>Antigravity 帮助</p>
+      <h1>反重力<span>问题答疑</span></h1>
+      <p class="intro-text">对照截图找问题，照着步骤来解决。</p>
+      <p class="edition">刘同学整理 <span>·</span> {{COUNT}} 个常见问题 <span>·</span> 更新于 <time datetime="{{UPDATED}}">{{UPDATED_LABEL}}</time></p>
+      <div class="search-area" role="search">
+        <label for="question-search">你遇到了什么提示？</label>
+        <div class="search-input"><input id="question-search" type="search" placeholder="搜索报错、扫码、Starter Quota、额度…" autocomplete="off" spellcheck="false"><button id="clear-search" type="button" hidden>清空</button><kbd aria-hidden="true">/</kbd></div>
+      </div>
+      <div class="filters" role="group" aria-label="按问题类型筛选">
+        <button type="button" data-filter="全部" aria-pressed="true">全部问题 <span>{{COUNT}}</span></button>
+        <button type="button" data-filter="登录与验证" aria-pressed="false">登录与验证</button>
+        <button type="button" data-filter="网络与报错" aria-pressed="false">网络与报错</button>
+        <button type="button" data-filter="订阅与额度" aria-pressed="false">订阅与额度</button>
+      </div>
+    </div>
+    <div class="reading-layout">
+      <aside class="sidebar" aria-label="本页问题目录">
+        <div class="sidebar-sticky"><p class="sidebar-title">快速找到问题</p><nav>{{TOC}}</nav><p class="sidebar-note">先认准截图里的提示，<br>再看下面的解决方法。</p><a class="feedback-link" href="mailto:1821522570@qq.com?subject=Antigravity%20%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88">反馈新问题</a></div>
+      </aside>
+      <div id="questions" class="questions" tabindex="-1">
+        <p class="results" role="status" aria-live="polite">共 {{COUNT}} 个问题</p>
+        {{ARTICLES}}
+        <div id="empty-state" class="empty-state" hidden><h2>暂时没有找到这条问题</h2><p>试试报错里的英文关键词，或清空筛选查看全部。</p><button type="button" id="reset-all">查看全部问题</button></div>
+        <section class="contact"><h2>还没找到你的问题？</h2><p>发来完整报错、客户端版本、电脑系统和已尝试的方法。截图请先遮住邮箱、验证码、密钥等个人信息。</p><a href="mailto:1821522570@qq.com?subject=Antigravity%20%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88">把问题发给刘同学</a></section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div><a class="brand-text" href="/">Token FBI</a><p>独立整理的反重力使用答疑，与 Google 无官方关联。<br>截图用于识别界面；版本、资格与权益以官方当前说明为准。</p></div><nav aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/terms/">服务条款</a><a href="#">回到顶部</a></nav></footer>
+  <dialog id="image-dialog" aria-labelledby="image-title"><div class="dialog-bar"><p id="image-title">截图详情</p><button type="button" id="close-dialog" aria-label="关闭截图">关闭 <kbd>Esc</kbd></button></div><div id="dialog-frame"><img id="dialog-image" alt=""></div><p id="dialog-caption"></p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

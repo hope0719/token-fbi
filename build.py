@@ -24,6 +24,7 @@ import json, html, os, re, shutil
 from datetime import date, datetime, time, timedelta, timezone
 from urllib.parse import quote
 import seo_engine
+from antigravity.generate import build as build_antigravity
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "data.json")
@@ -1065,6 +1066,7 @@ img{max-width:100%}
     <div>
       <h2>资源</h2>
       <a href="/table/">完整情报表</a>
+      <a href="/antigravity/">反重力问题答疑</a>
       <a href="https://github.com/hope0719/token-fbi" target="_blank" rel="noopener">GitHub 仓库</a>
       <a href="/data.json" target="_blank" rel="noopener">开放数据 data.json</a>
       <a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a>
@@ -2887,6 +2889,10 @@ shutil.copytree(radar_src, radar_out, ignore=shutil.ignore_patterns("README.md",
 
 # 生成全部程序化 SEO 专题页、英文站 /en/、活动雷达 SSR 单页与工具页
 _seo_res = seo_engine.build_seo_extensions(HERE, DIST, editorial, anchored, site=SITE)
+_antigravity_entries = build_antigravity(HERE, DIST)
+_core_sitemap_entries.extend(_antigravity_entries)
+with open(os.path.join(DIST, "llms.txt"), "a", encoding="utf-8") as _guide_llms:
+    _guide_llms.write(f"\n## 工具答疑\n\n- [反重力 Antigravity 问题答疑]({SITE}/antigravity/): 扫码验证、执行报错、Starter Quota 与额度查看，配真实界面截图和分步处理方法。\n")
 
 # 统一写出干净的 sitemap.xml（仅含有效 HTML 规范页 + 真实 lastmod，兼容 indexnow.yml）
 _all_sm = []
