@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "total": 55,
   "items": [
     {
@@ -373,8 +373,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-08",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-10",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -385,7 +385,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-08（巡检：/api/v1/models 实测 :free 12→11 款、总数 471，ERNIE-5.5-Flash 下线、新增 Flint latest 别名）"
+      "update_source": "自动更新 2026-12-10（新增扫描：/api/v1/models 实测 :free 11→12 款、总数 475，新增 meta/muse-ember-1.1:free）"
     },
     {
       "name": "BazaarLink",
@@ -460,8 +460,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-09",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13 Free",
+      "last_verified": "2026-12-10",
+      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 1.1 Free · Jev 1.13 Free",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -472,13 +472,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-09（巡检：docs/zen 免费池构成轮换，Tinsel Alpha 下线、新增 Muse Ember 1.1 Free、Jev 1.13 转免费，仍 13 款）",
+      "update_source": "自动更新 2026-12-10（源 diff：OpenCode 官方免费池 Flint 40B 换为 Flint 1.1 Free，仍 13 款；新增 DeepSeek Flash Ultra Fast 为付费模型）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 40B、Jev 1.13、Muse Ember 1.1。2026-12-09 复核：Tinsel Alpha 已下线，Jev 1.13 转为免费，Muse Ember 1.1 新增（仅部分地区、另设每日请求上限）。",
+        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1 Free、Jev 1.13、Muse Ember 1.1。2026-12-09 复核：Tinsel Alpha 已下线，Jev 1.13 转为免费，Muse Ember 1.1 新增（仅部分地区、另设每日请求上限）。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
@@ -1575,6 +1575,35 @@
       "source_urls": [
         "https://xatokenhub.com"
       ]
+    },
+    {
+      "name": "JigsawStack（结构化输出 API）",
+      "vendor": "JigsawStack",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "免费层 $0/月：每月 100 万 tokens、全模型可用；限 1 项目 1 成员、日志留存 2 天，页脚须挂官方徽章。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://jigsawstack.com",
+      "intel_url": "https://jigsawstack.com/pricing",
+      "signup": "在 jigsawstack.com 注册后进入 Dashboard 创建 API Key 即可调用免费层。",
+      "modality": "全模型（OCR / 网页抓取 / 搜索等结构化输出 API）",
+      "last_verified": "2026-12-10",
+      "update_source": "自动更新 2026-12-10（新增扫描：官方定价页 FREE 档每月 100 万 tokens，条件为页脚挂徽章）",
+      "activity_rules": [
+        "官方定价页 FREE 档为 $0/月：1M tokens/月、全模型可用、2 天日志留存、1 个项目与 1 名团队成员。",
+        "免费条件：须在网站页脚放置 Powered by JigsawStack 徽章，官方 badge 文档要求最小宽度 150px。",
+        "额度按月重置；超出免费额度后的处理方式以官方定价页与控制台实时提示为准。"
+      ],
+      "source_urls": [
+        "https://jigsawstack.com/pricing",
+        "https://jigsawstack.com/docs/additional-resources/jigsawstack-badge"
+      ],
+      "detail_slug": "0152pluz",
+      "added": "2026-12-10"
     }
   ],
   "retired": [
@@ -2501,6 +2530,14 @@
       "reviewed_at": "2026-12-08",
       "detail_slug": "0151unur",
       "added": "2026-12-08"
+    },
+    {
+      "name": "Infinall AI（年末 0 积分不限量）",
+      "url": "https://infinall.ai/pricing",
+      "reason": "2026-12-10 自动更新新增：官方定价页 Free 档 $0/月、明确 No card required，Year End offer 期间 Free 与 Pro 两档均标 Unlimited, 0 credits；含 Lite 活动图/视频生成、54 种人声与 Infinall Chat Auto 0 积分无限用。只入观望原因：① 消费级营销 Agent 积分制、无公开 API，按惯例先观望；② 官方页未写年末活动截止日，第三方称活动后 Free 档回到每月 1,000 积分，口径待官方确认；③ 生成物限定在站内工作台，不能接自有程序。",
+      "reviewed_at": "2026-12-10",
+      "detail_slug": "0153qnek",
+      "added": "2026-12-10"
     }
   ],
   "hidden": [
