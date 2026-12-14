@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "total": 55,
   "items": [
     {
@@ -373,8 +373,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-10",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-14",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -385,7 +385,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-10（新增扫描：/api/v1/models 实测 :free 11→12 款、总数 475，新增 meta/muse-ember-1.1:free）"
+      "update_source": "自动更新 2026-12-14（源 diff/巡检：/api/v1/models 实测 :free 12→11 款、总数 466，Particle-1 取消 :free 免费变体）"
     },
     {
       "name": "BazaarLink",
@@ -452,7 +452,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费模型 13 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、SubQ Savant 1.4 等），均标 limited time、未公布截止日。",
+      "quota": "免费模型 12 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning/Super VL、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13、Muse Ember 1.1、SubQ Savant 1.4），均标 limited time、未公布截止日。",
       "validity": "免费名单滚动轮换，以 /models 实时列表为准",
       "region": "",
       "gates": [],
@@ -460,8 +460,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-10",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 1.1 Free · Jev 1.13 Free",
+      "last_verified": "2026-12-14",
+      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Big Pickle · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free · Muse Ember 1.1 Free · SubQ Savant 1.4 Free",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -472,13 +472,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-10（源 diff：OpenCode 官方免费池 Flint 40B 换为 Flint 1.1 Free，仍 13 款；新增 DeepSeek Flash Ultra Fast 为付费模型）",
+      "update_source": "自动更新 2026-12-14（巡检：官方 docs/console/models 免费池 13→12 款，Seaglass Alpha 下线）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/zen 的 Free models 段为准，共 13 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Seaglass Alpha、SubQ Savant 1.4、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1 Free、Jev 1.13、Muse Ember 1.1。2026-12-09 复核：Tinsel Alpha 已下线，Jev 1.13 转为免费，Muse Ember 1.1 新增（仅部分地区、另设每日请求上限）。",
+        "免费模型以 docs/console/models 的 Free models 段为准，共 12 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Tidepool Alpha Free、Iceman Free、Flint 1.1 Free、Jev 1.13 Free、Muse Ember 1.1 Free、SubQ Savant 1.4 Free。2026-12-14 复核：Seaglass Alpha 已从免费池移除，其余 11 款不变；Muse Ember 1.1 有部分地区与每日请求上限。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
@@ -1604,6 +1604,35 @@
       ],
       "detail_slug": "0152pluz",
       "added": "2026-12-10"
+    },
+    {
+      "name": "Prior Labs TabPFN API（Free 档）",
+      "vendor": "Prior Labs",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "Free 档每日/每月各 500 万 tokens（新户前 14 天每月 2000 万），无截止日，含 TabPFN-4-Plus。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://priorlabs.ai/pricing",
+      "intel_url": "https://docs.priorlabs.ai/api-reference/metering",
+      "signup": "在 priorlabs.ai/pricing 点 Get an API key，用邮箱注册即可取得免费 API Key；官方文档未要求绑卡。",
+      "modality": "TabPFN-4-Plus（含 Thinking 模式）· Python SDK / REST API / MCP（表格数据预测）",
+      "last_verified": "2026-12-14",
+      "update_source": "自动更新 2026-12-14（新增扫描：官方定价页 Free 档 + metering 文档确认每日 500 万、每月 500 万 tokens、新户前 14 天 2000 万，无截止日）",
+      "activity_rules": [
+        "官方 metering 文档：每日 token 池 500 万（UTC 零点重置），每月 token 池 500 万（每月 1 日 UTC 零点重置）；新注册标准账号前 14 天每月池为 2000 万。",
+        "token 为计算量单位而非文本字数；TabPFN-4 单次计费最低 1 万 tokens，超限请求返回 429 并按提示时间重置。",
+        "Free 档包含 TabPFN-4-Plus 与 Thinking 模式，可使用 Python SDK、REST API 与 MCP；账号实际额度以 Usage page 为准。"
+      ],
+      "source_urls": [
+        "https://priorlabs.ai/pricing",
+        "https://docs.priorlabs.ai/api-reference/metering"
+      ],
+      "detail_slug": "0154zobk",
+      "added": "2026-12-14"
     }
   ],
   "retired": [
@@ -2538,6 +2567,14 @@
       "reviewed_at": "2026-12-10",
       "detail_slug": "0153qnek",
       "added": "2026-12-10"
+    },
+    {
+      "name": "AskCodi（免费 100 万 tokens/月 + AI Gateway）",
+      "url": "https://www.askcodi.com/pricing",
+      "reason": "2026-12-14 自动更新新增：官方定价页 Free forever 档为每月 100 万 tokens、免绑卡、无截止日、无每日上限；AI Gateway 提供 OpenAI 兼容端点 api.askcodi.com/v1，可用第三方模型。只入观望原因：属 OpenAI 兼容聚合网关，与已收录的 OpenRouter 等同类；免费额度需先确认是否同时覆盖 Builder 与 Gateway 全模型，以及中国大陆可用性，观察后再决定是否上首页。",
+      "reviewed_at": "2026-12-14",
+      "detail_slug": "0155azve",
+      "added": "2026-12-14"
     }
   ],
   "hidden": [
