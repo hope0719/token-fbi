@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "total": 55,
   "items": [
     {
@@ -1633,6 +1633,35 @@
       ],
       "detail_slug": "0154zobk",
       "added": "2026-12-14"
+    },
+    {
+      "name": "面壁智能 ModelBest 开放平台（MiniCPM-V 限时免费）",
+      "vendor": "面壁智能（ModelBest）",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "MiniCPM-V-4.7-1B/35B-A3B 与 MiniCPM-OCR-1.0/Jev 输入输出限时免费、不扣积分，256K 上下文；新户另送 100 积分，官方变动前一周公告、无明确截止日。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://platform.modelbest.ai/console/docs/models",
+      "intel_url": "https://www.aipromonow.com/promos/modelbest-minicpm-v-4-7-free-api",
+      "signup": "国内站 platform.modelbest.cn 用大陆手机号验证码登录（邮箱注册也需绑手机号），控制台创建 API Key，接口 https://api.modelbest.cn/v1；国际站 api.modelbest.ai 支持邮箱/Google/GitHub 注册免手机号。",
+      "modality": "MiniCPM-V-4.7-1B · MiniCPM-V-4.7-35B-A3B · MiniCPM-OCR-1.0 · MiniCPM-OCR-Jev（文本/图片/视频输入、256K 上下文）",
+      "last_verified": "2026-12-15",
+      "update_source": "自动更新 2026-12-15（新增扫描：官方价格页 platform.modelbest.ai/console/docs/models 四款模型标 Free for a limited time、输入输出 0 积分）",
+      "activity_rules": [
+        "官方模型与价格页（platform.modelbest.ai/console/docs/models，更新 2026-11-12）：MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B、MiniCPM-OCR-1.0、MiniCPM-OCR-Jev 输入价与输出价均标 Free for a limited time（0 积分），其余模型按量计费。",
+        "两款视觉模型均支持文本、图片、视频输入，256K 上下文，默认关闭深度思考，可加 chat_template_kwargs.enable_thinking=true 开启；兼容 OpenAI 格式，国内站另兼容 Anthropic 格式。",
+        "限时免费未公布截止日期，平台称模型与价格变动提前一周公告；新用户注册另送 100 积分可用于其他付费模型。接口 base URL：国内 https://api.modelbest.cn/v1，国际 https://api.modelbest.ai/v1。"
+      ],
+      "source_urls": [
+        "https://platform.modelbest.ai/console/docs/models",
+        "https://www.aipromonow.com/promos/modelbest-minicpm-v-4-7-free-api"
+      ],
+      "added": "2026-12-15",
+      "detail_slug": "0156sacp"
     }
   ],
   "retired": [
@@ -2575,6 +2604,14 @@
       "reviewed_at": "2026-12-14",
       "detail_slug": "0155azve",
       "added": "2026-12-14"
+    },
+    {
+      "name": "Sail Research（Free Plan 每月 $5 Credits）",
+      "url": "https://freetokens.custats.info/",
+      "reason": "2026-12-15 自动更新新增：freetokens 索引收录 Sail Research Free Plan——每月 $5 credits、可用于按量 open-model 推理、corroborated、需注册、官方标 ongoing；但状态仍为 under review，且缺乏官方一手定价页佐证与大陆可用性确认，先入观望区，待官方页直读核实后再决定是否上首页。",
+      "reviewed_at": "2026-12-15",
+      "added": "2026-12-15",
+      "detail_slug": "0157hudg"
     }
   ],
   "hidden": [
