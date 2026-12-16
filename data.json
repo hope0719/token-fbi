@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total": 55,
   "items": [
     {
@@ -1459,33 +1459,6 @@
       ]
     },
     {
-      "name": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
-      "vendor": "中国电信",
-      "category": "model",
-      "free_type": "限时活动",
-      "quota": "10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。",
-      "validity": "2026-12-15",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://www.teleai.com.cn/",
-      "intel_url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169720.html",
-      "signup": "手机号注册天翼 AI 开放平台并完成实名，首页横幅点「立即领取」得券；10 日内在 PC 端星辰 MaaS → 开通管理用券核销 0 元开通资源包，再建 API Key。",
-      "modality": "Xing4.1-Preview（285B/激活 17B、约 1M 上下文、OpenAI 兼容）",
-      "last_verified": "2026-12-03",
-      "update_source": "自动更新 2026-12-03（新增扫描：中国电信官方稿 + 领券页，11-27–12-15 每账号 10 亿 Tokens 券）",
-      "detail_slug": "0148iskk",
-      "added": "2026-12-03",
-      "activity_rules": [
-        "领券窗口：2026-11-27 00:00 至 12-15 23:59，每个账号限领一次，重复领取不再发放。",
-        "领到的是核销券不是额度：须在 10 日内于 PC 端「星辰 MaaS 模型服务平台 → 开通管理」用券核销，逾期作废。",
-        "核销后资源包有效期 1 个月，额度仅可用于 Xing4.1-Preview，其他模型无法使用。",
-        "Xing4.1-Preview 为文本模型，不支持图片输入；接口兼容 OpenAI，Base URL 为 https://api-maas.teleai.com.cn/v1。",
-        "核销时注意勿勾选「按量后付费」，否则额度用尽会自动转按量计费。"
-      ]
-    },
-    {
       "name": "智谱 AutoClaw（澳龙）新用户注册送 Token",
       "vendor": "智谱",
       "category": "tool",
@@ -1880,6 +1853,13 @@
       "url": "https://qoder.com.cn",
       "reason": "HungerG 匿名模型限免窗口为 2026-11-23 24:00 至 11-30 24:00（北京时间），官方活动文档 2026-12-01 仍为该口径、未发布延期；窗口结束后该模型恢复按 Credits 计费，暂无免费额度，移入已下架。Qoder CN 每日 10:00 领 100 Credits 与新户 300 Credits 体验仍在，见 Qoder 卡。",
       "detail_slug": "0142dzha",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
+      "url": "https://www.teleai.com.cn/",
+      "reason": "领券窗口 2026-11-27 00:00 至 12-15 23:59 已关闭（官方领券页 + IT之家/ai345/华军/羊毛Go 多源一致），未延期、无后续免费层，新用户已无法领取该 10 亿 Tokens 券。已领券用户仍可在领券后 10 日内核销、核销后资源包 1 个月有效。",
+      "detail_slug": "0148iskk",
       "legacy_detail_paths": []
     }
   ],
@@ -2612,6 +2592,14 @@
       "reviewed_at": "2026-12-15",
       "added": "2026-12-15",
       "detail_slug": "0157hudg"
+    },
+    {
+      "name": "金山云星流（模型 API 服务）",
+      "url": "https://ksp.console.ksyun.com/",
+      "reason": "2026-12-16 新增扫描：官方《模型API服务计费说明》（docs.ksyun.com/documents/45801，更新 12-07）+ 蓝猫/羊毛Go 二源确认——实名后开通模型 API 服务，每个文本/视觉理解模型自动发 100 万 Tokens、无截止日、聚合 GLM-5.x/DeepSeek-V4/Kimi-K3/MiniMax-M3/Qwen3.x/MiMo-V2.6/gpt-oss-120b 等。只入观望原因：① 同构聚合 MaaS（与魔搭/天翼息壤/OpenRouter 高度重叠），按聚合器只留代表规则；② 官方注明账户欠费后即便有免费额度也无法调用、需保证余额；③ 官方未写免费额度有效期、未逐模型标注哪些实际显示免费额度，以控制台为准。待观察是否长期稳定且无余额门槛再评估上架。",
+      "reviewed_at": "2026-12-16",
+      "detail_slug": "0158bckn",
+      "added": "2026-12-16"
     }
   ],
   "hidden": [
