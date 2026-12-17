@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "total": 55,
   "items": [
     {
@@ -373,8 +373,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-14",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-17",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 13 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -385,7 +385,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-14（源 diff/巡检：/api/v1/models 实测 :free 12→11 款、总数 466，Particle-1 取消 :free 免费变体）"
+      "update_source": "自动更新 2026-12-17（源 diff/巡检：/api/v1/models 实测 :free 11→13 款、总数 472，Muse Ember 1.1 下线，新增 ScaleDown Toolcall Fast 与 GLM 5.3/latest）"
     },
     {
       "name": "BazaarLink",
@@ -1635,6 +1635,26 @@
       ],
       "added": "2026-12-15",
       "detail_slug": "0156sacp"
+    },
+    {
+      "name": "哔哩哔哩 Index-Translate（免费翻译 API）",
+      "vendor": "哔哩哔哩",
+      "category": "model",
+      "free_type": "长期免费",
+      "quota": "免费公网 API（OpenAI 兼容）调用 35B-A3B，文本+图片翻译、覆盖 150 种语言，无需注册/Key/绑卡；官方未公布期限。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://index-translate.bilibili.com/",
+      "intel_url": "https://github.com/bilibili/Index-Translate",
+      "signup": "",
+      "modality": "Index-Translate-35B-A3B（默认/旗舰，文本+图片翻译、150 语言，OpenAI 兼容）；官方脚本示例另含 2B / 9B",
+      "last_verified": "2026-12-17",
+      "update_source": "自动更新 2026-12-17（新增扫描：官方 GitHub README 确认免费公网 API、无需注册/Key、2026-10-04 上线、无期限声明）",
+      "detail_slug": "0159kgmf",
+      "added": "2026-12-17"
     }
   ],
   "retired": [
@@ -2600,6 +2620,14 @@
       "reviewed_at": "2026-12-16",
       "detail_slug": "0158bckn",
       "added": "2026-12-16"
+    },
+    {
+      "name": "Entrim（$10 免费推理 credits）",
+      "url": "https://freetokens.custats.info/",
+      "reason": "2026-12-17 新增扫描：FreeTokens 索引与 perq.sh 12 月对比页均列 Entrim 新户 $10 免费 credits（OpenAI 兼容 LLM 推理、需注册）；但 FreeTokens 仍标 under review，且缺乏官方一手定价页与大陆可用性确认，先入观望区，待官方页直读核实后再评估上架。",
+      "reviewed_at": "2026-12-17",
+      "added": "2026-12-17",
+      "detail_slug": "0160wabl"
     }
   ],
   "hidden": [
