@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "total": 55,
   "items": [
     {
@@ -2628,6 +2628,14 @@
       "reviewed_at": "2026-12-17",
       "added": "2026-12-17",
       "detail_slug": "0160wabl"
+    },
+    {
+      "name": "Inferaft（DeepSeek V4.1 Flash 每日免费网关）",
+      "url": "https://inferaft.com/pricing",
+      "reason": "2026-12-19 新增扫描：官方定价页一手确凿「Free until March 30, 2027: 5M tokens a day on DeepSeek V4.1 Flash, without a plan or a card. Resets at 00:00 UTC」——每日 500 万 tokens、免绑卡、免订阅、国际站。只入观望原因：① 同构聚合网关，与已收录 OpenRouter/OpenCode Zen/BazaarLink 及观望区 InferX/Inferbase 高度重叠，按聚合器只留代表规则；② 免费额度仅绑 DeepSeek V4.1 Flash 单模型、其余 14 款均按量收费；③ 主体披露与大陆可用性待观察。待确认长期稳定且额度口径无变化再评估上架。",
+      "reviewed_at": "2026-12-19",
+      "added": "2026-12-19",
+      "detail_slug": "0161tjuk"
     }
   ],
   "hidden": [
