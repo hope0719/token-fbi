@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "total": 55,
   "items": [
     {
@@ -373,8 +373,8 @@
       "sponsored": false,
       "entry_url": "https://openrouter.ai",
       "intel_url": "https://openrouter.ai",
-      "last_verified": "2026-12-17",
-      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 13 款 :free（以 /api/v1/models 为准）",
+      "last_verified": "2026-12-20",
+      "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Intellect-4 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 14 款 :free（以 /api/v1/models 为准）",
       "signup": "",
       "detail_slug": "0018bing",
       "legacy_detail_paths": [
@@ -385,7 +385,7 @@
         "/intel/item-022-openrouter/",
         "/intel/item-026-openrouter/"
       ],
-      "update_source": "自动更新 2026-12-17（源 diff/巡检：/api/v1/models 实测 :free 11→13 款、总数 472，Muse Ember 1.1 下线，新增 ScaleDown Toolcall Fast 与 GLM 5.3/latest）"
+      "update_source": "自动更新 2026-12-20（源 diff/巡检：/api/v1/models 实测 :free 13→14 款、总数 479，新增 Prime Intellect Intellect-4 免费版）"
     },
     {
       "name": "BazaarLink",
