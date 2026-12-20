@@ -489,16 +489,16 @@
       "vendor": "",
       "category": "model",
       "free_type": "限时活动",
-      "quota": "10 亿大模型 Token + 10 万张 AI 生图，自申请起 6 个月有效。",
+      "quota": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
       "validity": "2026-12-31",
       "region": "",
       "gates": [],
       "note": "做小程序，千万不要使用云开发！千万不要使用云开发！千万不要使用云开发！",
       "sponsored": false,
       "entry_url": "https://cloud.tencent.com/developer/article/2705075",
-      "intel_url": "https://cloud.tencent.com/developer/article/2705075",
-      "last_verified": "2026-11-09",
-      "modality": "Hy3 · Hy4 preview · DeepSeek-V4.1-Flash · Hy Image 3.0",
+      "intel_url": "https://docs.cloudbase.net/ai/ai-inspire-plan-usage-governance",
+      "last_verified": "2026-12-20",
+      "modality": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview",
       "signup": "",
       "detail_slug": "0022behf",
       "legacy_detail_paths": [
@@ -509,14 +509,39 @@
         "/intel/item-026-微信-ai-小程序成长计划-云开发-cloudbase/",
         "/intel/item-030-微信-ai-小程序成长计划-云开发-cloudbase/"
       ],
-      "update_source": "自动更新 2026-11-09（巡检：官方 11-04 公告 10 亿 Token 生文额度新增 hy4-preview / deepseek-v4.1-flash 两个可抵扣模型，原仅 Hy3）",
+      "update_source": "自动更新 2026-11-09；2026-12-20 按腾讯云公告与使用指南人工复核调用来源和模型。",
       "activity_rules": [
         "AI 资源包：单个小程序可领 10 亿大模型 Token 生文额度 + 10 万张 AI 生图额度 + 免费云开发个人版环境（6 个月），资源包自申请成功之日起 6 个月有效。",
-        "生文额度目前覆盖三个文本模型：Hy3、Hy4 preview、DeepSeek-V4.1-Flash；三者均无需在云开发控制台开启，调用时 Token 用量自动从赠送额度扣除。",
-        "生图额度对应 Hy Image 3.0；Hy-image-v3.5-preview 与 Hy4 正式版官方称在接入中，上线后另发通知。",
+        "2026 年 12 月 24 日起，仅小程序基础库、小程序发起且以用户身份调用的云函数／云托管，以及云开发控制台可抵扣赠送额度。",
+        "网页、脚本、第三方 API 和 AI 工具不抵扣赠送额度。仅在已启用对应模型且有可抵扣的资源点套餐时扣除套餐额度，否则调用失败。",
+        "文本额度支持 hy4-flash、hy4、deepseek-v4.1-flash、deepseek-v4.1-flash-1017；生图额度支持 hy-image-v3.5-preview。其他模型不抵扣赠送额度。",
         "报名入口：微信公众平台 → 行业能力 → 小程序成长计划；全行业类目开放，小游戏开发者走 MP 后台「游戏能力地图 → AI 成长计划」，待遇相同。",
         "额度用尽后可切换 CloudBase 资源点套餐抵扣；用量达 80%、90%、100% 时通过微信公众号消息提醒。"
-      ]
+      ],
+      "guide": {
+        "title": "如何领取并使用小程序赠送额度",
+        "intro": "这份资源包只供合规的小程序场景和云开发控制台使用，不是供桌面客户端或通用脚本调用的免费 API。",
+        "steps": [
+          {
+            "t": "在微信公众平台报名",
+            "d": "进入「行业能力 → 小程序成长计划」，按页面提示报名并确认对应的云开发环境。报名截止为 2026 年 12 月 31 日，资源包自申请成功起有效 6 个月。",
+            "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+            "url_text": "查看官方活动说明"
+          },
+          {
+            "t": "在小程序或云开发控制台使用",
+            "d": "从小程序基础库调用，或由小程序发起云函数／云托管调用，并在服务端使用用户身份。也可直接在云开发控制台使用。请按官方指南确认 SDK 版本及可抵扣的模型。",
+            "url": "https://docs.cloudbase.net/ai/ai-inspire-plan-guide",
+            "url_text": "查看官方使用指南"
+          },
+          {
+            "t": "区分赠送额度和套餐额度",
+            "d": "12 月 24 日起，网页、脚本、第三方 API 和 AI 工具不再抵扣赠送额度。符合条件的调用可能消耗普通资源点套餐额度，不符合条件则会失败。",
+            "url": "https://docs.cloudbase.net/ai/ai-inspire-plan-usage-governance",
+            "url_text": "查看 12 月 24 日规则"
+          }
+        ]
+      }
     },
     {
       "name": "天翼云息壤（电信）",
