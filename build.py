@@ -25,6 +25,7 @@ from datetime import date, datetime, time, timedelta, timezone
 from urllib.parse import quote
 import seo_engine
 from antigravity.generate import build as build_antigravity
+from guides.generate import build_guides, get_home_guides_html, get_guides_llms_lines
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "data.json")
@@ -912,12 +913,27 @@ img{max-width:100%}
 .f-pill.active{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff;box-shadow:0 4px 12px rgba(47,111,130,.22)}
 .filter-empty{display:none;text-align:center;padding:34px 16px;color:var(--text2);background:var(--bg2);border:1px dashed var(--line2);border-radius:14px;margin-bottom:24px}
 @media(max-width:900px){.hub-nav-grid{grid-template-columns:1fr}}
+.guide-home-sec{max-width:1120px;margin:34px auto 12px;padding:0 22px}
+.guide-home-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.guide-home-head h2{font-size:22px;font-weight:850;margin:0 0 6px;color:var(--text)}
+.guide-home-head p{font-size:14px;color:var(--text2);margin:0}
+.guide-home-all{font-size:13.5px;font-weight:800;color:var(--accent-deep);text-decoration:none;white-space:nowrap}
+.guide-home-all:hover{text-decoration:underline}
+.guide-home-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.guide-home-card{display:flex;flex-direction:column;gap:8px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:inherit;transition:.14s}
+.guide-home-card:hover{transform:translateY(-2px);border-color:var(--accent-deep);box-shadow:0 8px 20px rgba(31,42,46,.07)}
+.guide-home-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px}
+.guide-home-cat{padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent-deep);font-weight:700}
+.guide-home-meta{color:var(--text2)}
+.guide-home-title{font-size:15.5px;font-weight:800;line-height:1.45;color:var(--text)}
+.guide-home-desc{font-size:13px;line-height:1.6;color:var(--text2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:900px){.guide-home-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <nav class="nav"><div class="wrap nav-in">
   <div class="brand"><span class="dot"></span>Token FBI</div>
-  <div class="nav-links"><a href="#list">情报列表</a><a href="/models/">模型专题</a><a href="/free/">场景筛选</a><a href="/table/">完整情报表</a><a href="/ai-pick/">活动雷达</a><a href="/about/">关于</a><a class="nav-lang" href="/en/" hreflang="en">EN</a></div>
+  <div class="nav-links"><a href="#list">情报列表</a><a href="/guides/">测评指南</a><a href="/models/">模型专题</a><a href="/free/">场景筛选</a><a href="/table/">完整情报表</a><a href="/ai-pick/">活动雷达</a><a href="/about/">关于</a><a class="nav-lang" href="/en/" hreflang="en">EN</a></div>
   <div class="nav-right">
     <a class="btn line" href="https://github.com/hope0719/token-fbi" target="_blank" rel="noopener">给作者点 star</a>
     <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">☰</button>
@@ -925,6 +941,7 @@ img{max-width:100%}
 </div>
 <div class="nav-drawer" id="navDrawer">
   <a href="#list">情报列表</a>
+  <a href="/guides/">测评与指南</a>
   <a href="/models/">按模型找免费</a>
   <a href="/free/">按场景筛选</a>
   <a href="/table/">完整情报表</a>
@@ -1056,6 +1073,7 @@ img{max-width:100%}
   </div>
 </div></section>
 
+{HOME_GUIDES}
 {SEO_HUBS}
 <footer class="footer" id="about"><div class="wrap">
   <div class="footer-in">
@@ -1065,6 +1083,7 @@ img{max-width:100%}
     </div>
     <div>
       <h2>资源</h2>
+      <a href="/guides/">原创测评与指南</a>
       <a href="/table/">完整情报表</a>
       <a href="/antigravity/">反重力使用指南</a>
       <a href="https://github.com/hope0719/token-fbi" target="_blank" rel="noopener">GitHub 仓库</a>
@@ -1117,6 +1136,7 @@ index_html = (TEMPLATE
        .replace("{PAID_GROUP_URL}", PAID_GROUP_URL)
        .replace("{WECHAT_ID}", WECHAT_ID)
        .replace("{CONTACT_MAIL}", CONTACT_MAIL)
+       .replace("{HOME_GUIDES}", get_home_guides_html(HERE))
        .replace("{SEO_HUBS}", seo_engine.get_home_seo_hubs_html())
        .replace("{ANCHOR}", anchored))
 
@@ -1216,7 +1236,7 @@ section p{color:var(--text2);font-size:15px}
 <body>
 <header class="d-nav"><div class="d-nav-in">
   <a class="d-brand" href="/"><i></i>Token FBI</a>
-  <nav class="d-links"><a href="/">全部情报</a><a href="/models/">模型专题</a><a href="/free/">场景筛选</a><a href="/ai-pick/">活动雷达</a><a href="/en/" hreflang="en">EN</a></nav>
+  <nav class="d-links"><a href="/">全部情报</a><a href="/guides/">测评指南</a><a href="/models/">模型专题</a><a href="/free/">场景筛选</a><a href="/ai-pick/">活动雷达</a><a href="/en/" hreflang="en">EN</a></nav>
 </div></header>
 <div class="wrap">
 <a class="back" href="/">← 返回 Token FBI 全部情报</a>
@@ -2891,8 +2911,11 @@ shutil.copytree(radar_src, radar_out, ignore=shutil.ignore_patterns("README.md",
 _seo_res = seo_engine.build_seo_extensions(HERE, DIST, editorial, anchored, site=SITE)
 _antigravity_entries = build_antigravity(HERE, DIST)
 _core_sitemap_entries.extend(_antigravity_entries)
+_guide_entries = build_guides(HERE, DIST, anchored, site=SITE)
+_core_sitemap_entries.extend(_guide_entries)
 with open(os.path.join(DIST, "llms.txt"), "a", encoding="utf-8") as _guide_llms:
     _guide_llms.write(f"\n## 使用指南\n\n- [反重力 Antigravity 使用指南]({SITE}/antigravity/): 下载安装、入门教程、日常用法、订阅准备及常见问题排查。\n")
+    _guide_llms.write(get_guides_llms_lines(HERE, site=SITE))
 
 # 统一写出干净的 sitemap.xml（仅含有效 HTML 规范页 + 真实 lastmod，兼容 indexnow.yml）
 _all_sm = []

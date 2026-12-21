@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "vibe-coding-tools-compare",
+    "title": "Vibe Coding 实战心得与主流 AI 开发工具横向对比",
+    "desc": "从零理解 Vibe Coding 工作流，实战拆解三步开发法，并对 5 款主流 AI 编程与开发工具做优缺点横向对比与选型建议。",
+    "category": "工具对比",
+    "tags": [
+      "Vibe Coding",
+      "AI编程工具",
+      "横向对比",
+      "新手入门"
+    ],
+    "date": "2026-05-08",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "AI 编程与免费工具合集",
+        "href": "/free/"
+      },
+      {
+        "label": "全部免费大模型 API 列表",
+        "href": "/"
+      }
+    ],
+    "file": "posts/vibe-coding-tools-compare.md",
+    "chars": 19200,
+    "read_minutes": 43
+  },
+  {
+    "slug": "api-beginner-guide",
+    "title": "AI 小白的 API 零基础讲解：3 分钟看懂 Key、Base URL 与聚合中转",
+    "desc": "拒绝专业术语，用「奶茶店点单」类比彻底讲透什么是大模型 API、API Key、Base URL，以及网页版与 API、聚合中转的核心区别。",
+    "category": "入门指南",
+    "tags": [
+      "API入门",
+      "零基础",
+      "Base URL",
+      "API Key"
+    ],
+    "date": "2026-10-03",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "免费大模型 API 汇总",
+        "href": "/"
+      },
+      {
+        "label": "Token 额度换算器",
+        "href": "/tools/token-calculator/"
+      }
+    ],
+    "file": "posts/api-beginner-guide.md",
+    "chars": 8568,
+    "read_minutes": 19
+  },
+  {
+    "slug": "qoder-credits",
+    "title": "Qoder 个人版低成本高效使用 Credits 攻略：领券实操与额度测算",
+    "desc": "实测 Qoder CN 专业版通过阿里云专属权益券降低首月成本的方法，并结合日常开发强度测算 5,000 Credits 实际能用多久。",
+    "category": "省钱攻略",
+    "tags": [
+      "Qoder",
+      "AI IDE",
+      "Credits",
+      "省钱攻略"
+    ],
+    "date": "2026-12-17",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "查看 Qoder 免费额度情报",
+        "href": "/"
+      },
+      {
+        "label": "AI 活动雷达",
+        "href": "/ai-pick/"
+      }
+    ],
+    "file": "posts/qoder-credits.md",
+    "chars": 3478,
+    "read_minutes": 8
+  },
+  {
+    "slug": "nextchat-siliconflow",
+    "title": "低配电脑使用 NextChat 操作指南：硅基流动免费 API 配置与日常使用",
+    "desc": "面向老旧/低配电脑的轻量级 AI 对话方案：无需本地跑模型，用 NextChat 接入硅基流动（SiliconFlow）API 的完整配置、优化参数与排错清单。",
+    "category": "实操教程",
+    "tags": [
+      "NextChat",
+      "硅基流动",
+      "低配电脑",
+      "API配置"
+    ],
+    "date": "2026-11-27",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "免费大模型 API 汇总",
+        "href": "/"
+      },
+      {
+        "label": "按场景筛选免费额度",
+        "href": "/free/"
+      }
+    ],
+    "file": "posts/nextchat-siliconflow.md",
+    "chars": 3370,
+    "read_minutes": 7
+  },
+  {
+    "slug": "codex-beginner-guide",
+    "title": "Codex 安装使用完全指南（2026 新手版）",
+    "desc": "从零上手 OpenAI Codex：涵盖 CLI、IDE 与桌面端三种形态对比、环境前置准备、常用工作流指令与新手高频避坑说明。",
+    "category": "实操教程",
+    "tags": [
+      "Codex",
+      "AI编程",
+      "安装教程",
+      "新手指南"
+    ],
+    "date": "2026-04-29",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "全部免费大模型 API 列表",
+        "href": "/"
+      },
+      {
+        "label": "主流 AI 开发工具横向对比",
+        "href": "/guides/vibe-coding-tools-compare/"
+      }
+    ],
+    "file": "posts/codex-beginner-guide.md",
+    "chars": 12517,
+    "read_minutes": 28
+  },
+  {
+    "slug": "five-ways-deploy-webpage",
+    "title": "五种「把网页发出去」的方式：区别、适用场景与上手步骤",
+    "desc": "对比本地 localhost、局域网预览、静态托管（Cloudflare Pages/Vercel）、云服务器与一键部署五种发布路径，帮 AI 编程新手快速把作品上线。",
+    "category": "入门指南",
+    "tags": [
+      "网页部署",
+      "Cloudflare Pages",
+      "AI建站",
+      "新手指南"
+    ],
+    "date": "2026-09-21",
+    "updated": "2026-12-21",
+    "related": [
+      {
+        "label": "Vibe Coding 实战与工具对比",
+        "href": "/guides/vibe-coding-tools-compare/"
+      },
+      {
+        "label": "Token FBI 首页",
+        "href": "/"
+      }
+    ],
+    "file": "posts/five-ways-deploy-webpage.md",
+    "chars": 6457,
+    "read_minutes": 14
+  }
+]

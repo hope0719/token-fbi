@@ -463,6 +463,7 @@ def _page_shell(
             f'<a class="brand" href="/"><span class="dot"></span>Token FBI</a>'
             f'<nav class="tlinks">'
             f'<a href="/">全部情报</a>'
+            f'<a href="/guides/">测评指南</a>'
             f'<a href="/models/">按模型找免费</a>'
             f'<a href="/free/">按场景筛选</a>'
             f'<a href="/tools/token-calculator/">额度换算器</a>'
@@ -474,7 +475,7 @@ def _page_shell(
         footer = (
             '<footer class="foot">'
             '<div>© 2026 Token FBI（Token 情报局）· 开源免费 AI 额度情报站</div>'
-            '<div><a href="/">首页</a> · <a href="/models/">模型专题</a> · <a href="/free/">场景专题</a> · '
+            '<div><a href="/">首页</a> · <a href="/guides/">测评指南</a> · <a href="/models/">模型专题</a> · <a href="/free/">场景专题</a> · '
             '<a href="/ai-pick/">活动雷达</a> · <a href="/en/">English</a></div>'
             '</footer>'
         )
