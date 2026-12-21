@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-20",
-  "total": 55,
+  "last_updated": "2026-12-21",
+  "total": 60,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -312,7 +312,7 @@
       "vendor": "",
       "category": "model",
       "free_type": "免费层",
-      "quota": "Xing4.1-Preview（285B、17B 激活、1M 上下文）免费调用至 12-15，12-16–12-20 限 2 折；embedding/ASR/OCR/翻译/Kolors 生图免费；新户赠约 16 元券（至 12-31）。",
+      "quota": "Xing4.1-Preview 的限免（至 12-15）与 2 折（12-16–12-20）活动均已结束，现恢复常规价；embedding/ASR/OCR/翻译/Kolors 生图免费；新户赠约 16 元券（至 12-31）。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -320,7 +320,7 @@
       "sponsored": false,
       "entry_url": "https://cloud.siliconflow.cn/i/HgdEna2e",
       "intel_url": "https://cloud.siliconflow.cn/i/HgdEna2e",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-21",
       "modality": "Xing4.1-Preview · DeepSeek V4 Pro · GLM-5.3 · Kimi K3",
       "signup": "",
       "detail_slug": "0013uppn",
@@ -332,7 +332,7 @@
         "/intel/item-017-硅基流动-siliconflow/",
         "/intel/item-021-硅基流动-siliconflow/"
       ],
-      "update_source": "自动更新 2026-11-30（源 diff：官方公众号上线 Xing4.1-Preview 限免至 12-15）"
+      "update_source": "自动更新 2026-12-21（巡检：Xing4.1-Preview 限免及 2 折期已结束，卡面改为历史标注并恢复常规价）"
     },
     {
       "name": "Agnes AI",
@@ -850,7 +850,7 @@
       "vendor": "Google",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费档（Free / AI Plus）额度每周刷新并设周上限；现仅 Gemini 4 Hydrogen 可用（Gemini 3.8 Flash 已按公告于 11-30 下架），具体额度官方不公布。",
+      "quota": "免费档（Free / Google AI Plus）额度每周刷新并设周上限；可用 Gemini 4 Helium（默认）与 Gemini 4 Hydrogen，具体额度官方不公布。",
       "validity": "每周免费额度；以官方当前方案为准",
       "region": "",
       "gates": [],
@@ -858,24 +858,25 @@
       "sponsored": false,
       "entry_url": "https://antigravity.google/download",
       "intel_url": "https://antigravity.google/pricing",
-      "last_verified": "2026-12-01",
-      "modality": "Gemini 4 Hydrogen（免费档唯一）· Gemini 4 Neon / Carbon / Orchestrator（仅 Pro/Ultra）· Claude Sonnet 5.5 / Opus 5.5（thinking，付费档）",
+      "last_verified": "2026-12-21",
+      "modality": "Gemini 4 Helium / Hydrogen（免费档）· Gemini 4 Neon / Carbon / Orchestrator（仅 Pro/Ultra）· Claude Sonnet 5.5 / Opus 5.5（thinking，付费档）",
       "signup": "下载客户端并使用 Google 账号登录，选择免费个人方案。",
       "activity_rules": [
         "免费档（Google AI 免费方案与 Google AI Plus）不收费，额度每周刷新并设每周上限；付费 Pro 与 Ultra 为每 5 小时刷新一次，同时受每周上限约束，用满周上限后 5 小时刷新不再累加。",
         "Gemini 模型与 Claude / GPT 模型分两组计额度，各自有周上限与 5 小时窗口；在客户端设置页或 CLI 输入 /usage（或 /quota）可查剩余额度。",
-        "免费档（Free 与 Google AI Plus）现仅可用 Gemini 4 Hydrogen；Gemini 3.8 Flash 与 Claude Sonnet 4.6／Opus 4.6／GPT-OSS 120b 已于 2026-11-30 按官方公告下架，免费档不再提供。",
+        "免费档（Free 与 Google AI Plus）现可用 Gemini 4 Helium 与 Gemini 4 Hydrogen；Helium 为默认模型，两者共享 Gemini 额度。Gemini 3.8 Flash 与 Claude Sonnet 4.6／Opus 4.6／GPT-OSS 120b 已于 2026-11-30 按官方公告下架，免费档不再提供。",
         "Gemini 4 Neon / Carbon / Argon 与 Orchestrator 仅对付费 Pro、Ultra 及符合条件设备试用开放；Argon 原独立额度池已并入通用 Gemini 额度池（2026-11-24 起分批推送）。",
         "2026-11-24 官方重置了所有用户的 Gemini 额度（补回已用量，不提高上限），未公布固定重置周期；额度上限与可用模型以账号实际显示为准。",
         "下载客户端并用 Google 账号登录即可使用免费档，无需绑定支付方式。",
-        "2026-12-01 复核：官方矩阵新增 Claude Sonnet 5.5／Opus 5.5（thinking）与 Gemini 3.7 Flash 等，均仅对 Google AI Pro／Ultra 或 Enterprise 开放，免费档仍只有 Gemini 4 Hydrogen。"
+        "2026-12-01 复核：官方矩阵新增 Claude Sonnet 5.5／Opus 5.5（thinking）与 Gemini 3.7 Flash 等，均仅对 Google AI Pro／Ultra 或 Enterprise 开放，免费档仍只有 Gemini 4 Hydrogen。",
+        "2026-12-21 复核：官方 models 与 plans 页面确认 Gemini Helium 已向 Free / Google AI Plus 开放，免费档由 Hydrogen 单模型调整为 Helium + Hydrogen。"
       ],
       "source_urls": [
         "https://antigravity.google/pricing",
         "https://antigravity.google/docs/models/",
         "https://antigravity.google/docs/plans"
       ],
-      "update_source": "自动更新 2026-12-01（巡检：官方可用性矩阵确认免费档仅剩 Gemini 4 Hydrogen，3.8 Flash 已于 11-30 下架）",
+      "update_source": "自动更新 2026-12-21（巡检：官方 models/plans 确认免费档新增 Gemini 4 Helium，与 Hydrogen 并列）",
       "detail_slug": "0039ysko",
       "legacy_detail_paths": [
         "/intel/item-039-google-antigravity-反重力/",
@@ -1680,6 +1681,26 @@
       "update_source": "自动更新 2026-12-17（新增扫描：官方 GitHub README 确认免费公网 API、无需注册/Key、2026-10-04 上线、无期限声明）",
       "detail_slug": "0159kgmf",
       "added": "2026-12-17"
+    },
+    {
+      "name": "JetBrains Junie Lite（Air / CLI）",
+      "vendor": "JetBrains",
+      "category": "tool",
+      "free_type": "限时活动",
+      "quota": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
+      "validity": "2026-12-31",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://www.jetbrains.com/junie/",
+      "intel_url": "https://junie.jetbrains.com/docs/junie-lite.html",
+      "signup": "注册 JetBrains 账号，在 JetBrains Air（IDE 内）或 Junie CLI 登录，首次请求自动获得 Junie Lite。",
+      "modality": "Junie Lite（当前底层 GPT-6 Luna，型号可能调整）",
+      "last_verified": "2026-12-21",
+      "update_source": "自动更新 2026-12-21（新增扫描：官方产品页确认 Junie Lite 免费档无卡、至 12-31）",
+      "detail_slug": "0162mjdh",
+      "added": "2026-12-21"
     }
   ],
   "retired": [
