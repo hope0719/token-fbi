@@ -1151,6 +1151,21 @@ function filterEnCards(q){{
             f'<a class="hub-pill" href="/en/models/{h["slug"]}/">Free {esc(h["en_name"])} APIs</a>'
             for h in _match_model_hubs(it)
         )
+        provider_heading = "Free API Quota & Credits (2026 Verified)"
+        claim_text = "Visit the official portal below, create an account (no credit card required for the base free tier), generate an API key or install the IDE, and start calling the supported free models."
+        if ds == "0022behf":
+            provider_heading = "WeChat Mini Program AI Grant"
+            quota = ("1 billion text tokens and 100,000 image generations, valid for six months after approval. "
+                     "This grant is not a general-purpose free API.")
+            claim_text = (
+                "Apply through WeChat Official Platform > Industry Capabilities > Mini Program Growth Plan "
+                "by December 31, 2026. From December 24, 2026, only the mini program base library, "
+                "cloud functions or cloud hosting invoked by the mini program under the user's identity, "
+                "and the CloudBase console can draw from the grant. Web apps, scripts, third-party APIs "
+                "and AI tools do not use the grant. Those calls use an eligible resource-point plan "
+                "if the model is enabled; otherwise they fail."
+            )
+            entry = "https://docs.cloudbase.net/ai/ai-inspire-plan"
         p_ld = {
             "@context": "https://schema.org",
             "@type": "Article",
@@ -1165,7 +1180,7 @@ function filterEnCards(q){{
 <div class="crumb"><a href="/en/">Home</a> / <a href="/en/free/">Providers</a> / {esc(raw_name)}</div>
 <section class="hero">
   <span class="badge ok">{esc(free_en)} · {esc(cat_en)}</span>
-  <h1>{esc(raw_name)} — Free API Quota &amp; Credits (2026 Verified)</h1>
+  <h1>{esc(raw_name)} — {esc(provider_heading)}</h1>
   <p class="lead">Verified free tier and developer credit summary for {esc(raw_name)}, updated {esc(last_v)} by Token FBI.</p>
   <div class="meta-row"><span>Region: {esc(region_en)}</span><span>Last verified: {esc(last_v)}</span><span><a href="{esc(zh_url)}" hreflang="zh-CN">中文详情页 →</a></span></div>
 </section>
@@ -1181,7 +1196,7 @@ function filterEnCards(q){{
 </section>
 <section class="section">
   <h2>How to Claim &amp; Start</h2>
-  <p style="color:var(--text2);margin-bottom:14px">Visit the official portal below, create an account (no credit card required for the base free tier), generate an API key or install the IDE, and start calling the supported free models.</p>
+  <p style="color:var(--text2);margin-bottom:14px">{esc(claim_text)}</p>
   <div class="acts" style="display:flex;gap:10px;flex-wrap:wrap">
     {f'<a class="btn" href="{esc(entry)}" target="_blank" rel="noopener">Open Official Portal ↗</a>' if entry.startswith("http") else ""}
     <a class="btn line" href="/en/">← Back to All {len(editorial)} Free APIs</a>
@@ -1191,7 +1206,7 @@ function filterEnCards(q){{
 """
         _write_html(dist_dir, f"en/providers/{es}/index.html", _page_shell(
             lang="en",
-            title=f"{raw_name} Free API Quota & Credits (2026 Verified) | Token FBI",
+            title=f"{raw_name} {provider_heading} | Token FBI",
             desc=f"{raw_name} ({free_en}, {region_en}): {quota[:110]} Verified {last_v} on Token FBI.",
             canon=en_url, body_html=p_body, hreflang_zh=zh_url, hreflang_en=en_url,
             json_lds=[p_ld], site=site,
