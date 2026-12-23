@@ -1,5 +1,33 @@
 [
   {
+    "slug": "adc-capcut-credits-guide",
+    "title": "ADC 106th × CapCut AI：30,000 积分怎么领、AI 怎么全自动报名（实操指南）",
+    "desc": "拆解 ADC 第 106 届 AI Filmmaking - CapCut AI 赛道：3 万积分申请六步流程、AI 浏览器代理全自动报名实操、常见坑位与 810 秒 Seedance 2.5 素材预算，一篇看懂活动怎么参加。",
+    "category": "实操教程",
+    "tags": [
+      "ADC",
+      "CapCut AI",
+      "Seedance 2.5",
+      "AI自动化",
+      "活动攻略"
+    ],
+    "date": "2026-12-24",
+    "updated": "2026-12-24",
+    "related": [
+      {
+        "label": "全部免费大模型 API 列表",
+        "href": "/"
+      },
+      {
+        "label": "活动雷达 ai-pick",
+        "href": "/ai-pick/"
+      }
+    ],
+    "file": "posts/adc-capcut-credits-guide.md",
+    "chars": 3918,
+    "read_minutes": 9
+  },
+  {
     "slug": "vibe-coding-tools-compare",
     "title": "Vibe Coding 实战心得与主流 AI 开发工具横向对比",
     "desc": "从零理解 Vibe Coding 工作流，实战拆解三步开发法，并对 5 款主流 AI 编程与开发工具做优缺点横向对比与选型建议。",
