@@ -2690,14 +2690,6 @@
       "reviewed_at": "2026-12-23",
       "detail_slug": "0163gfyf",
       "added": "2026-12-23"
-    },
-    {
-      "name": "NaraRouter（印尼多模型免费网关）",
-      "url": "https://router.bynara.id/docs",
-      "reason": "2026-12-23 新增扫描：官方文档 router.bynara.id/docs 与 /api/pricing 一手确认——免绑卡，Tier 0（从未充值）每日 300 万 Token 免费额度、30 RPM、2 并发，00:00 UTC 重置；5 个 is_free 模型（glm-5.3-flash-free / gpt-6-luna-free / lfm3-1.7b / mistral-medium-free / subq-savant-1.4），超出免费额度后需余额按量计费（营销页写 700 万/天与文档 300 万/天口径冲突，以文档 Tier 0 为准）。只入观望原因：① 同构聚合网关，与已收 OpenRouter/OpenCode Zen/BazaarLink 及观望区 Inferaft/Inferbase 高度重叠，按聚合器只留代表规则；② 印尼小型网关，主体披露与大陆可用性待观察；③ 免费模型带标价、超额规则未写细。region=国际。",
-      "reviewed_at": "2026-12-23",
-      "detail_slug": "0164gfyf",
-      "added": "2026-12-23"
     }
   ],
   "hidden": [
