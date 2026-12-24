@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-23",
-  "total": 60,
+  "last_updated": "2026-12-24",
+  "total": 61,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -82,7 +82,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "长期免费",
-      "quota": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发；经分享链接注册并登录桌面端另得 2,500 积分（邀请 500 + 新人 2,000，31 天有效）。",
+      "quota": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -90,7 +90,7 @@
       "sponsored": false,
       "entry_url": "https://www.trae.cn",
       "intel_url": "https://www.trae.cn",
-      "last_verified": "2026-11-17",
+      "last_verified": "2026-12-23",
       "modality": "Seed-2.1-Turbo · Seed-Code · DeepSeek-V4.1-Flash · DeepSeek-V4-Pro",
       "signup": "",
       "detail_slug": "0032tvoc",
@@ -102,18 +102,16 @@
         "/intel/item-036-字节-trae-ai-ide/",
         "/intel/item-040-字节-trae-ai-ide/"
       ],
-      "invite_text": "我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，新用户一次性获得 2,500 积分！",
-      "invite_url": "https://www.trae.cn/events/code-fission/WW2VV866E8ZH?utm_source=copy_link&utm_medium=code_fission",
-      "invite_code": "WW2VV866E8ZH",
-      "update_source": "用户指定 2026-11-17（更换专属邀请链接；docs.trae.cn 规则新版：活动期 11-13 至 11-30、新人 2,000+邀请 500=2,500、满 2/4 人加赠汉堡券、满 3/5 人各 500、上限 3,500；pricing 页现售 Seed-2.1-Turbo/Seed-Code/DS-V4.1-Flash/DS-V4-Pro）",
-      "promo_url": "https://www.trae.cn/events/code-fission/WW2VV866E8ZH?utm_source=copy_link&utm_medium=code_fission",
-      "promo_net": "TRAE 邀请活动",
+      "invite_text": "我在 TRAE LAND 2026 解锁了年度角色，也给你留了张门票——新用户注册入园领咖啡，来 TRAE 桌面端把好点子落地！",
+      "invite_url": "https://annual.trae.guru/annual-report/2026?invite_code=WADTQHT62SGB",
+      "invite_code": "WADTQHT62SGB",
+      "update_source": "用户指定 2026-12-23（按用户提供链接更换 TRAE 专属邀请/下载链接为 TRAE LAND 2026 年度报告邀请页 invite_code=WADTQHT62SGB；移除已结束的 11-13~11-30 裂变积分口径）",
+      "promo_url": "https://annual.trae.guru/annual-report/2026?invite_code=WADTQHT62SGB",
+      "promo_net": "TRAE LAND 2026 年度报告邀请",
       "activity_rules": [
-        "邀请活动期 2026-11-13 00:00 至 11-30 00:00（北京时间）；被邀请人须为从未注册过 TRAE 的新用户，经专属链接首次注册并成功登录桌面端，双方各得 500 积分、实时到账。",
-        "分享页另列「新人福利再送 2,000 积分」，与注册礼 500 积分合并即 2,500 积分；注册礼只认「完成注册 + 登录桌面端」，仅在网页端登录不发放。",
-        "邀请人有效邀请满 2 人、4 人各得肯德基香辣鸡腿堡汉堡券 1 张（先到先得）；满 3 人、5 人各额外得 500 积分。",
-        "单个邀请人活动期累计上限 3,500 积分；积分自发放起 31 天内有效，汉堡券自领取起 60 天内有效，逾期自动失效。",
-        "老用户点链接登录不计有效邀请；同一账号、手机号或设备任一相同均视为同一用户；积分不可转让、不可兑现；仅调用内置模型消耗积分，自定义模型不消耗。"
+        "专属邀请链接为 TRAE 2026 年度报告（TRAE LAND）邀请页，链接内 invite_code 为本账号专属邀请码。",
+        "通过该链接注册的新用户可入园领取咖啡权益，具体领取方式与有效期以年度报告活动页说明为准。",
+        "免费档每月 500 积分、全部功能免费使用、2 个云端任务并发；限时活动的积分与权益以官方活动页为准。"
       ]
     },
     {
@@ -1701,6 +1699,31 @@
       "update_source": "自动更新 2026-12-21（新增扫描：官方产品页确认 Junie Lite 免费档无卡、至 12-31）",
       "detail_slug": "0162mjdh",
       "added": "2026-12-21"
+    },
+    {
+      "name": "LiveKit Cloud（Build 免费推理积分）",
+      "vendor": "LiveKit",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "Build 免费档每月 $2.50 推理积分，可调用 LLM/STT/TTS 等模型（单一 Key）；每模型 100 RPM、5 并发，超额即停不扣费，每月 1 日重置不结转。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://livekit.io/pricing",
+      "intel_url": "https://docs.livekit.io/deploy/admin/quotas-and-limits/",
+      "signup": "",
+      "modality": "DeepSeek-V4.1 Flash 1017 · Gemini 3.8 Flash / 3.1 Flash Lite / 3 Flash · GPT-4o mini · Gemma 4 31B · GPT-5.4 nano · Grok 4.20 等 LLM，另含 STT/TTS 与实时语音模型",
+      "last_verified": "2026-12-24",
+      "update_source": "自动更新 2026-12-24（新增扫描：官方定价与配额文档确认 Build $0/月含 $2.50 推理积分、硬上限无超额费用、每月 1 日重置）",
+      "activity_rules": [
+        "官方 Build 方案（$0/月）包含每月 $2.50 LiveKit Inference 推理积分，可用于任意受支持模型组合（LLM 按 token、STT 按时长、TTS 按字符、实时模型按 providers 各自单位计费）；单一 API Key 调用，免费档不产生超额账单。",
+        "官方《配额与限制》明确：免费 Build 项目配额为硬上限，超出后新请求失败而不会产生超额费用；所有免费项目共享额度，每月 1 日（日历月首日）重置，未用积分不结转。",
+        "并发与速率：每模型 100 请求/分钟、600,000 token/分钟（滑动 60 秒窗口，计入工具响应与抢先生成）；STT/TTS/实时模型每模型 5 并发，已部署 Agent 会话 5 并发；托管在 LiveKit Cloud 的 Agent 可免费使用多模态轮次检测与自适应打断。"
+      ],
+      "detail_slug": "0164aigs",
+      "added": "2026-12-24"
     }
   ],
   "retired": [
@@ -2690,6 +2713,14 @@
       "reviewed_at": "2026-12-23",
       "detail_slug": "0163gfyf",
       "added": "2026-12-23"
+    },
+    {
+      "name": "Openference（限时免费模型网关）",
+      "url": "https://openference.com/free-ai-api",
+      "reason": "2026-12-24 新增扫描：官方 openference.com/free-ai-api 一手确认——DeepSeek-V4.1-Flash-1214-Free 免费至 2027-01-31、Qwen4-35B-A3B-Uncensored-Free 免费至 2026-12-31（UTC 含当日），输入输出 $0、1M/512K 上下文、支持视觉与工具调用；必须开启 stream:true（否则 400 streaming_required），账户共享 30 RPM 与合理使用日上限。只入观望原因：① 同构聚合网关，与已收 OpenRouter/OpenCode Zen 及观望区 Inferbase/Inferaft/NaraRouter 高度重叠，按聚合器只留代表规则；② 无套餐账户需账户内预存至少 $1 余额（免费调用不消耗），官方未说明是否必须绑卡；③ 免费模型为逐模型滚动窗口、到期即停服，且每日免费次数未公开。region=国际。",
+      "reviewed_at": "2026-12-24",
+      "detail_slug": "0165pbja",
+      "added": "2026-12-24"
     }
   ],
   "hidden": [
