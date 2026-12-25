@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-24",
-  "total": 61,
+  "last_updated": "2026-12-25",
+  "total": 62,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -450,7 +450,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费模型 12 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning/Super VL、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13、Muse Ember 1.1、SubQ Savant 1.4），均标 limited time、未公布截止日。",
+      "quota": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。",
       "validity": "免费名单滚动轮换，以 /models 实时列表为准",
       "region": "",
       "gates": [],
@@ -458,8 +458,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-14",
-      "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Big Pickle · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free · Muse Ember 1.1 Free · SubQ Savant 1.4 Free",
+      "last_verified": "2026-12-25",
+      "modality": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -470,13 +470,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-14（巡检：官方 docs/console/models 免费池 13→12 款，Seaglass Alpha 下线）",
+      "update_source": "自动更新 2026-12-25（新增扫描：官方 docs/console/models 免费池 12→11 款，Hy4.1 flash 与 DeepSeek V4.1 Flash 1214 上位、SubQ Savant 1.4 移出）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/console/models 的 Free models 段为准，共 12 款：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Tidepool Alpha Free、Iceman Free、Flint 1.1 Free、Jev 1.13 Free、Muse Ember 1.1 Free、SubQ Savant 1.4 Free。2026-12-14 复核：Seaglass Alpha 已从免费池移除，其余 11 款不变；Muse Ember 1.1 有部分地区与每日请求上限。",
+        "免费模型以 docs/console/models 的 Free models 段为准，共 11 款：DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13。2026-12-25 复核：SubQ Savant 1.4 已移出免费池，Hy4 flash 升级为 Hy4.1 flash Free，DeepSeek V4.1 Flash Free 换为 1214 版；Muse Ember 1.1 有部分地区与每日请求上限。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
@@ -1179,8 +1179,8 @@
       "vendor": "Inception Labs",
       "category": "model",
       "free_type": "注册赠送",
-      "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。",
-      "validity": "",
+      "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
+      "validity": "2026-12-28",
       "region": "国际",
       "gates": [],
       "note": "",
@@ -1189,8 +1189,8 @@
       "intel_url": "https://docs.inceptionlabs.ai/resources/faq",
       "signup": "访问 platform.inceptionlabs.ai 用邮箱 / Google / GitHub 注册，进入 API Keys 创建 Key，Base URL 填 https://api.inceptionlabs.ai/v1，模型名填 mercury-3。",
       "modality": "mercury-3 · mercury-decide · mercury-voice",
-      "last_verified": "2026-10-20",
-      "update_source": "自动更新 2026-10-20",
+      "last_verified": "2026-12-25",
+      "update_source": "自动更新 2026-12-25（新增扫描：官方文档 support/wind-down 确认 Mercury API 12-28 关停，补截止时间）",
       "source_urls": [
         "https://docs.inceptionlabs.ai/get-started",
         "https://docs.inceptionlabs.ai/resources/faq",
@@ -1724,6 +1724,31 @@
       ],
       "detail_slug": "0164aigs",
       "added": "2026-12-24"
+    },
+    {
+      "name": "Munito AI（欧洲开放模型推理 API）",
+      "vendor": "Munito AI",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "免费档按组织与模型计每日额度：DeepSeek-V4.1-Flash-1214/1017、GLM-5.3-Flash、DeepSeek-V4-Flash 各 100 万 Tokens/日，其余聊天模型各 400 万 Tokens/日；UTC 0 点重置、单次请求上限 25.6 万 Tokens，手机验证激活、免绑卡。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://console.munito.ai",
+      "intel_url": "https://docs.munito.ai/rate-limits",
+      "signup": "",
+      "modality": "deepseek-ai/deepseek-v4.1-flash-1214 · deepseek-ai/deepseek-v4.1-flash-1017 · zai-org/glm-5.3-flash · deepseek-ai/deepseek-v4-flash 及其他开放聊天模型",
+      "last_verified": "2026-12-25",
+      "update_source": "自动更新 2026-12-25（新增扫描：官方文档 rate-limits/pricing/FAQ 一手确认免费档额度与手机验证门槛）",
+      "activity_rules": [
+        "官方 Free tier：新账号完成手机号验证即可启用，免费档跑在闲置算力上、优先级低于付费流量，额度不随使用自动提高；无需信用卡。",
+        "每日 Tokens 按组织×模型分别计：deepseek-ai/deepseek-v4.1-flash-1214、deepseek-ai/deepseek-v4.1-flash-1017、zai-org/glm-5.3-flash、deepseek-ai/deepseek-v4-flash 各 1,000,000 Tokens/日；其余聊天模型各 4,000,000 Tokens/日。输入（含缓存读取）与输出均计入，UTC 00:00 重置；DeepSeek-V4.1-Flash-1017 Abliterated 无免费档。",
+        "单次请求（prompt+输出）最多 256,000 Tokens，超限返回 400 context_length_exceeded；模型触顶返回 429 free_daily_limit_exceeded 至下次重置，闲置算力不足时可能 503 Service Overloaded。兼容 OpenAI Chat Completions / Responses 与 Anthropic Messages 协议。"
+      ],
+      "detail_slug": "0166gpwu",
+      "added": "2026-12-25"
     }
   ],
   "retired": [
@@ -2721,6 +2746,22 @@
       "reviewed_at": "2026-12-24",
       "detail_slug": "0165pbja",
       "added": "2026-12-24"
+    },
+    {
+      "name": "Requesty（LLM 网关免费档）",
+      "url": "https://requesty.ai/pricing",
+      "reason": "2026-12-25 新增扫描：官方 pricing 页一手确认 Free $0 档含 200 次/日免费模型请求、路由/缓存/fallback 与 EU 数据驻留，明确无需信用卡；按官方 /v1/models 目录当前 4 款 $0 模型（Gemma 4 31B、Nemotron 3 Ultra / 3.5 Lightning / 3 Nano Omni）。只入观望原因：① 同构 LLM 聚合网关，与已收 OpenRouter/OpenCode Zen 高度重叠，按聚合器只留 1–2 个代表规则；② 免费额度按请求次数而非 Token 计且需自行写死免费模型 ID，无「仅免费模型」开关；③ 免费模型清单会轮换、下架即 404。region=国际。",
+      "reviewed_at": "2026-12-25",
+      "detail_slug": "0167adld",
+      "added": "2026-12-25"
+    },
+    {
+      "name": "AxForge（欧洲无服务器推理免费额）",
+      "url": "https://dev.axforge.ai/docs/quickstart",
+      "reason": "2026-12-25 新增扫描：官方 quickstart 一手确认每个新账号每 30 天含 300 万 serverless 免费 Tokens，注册即生成 API Key、OpenAI 兼容接口，推理固定在瑞典/西班牙 EU 区域。只入观望原因：① 欧洲小型推理站，主体与规模化运营信息有限，按海外小型推理站口径先观望；② 免费范围与速率细则未在定价页公开（定价文档 404）；③ 与已收 OVHcloud / Munito AI 同属欧洲开放模型推理，避免重复占位。region=国际。",
+      "reviewed_at": "2026-12-25",
+      "detail_slug": "0168clef",
+      "added": "2026-12-25"
     }
   ],
   "hidden": [
