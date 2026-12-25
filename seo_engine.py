@@ -1167,10 +1167,26 @@ function filterEnCards(q){{
                 "if the model is enabled; otherwise they fail."
             )
             entry = "https://docs.cloudbase.net/ai/ai-inspire-plan"
+        elif ds == "0001hgwg":
+            provider_heading = "Client Credits & Limited-Time Free Models"
+            quota = (
+                "Hy4.1 flash: announced free in the WorkBuddy client through January 31, 2027. "
+                "The earlier Hy4 flash promotion runs through December 31, 2026. "
+                "This is an in-client promotion, not free general-purpose API credits. "
+                "Check the client for available quota, reset times and point charges. "
+                "The free plan previously offered 500 monthly points and 100 daily check-in points."
+            )
+            claim_text = (
+                "Download and sign in to WorkBuddy using the portal below. "
+                "Select Hy4.1 flash in the client model picker. "
+                "Check the in-app promotion notice and points before running tasks; "
+                "the promotion does not guarantee unlimited usage. "
+                "API billing is separate. The new model improves document, slide, spreadsheet, frontend and computer-use tasks."
+            )
         p_ld = {
             "@context": "https://schema.org",
             "@type": "Article",
-            "headline": f"{raw_name} Free API & Credits Guide (2026) | Token FBI",
+            "headline": (f"{raw_name} {provider_heading} | Token FBI" if ds == "0001hgwg" else f"{raw_name} Free API & Credits Guide (2026) | Token FBI"),
             "dateModified": last_v,
             "datePublished": last_v,
             "inLanguage": "en",
