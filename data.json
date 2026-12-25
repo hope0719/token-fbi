@@ -2,7 +2,7 @@
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
   "last_updated": "2026-12-25",
-  "total": 62,
+  "total": 63,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -391,7 +391,7 @@
       "vendor": "",
       "category": "model",
       "free_type": "长期免费",
-      "quota": "长期免费：10 RPM / 每天 150 次，不绑卡、无试用期；无截止时间。",
+      "quota": "免费档 5 款模型共享额度：无充值账号 10 RPM / 60 加权单位/日，有充值账号 20 RPM / 120 加权单位/日；UTC 0 点重置，无需绑卡、无试用期与截止时间，另有 IP 防护与每账号 2 并发。",
       "validity": "",
       "region": "",
       "gates": [],
@@ -399,8 +399,8 @@
       "sponsored": false,
       "entry_url": "https://bazaarlink.ai/free",
       "intel_url": "https://bazaarlink.ai/free",
-      "last_verified": "2026-07-31",
-      "modality": "DeepSeek V4 Flash",
+      "last_verified": "2026-12-25",
+      "modality": "Qwen3.7 Flash · DeepSeek Flash Free · Nemotron 3.5 Lightning Free · Beam Contributor · Glyph Cluster（共 5 款）",
       "signup": "",
       "detail_slug": "0019vbsm",
       "legacy_detail_paths": [
@@ -410,6 +410,12 @@
         "/intel/item-022-bazaarlink/",
         "/intel/item-023-bazaarlink/",
         "/intel/item-027-bazaarlink/"
+      ],
+      "update_source": "自动更新 2026-12-25（巡检：官方 /free 页 147 天后复核，免费档由「10 RPM/150 次/日」改为 60/120 加权单位/日、5 款共享）",
+      "activity_rules": [
+        "官方 /free 页免费档 5 款模型共享账号额度：无充值 10 RPM / 60 加权单位/日，有充值 20 RPM / 120 加权单位/日；输入越长消耗加权单位越多，全站免费上限 20 RPM、每账号 2 并发，另有 IP 防护。",
+        "每日计数 00:00 UTC 重置，RPM 按滚动 60 秒窗口计；触顶后仅在开启 fallback 且账户余额充足时可能转付费调用。",
+        "当前免费模型：Qwen3.7 Flash（qwen/qwen3.7-flash，1M）、DeepSeek Flash Free（deepseek/deepseek-flash-free，1,048,576）、Nemotron 3.5 Lightning Free（1M）、Beam Contributor（reflection/beam-contributor，1,048,576）、Glyph Cluster（stealth/glyph-cluster，256K），以 /free 实时目录为准。"
       ]
     },
     {
@@ -1685,9 +1691,9 @@
       "name": "JetBrains Junie Lite（Air / CLI）",
       "vendor": "JetBrains",
       "category": "tool",
-      "free_type": "限时活动",
-      "quota": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
-      "validity": "2026-12-31",
+      "free_type": "长期免费",
+      "quota": "JetBrains 账号免费使用 Junie Lite 常设基础模型档（当前 GPT-6 Luna，底层型号可能调整），无需绑卡、不消耗 AI 积分；官方 FAQ 明确非试用、不过期、无倒计时，未公布具体额度（正常用量近乎不限，受底层模型容量上限约束）。",
+      "validity": "",
       "region": "国际",
       "gates": [],
       "note": "",
@@ -1696,10 +1702,15 @@
       "intel_url": "https://junie.jetbrains.com/docs/junie-lite.html",
       "signup": "注册 JetBrains 账号，在 JetBrains Air（IDE 内）或 Junie CLI 登录，首次请求自动获得 Junie Lite。",
       "modality": "Junie Lite（当前底层 GPT-6 Luna，型号可能调整）",
-      "last_verified": "2026-12-21",
-      "update_source": "自动更新 2026-12-21（新增扫描：官方产品页确认 Junie Lite 免费档无卡、至 12-31）",
+      "last_verified": "2026-12-25",
+      "update_source": "自动更新 2026-12-25（巡检：官方 junie-lite 文档 FAQ 明确 standing free tier、不过期无倒计时，纠正原「限时活动至 12-31」口径）",
       "detail_slug": "0162mjdh",
-      "added": "2026-12-21"
+      "added": "2026-12-21",
+      "activity_rules": [
+        "官方 FAQ「Is Junie Lite a trial?」明确：这是常设免费档（standing free tier），不是试用或限时体验，不会过期、无倒计时；产品页曾出现的「offer 至 12-31」以文档口径为准。",
+        "登录 JetBrains 账号后在 JetBrains Air（IDE 内）或 Junie CLI 首次请求自动获得，无需单独开通或绑卡；CLI 可用 /model 手动选择。官方未公布数值额度，正常用量近乎不限，但底层模型容量触顶时请求停止且不降级。",
+        "适用范围：免费账号及有效 AI Pro / AI Ultimate 订阅账号；不含 Junie API Key 认证、旧版 AI Enterprise、Central CLI 与 AI Seats 用户，也不在 JetBrains AI Assistant 内提供。"
+      ]
     },
     {
       "name": "LiveKit Cloud（Build 免费推理积分）",
@@ -1749,6 +1760,31 @@
         "单次请求（prompt+输出）最多 256,000 Tokens，超限返回 400 context_length_exceeded；模型触顶返回 429 free_daily_limit_exceeded 至下次重置，闲置算力不足时可能 503 Service Overloaded。兼容 OpenAI Chat Completions / Responses 与 Anthropic Messages 协议。"
       ],
       "detail_slug": "0166gpwu",
+      "added": "2026-12-25"
+    },
+    {
+      "name": "Fish Audio（S3 Pro 免费 TTS API）",
+      "vendor": "Fish Audio",
+      "category": "model",
+      "free_type": "限时活动",
+      "quota": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
+      "validity": "2026-12-31",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://fish.audio/blog/fish-audio-s3-pro",
+      "intel_url": "https://docs.fish.audio/developer-platform/models-pricing/pricing-and-rate-limits",
+      "signup": "",
+      "modality": "s3-pro-free（S3 Pro 文本转语音，68 种语言）",
+      "last_verified": "2026-12-25",
+      "update_source": "自动更新 2026-12-25（新增扫描：官方博客与定价文档一手确认 s3-pro-free $0 可用至 12-31）",
+      "activity_rules": [
+        "把请求头 model 设为 s3-pro-free 即免费调用同一 S3 Pro 模型（定价表 $0.00 / M UTF-8 字节），仅限合理使用范围内的测试、原型与开发，不含企业协议下的 TTFA / DPA / ZDR 保障。",
+        "官方博客「Try S3 Pro for free with s3-pro-free (Available through December 31, 2026)」给出截止日；按量付费档月费 $0、默认 5 并发，请求需 Bearer API Key，可在 fish.audio 免费注册获取。",
+        "免费变体接受 latency: \"low\" 但按 balanced 延迟运行；调用端点 POST https://api.fish.audio/v1/tts，支持 [bracket] 指令、多角色对话与即时声音克隆。"
+      ],
+      "detail_slug": "0169bsts",
       "added": "2026-12-25"
     }
   ],
