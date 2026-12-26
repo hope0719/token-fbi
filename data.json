@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-25",
-  "total": 63,
+  "last_updated": "2026-12-26",
+  "total": 64,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -1270,7 +1270,7 @@
       "vendor": "",
       "category": "model",
       "free_type": "限时活动",
-      "quota": "每个语言模型各 100 万 Tokens、有效期 1 年；生视频 50 积分、混元生3D 各 100 积分；领取截止 12-31。",
+      "quota": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
       "validity": "2026-12-31",
       "region": "",
       "gates": [],
@@ -1280,8 +1280,8 @@
       "intel_url": "https://cloud.tencent.com/document/product/1823/130053",
       "signup": "",
       "modality": "腾讯混元 · DeepSeek-V4.1-Flash · Kimi · MiniMax 等",
-      "last_verified": "2026-11-04",
-      "update_source": "自动更新 2026-11-04（新增扫描：官方《新人免费体验包》文档，每语言模型 100 万 Tokens / 1 年）",
+      "last_verified": "2026-12-26",
+      "update_source": "自动更新 2026-12-26（巡检：官方《新人免费体验包》12-24 更新，3D 3.6 系列 500 积分、新增多模态理解模型 100 万 Tokens，活动仍至 12-31）",
       "detail_slug": "0133ivna",
       "added": "2026-11-04"
     },
@@ -1786,6 +1786,31 @@
       ],
       "detail_slug": "0169bsts",
       "added": "2026-12-25"
+    },
+    {
+      "name": "Capy Free（多智能体编程免费模型）",
+      "vendor": "Scrapybara, Inc.",
+      "category": "tool",
+      "free_type": "长期免费",
+      "quota": "免费档 $0/月免绑卡：4 款模型不限量（Particle-1 全球无广告；DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 限美加英澳并带广告卡）；每月 100 审查积分。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://capy.ai/pricing",
+      "intel_url": "https://capy.ai/pricing",
+      "signup": "",
+      "modality": "Particle-1 · DeepSeek V4.1 Flash 1214 · DeepSeek V4.1 Flash 1017 · GLM-5.3-Flash",
+      "last_verified": "2026-12-26",
+      "update_source": "自动更新 2026-12-26（新增扫描：官方定价页 FAQ 一手确认 4 款不限量免费模型、地域与端侧限制、每月 100 审查积分）",
+      "activity_rules": [
+        "官方定价页 FAQ 明确免费档含 4 款不限量免费模型：Particle-1 全球免费且无广告；DeepSeek V4.1 Flash 1214、DeepSeek V4.1 Flash 1017 与 GLM-5.3-Flash 仅在美国、加拿大、英国、澳大利亚免费，由输入框上方小型广告卡支持，不会出现在代码、PR 或回复内。",
+        "上述三款地域限定模型仅可在 Capy 网页端或桌面端发起的 thread 中使用，不支持 Slack、Linear、API、CLI 或 Automations；4 款免费模型均不提供零数据保留（No ZDR）。",
+        "Capy Free 为 $0/月、无需绑卡，可在自有电脑上运行 Agent、不限成员数，每月含 100 个审查 Credits（Low 1 / Medium 5 / High 10），不含云端机器分钟与模型用量。"
+      ],
+      "detail_slug": "0170hujv",
+      "added": "2026-12-26"
     }
   ],
   "retired": [
@@ -2799,6 +2824,14 @@
       "reviewed_at": "2026-12-25",
       "detail_slug": "0168clef",
       "added": "2026-12-25"
+    },
+    {
+      "name": "PhanthyWork 个人体验版（积分制桌面 Agent）",
+      "url": "https://code.phanthy.com/token-plan",
+      "reason": "2026-12-26 新增扫描：官方 /token-plan 一手确认体验版限时免费，每月 3,000 积分 + 每日登录 300 积分、限时开放全部模型、Phai-A1 限时免费，glm-5.3-flash 0.04x / deepseek-v4.1-flash 0.10x 积分倍率，CLI 命令行仅限付费档。只入观望原因：① 消费级桌面 Agent 积分类、无公开 API，按默认观望口径处理；② 页面仅标「限时免费」未给明确截止日；③ 已收录 WorkBuddy / TRAE / AutoClaw 等同类桌面积分 Agent，避免重复占位。",
+      "reviewed_at": "2026-12-26",
+      "detail_slug": "0171xzec",
+      "added": "2026-12-26"
     }
   ],
   "hidden": [
