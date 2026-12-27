@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-26",
-  "total": 64,
+  "last_updated": "2026-12-27",
+  "total": 65,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -338,16 +338,16 @@
       "vendor": "",
       "category": "model",
       "free_type": "长期免费",
-      "quota": "不限期免费，覆盖文本 / 图像 / 视频；API 每分钟 20 次请求；适合新手小白使用",
+      "quota": "默认用户（default）免费：agnes-3.0-flash 文本输入/输出/缓存 $0；agnes-image-2.0/2.1/2.5-flash 全分辨率出图与参考图 $0；agnes-video-2.5-flash 720P $0/秒。Agent Plan 按刊例价计费，免费 RPM 动态调整。",
       "validity": "",
       "region": "",
       "gates": [],
       "note": "",
       "sponsored": false,
       "entry_url": "https://platform.agnes-ai.com",
-      "intel_url": "https://platform.agnes-ai.com",
-      "last_verified": "2026-08-03",
-      "modality": "Agnes-3.0-Flash · Agnes-Image-2.0 · Agnes-Video-2.5",
+      "intel_url": "https://agnes-ai.com/doc/pricing",
+      "last_verified": "2026-12-27",
+      "modality": "Agnes-3.0-Flash · Agnes-Image-2.0/2.1/2.5-Flash · Agnes-Video-2.5-Flash（720P）",
       "signup": "",
       "detail_slug": "0016rexg",
       "legacy_detail_paths": [
@@ -357,6 +357,13 @@
         "/intel/item-019-agnes-ai/",
         "/intel/item-020-agnes-ai/",
         "/intel/item-024-agnes-ai/"
+      ],
+      "update_source": "自动更新 2026-12-27（新增扫描：官方定价页确认免费范围为 3.0-Flash 文本 + Image 2.x-Flash 全分辨率 + Video 2.5-Flash 720P，限默认用户）",
+      "activity_rules": [
+        "免费仅适用于默认用户（default）的天使用户体验价与限时免费；Agent Plan 用户按模型刊例价折算 Credits，不参与模型级免费；Token Plan 仅可调用 Flash 模型。",
+        "免费/默认用户的文本、图片与视频 RPM 均为动态调整，以控制台当前显示为准；同类型 API Key 共享速率池，不随 Key 数叠加。",
+        "agnes-video-2.5（非 Flash）、agnes-2.5-pro / 3.0-pro 等按刊例价收费；agnes-3.0-pro 闲时 7 折活动 12-03～12-31 23:59:59（UTC+8，工作日 21:00–次日 09:00 及周末全天）。",
+        "Agnes Harness 工具调用 $0.01/次当前限免，但云沙箱 $0.10/小时与模型调用另计费；关闭本地客户端不会关闭云端沙箱。"
       ]
     },
     {
@@ -1811,6 +1818,30 @@
       ],
       "detail_slug": "0170hujv",
       "added": "2026-12-26"
+    },
+    {
+      "name": "Rime AI（语音模型免费档）",
+      "vendor": "Rime AI",
+      "category": "model",
+      "free_type": "免费层",
+      "quota": "Free 档 $0/月：每月自动续发 50 美元用量，覆盖 Prism 语音对话、Mist v3 / Coda v2 合成与 Rime STT；免绑卡，未用不结转。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "sponsored": false,
+      "entry_url": "https://www.rime.ai/pricing",
+      "intel_url": "https://www.rime.ai/pricing",
+      "signup": "",
+      "modality": "Prism · Mist v3 · Coda v2 · Rime STT",
+      "last_verified": "2026-12-27",
+      "update_source": "自动更新 2026-12-27（新增扫描：官方定价页一手确认 Free 档每月 50 美元语音用量、免绑卡）",
+      "activity_rules": [
+        "官方定价页 Free 档 $0/月、无需绑卡，每个月自动续发 $50 用量，覆盖 Prism、Mist v3、Coda v2 与 Rime STT；未使用额度不结转。",
+        "超出 $50 后需升级 Flex 按量付费（Mist v3 $0.030/分钟、Coda v2 $0.050/分钟、Prism $0.080/分钟、Rime STT $0.002/分钟）；支持 WebSocket 实时流式与 LiveKit / Pipecat 集成。"
+      ],
+      "detail_slug": "0172lzqs",
+      "added": "2026-12-27"
     }
   ],
   "retired": [
