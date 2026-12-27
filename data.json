@@ -2863,6 +2863,14 @@
       "reviewed_at": "2026-12-26",
       "detail_slug": "0171xzec",
       "added": "2026-12-26"
+    },
+    {
+      "name": "RawModels（新用户一次性 API 额度）",
+      "url": "https://www.rawmodels.ai/docs",
+      "reason": "官方 API 文档标明符合条件的新用户可获 1 美元试用额度。支持 OpenAI 兼容接口，可调用 DeepSeek V4.1 Flash 和 GLM-5.3 Raw 等模型。额度用完后按输入、缓存命中和输出的 token 数计费。列入观望区的原因是该额度仅发放一次，不按日或按月重置，中国大陆网络环境下的可用性尚未验证。",
+      "reviewed_at": "2026-12-26",
+      "detail_slug": "0172huvk",
+      "added": "2026-12-26"
     }
   ],
   "hidden": [
