@@ -2,37 +2,8 @@
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
   "last_updated": "2026-12-28",
-  "total": 67,
+  "total": 66,
   "items": [
-    {
-      "name": "千问办公（QwenWork，阿里）",
-      "vendor": "阿里",
-      "category": "tool",
-      "free_type": "免费层",
-      "quota": "免费版 0 元：新户赠 300 积分（3 个月有效）+ 每月 1 日 100 积分；MiniMax-M3.1-Flash 限免已于 12-02 23:59 结束。",
-      "validity": "",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://qwenwork.cn/",
-      "promo_url": "https://qwenwork.cn/download?utm_source=xingdoukeji&utm_content=banner525",
-      "promo_net": "千问办公 客户端下载",
-      "intel_url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486046&idx=1&sn=fb35459c8e94c6a3ae155f195afa231a",
-      "signup": "",
-      "modality": "MiniMax-M3.1-Flash（限免）· Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · GLM-5.4 · Kimi-K3.1-Pro · DeepSeek-V4-Pro · Ling-3.1-Flash",
-      "last_verified": "2026-12-03",
-      "update_source": "用户指定 2026-12-19（下载链接更新为官方直链带 utm 参数）",
-      "detail_slug": "0098zpea",
-      "added": "2026-11-27",
-      "activity_rules": [
-        "MiniMax-M3.1-Flash 限免窗口为 2026-11-26 11:00 至 12-02 23:59，已结束，现该模型恢复正常积分系数扣费。",
-        "个人免费版 0 元/月：新用户首次进入个人版（我的 AI 团队）赠 300 积分，有效期 3 个月。",
-        "每月 1 日额外赠送 100 积分；2026-11-01 18:00 起，新注册与付费个人用户不再有每日登录赠积分。",
-        "积分通用：文本对话、文档、PPT、网页等能力共用同一积分池；联网搜索、图片生成等附加能力另行扣费。",
-        "个人版各档：基础版 28 元/月（连续包月 22 元、500 积分）、标准版 98 元/月（2,000 积分）、高级版 198 元/月（4,000 积分）。"
-      ]
-    },
     {
       "name": "WorkBuddy",
       "vendor": "",
@@ -2119,6 +2090,13 @@
       "url": "https://www.teleai.com.cn/",
       "reason": "领券窗口 2026-11-27 00:00 至 12-15 23:59 已关闭（官方领券页 + IT之家/ai345/华军/羊毛Go 多源一致），未延期、无后续免费层，新用户已无法领取该 10 亿 Tokens 券。已领券用户仍可在领券后 10 日内核销、核销后资源包 1 个月有效。",
       "detail_slug": "0148iskk",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "千问办公（QwenWork，阿里）",
+      "url": "https://qwenwork.cn/",
+      "reason": "该条目已停止展示，不再提供额度与领取信息。",
+      "detail_slug": "0098zpea",
       "legacy_detail_paths": []
     }
   ],

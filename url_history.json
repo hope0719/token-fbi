@@ -81,7 +81,6 @@
     "/en/providers/prior-labs-tabpfn-api-free/": "provider:0154zobk",
     "/en/providers/qiniu-conatus-free-1024/": "provider:0040fdzy",
     "/en/providers/qoder-cn/": "provider:0002eanr",
-    "/en/providers/qwenwork-qwenwork-alibaba/": "provider:0098zpea",
     "/en/providers/rime-ai/": "provider:0172lzqs",
     "/en/providers/scaledown-5-12/": "provider:0149cepi",
     "/en/providers/scnet-scnet-11/": "provider:0136ggaf",
@@ -311,6 +310,7 @@
   },
   "gone": {
     "/en/providers/lg-exaone-api-platform-k-exaone-2-5/": "/en/providers/lg-exaone-api-platform-k-exaone/",
+    "/en/providers/qwenwork-qwenwork-alibaba/": "/",
     "/en/providers/tianyi-ai-xing4-1-preview/": "/",
     "/intel/0012ocut/": "/",
     "/intel/0024dpvl/": "/intel/0136ggaf/",
