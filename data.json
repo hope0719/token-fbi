@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-27",
-  "total": 65,
+  "last_updated": "2026-12-28",
+  "total": 67,
   "items": [
     {
       "name": "千问办公（QwenWork，阿里）",
@@ -1842,6 +1842,58 @@
       ],
       "detail_slug": "0172lzqs",
       "added": "2026-12-27"
+    },
+    {
+      "name": "Sybil（Manifold Labs）",
+      "vendor": "Manifold Labs",
+      "category": "event",
+      "free_type": "限时活动",
+      "quota": "全站开源权重模型网页对话与 OpenAI 兼容 API 全部免费，不扣 credits、不耗套餐额度；免绑卡，至太平洋时间 2027-01-01 09:00（北京时间 01-02 01:00），结束后无免费档。",
+      "validity": "2027-01-01",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://sybil.com/pricing",
+      "intel_url": "https://docs.sybil.com/guides/billing",
+      "signup": "",
+      "modality": "DeepSeek V4.1 Flash 1214 · GLM 5.3 Flash · MiniMax M3.1 Flash · Nemotron 3.5 Super VL · Qwen3.8 27B · Gemma 4 31B · gpt-oss 120B 等全站开源权重模型",
+      "last_verified": "2026-12-28",
+      "update_source": "自动更新 2026-12-28（新增扫描：官方定价页与计费文档一手确认全模型免费至 2027-01-01 09:00 PT）",
+      "activity_rules": [
+        "官方定价页原文：Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan.",
+        "计费文档说明：免费期内 chat 与 API 均不收费、不消耗套餐额度，但每次请求仍计入 Usage 页；需注册账号并创建 API Key（邮箱或 Google 登录，无需绑卡），Base URL 为 https://api.hub.sybil.com/v1。",
+        "免费期内未付费的请求数据可能被平台留存，官方建议不要提交隐私或敏感内容；活动结束后 Starter $20/月起或按量充值。"
+      ],
+      "detail_slug": "0173uves",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "蚂蚁数科 DTMaaS（Token Plan 免费版）",
+      "vendor": "蚂蚁数科",
+      "category": "tool",
+      "free_type": "免费层",
+      "quota": "免费版 ¥0：新客限 1 次领 1,000 Credit（约 2,000 次对话）；官方文档另列 FREE 档 100 次 Prompt/5 小时、每周上限 1,000 次（5 小时自动刷新），两套口径以控制台展示为准。",
+      "validity": "",
+      "region": "",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://maas.antdigital.com/pricing",
+      "intel_url": "https://maas.antdigital.com/dt-maas-docs/en-US/token-plan",
+      "signup": "",
+      "modality": "LingDT-2.6-flash · DeepSeek-V4-Flash · Qwen3.5/3.6-plus · Qwen3-max · GLM-5 · MiniMax-M2.5 · Kimi-K2.5 等 20+ 模型",
+      "last_verified": "2026-12-28",
+      "update_source": "自动更新 2026-12-28（新增扫描：官方定价页与 Token Plan 文档确认 ¥0 免费版新客 1,000 Credit 及 100 次 Prompt/5 小时）",
+      "activity_rules": [
+        "官方定价页显示「新客限 1 次 · 免费版 ¥0 · 1,000 Credit 免费领取（约 2,000 次对话 / 约 48 张高清图 / 约 10 秒视频）」，一份 Credit 统一结算文本、图像、视频与向量检索等 20+ 模型。",
+        "官方 Token Plan 文档列 FREE 档：100 prompts/5 小时、每周上限 1,000 次，5 小时自动刷新、每周一 00:00（UTC+8）重置；支持 LingDT-2.6-flash、deepseek-v4-flash、qwen3.5/3.6-plus、qwen3-max、kimi-k2.5、glm-5、MiniMax-M2.5。",
+        "OpenAI 兼容接口（api.dtmaas.ai/v1），需蚂蚁云/支付宝账号登录；平台另有 Token Plan 订阅档（探索版 ¥29/月起），免费版无强制绑卡要求。"
+      ],
+      "detail_slug": "0174mksw",
+      "added": "2026-12-28"
     }
   ],
   "retired": [
@@ -2863,6 +2915,14 @@
       "reviewed_at": "2026-12-26",
       "detail_slug": "0171xzec",
       "added": "2026-12-26"
+    },
+    {
+      "name": "千问 App「千问Go!年终加油季」",
+      "url": "https://news.qq.com/rain/a/20261228A09BRB00",
+      "reason": "2026-12-28 新增扫描：千问 App 官方活动（凤凰网科技/腾讯新闻同日报道 + 官方活动页截图），每成功邀请 1 位新用户（首次安装并登录千问 App 或电脑版），双方各得 1 亿 Token 加量卡（以 3,000 免费积分发放，账户积分限额时自动加量、使用时无 5 小时/7 天限额），最多邀 10 人、最高 10 亿，有效期至 2027-01-18；另有每日签到、每周进阶礼、每月免费补给。只入观望原因：消费级 App 积分类、无公开 API，按默认观望口径处理；与已收录的千问办公（QwenWork）是不同产品体系，待观察是否开放开发者侧权益。",
+      "reviewed_at": "2026-12-28",
+      "detail_slug": "0175nsdu",
+      "added": "2026-12-28"
     }
   ],
   "hidden": [
