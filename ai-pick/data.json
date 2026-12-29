@@ -1,7 +1,7 @@
 {
   "site_name": "AI 活动雷达",
   "tagline": "在时间截止前找到 AI 机会",
-  "updated_at": "2026-12-28T04:44:00.585Z",
+  "updated_at": "2026-12-29T04:20:39.507Z",
   "source": "JS-banana/ai-opportunity-radar (airadar.laifuyou.com) + LucianaiB 飞书表「AI 活动推荐」+ events.waytoagi.com 三源合并 + 手工补录 35 条",
   "activities": [
     {
@@ -5397,7 +5397,7 @@
       "difficulty": null,
       "difficultyNote": null,
       "reward": "",
-      "rewardDetail": "[https://github.com/LucianaiB2004/shanhe-youji](https://github.com/LucianaiB2004/shanhe-youji)[https://lucianaib2004.github.io/shanhe-youji/](https://lucianaib2004.github.io/shanhe-youji/)",
+      "rewardDetail": "[https://github.com/LucianaiB2004/shanhe-youji](https://github.com/LucianaiB2004/shanhe-youji)[https://lucianaib2004.github.io/shanhe-youji/](https://lucianaib2004.github.io/shanhe-youji/)[https://lucianaib.ai.studio/](https://lucianaib.ai.studio/)",
       "rewardTypes": [],
       "format": null,
       "participation": null,
@@ -6845,34 +6845,6 @@
       "discoveredAt": "2026-12-17T05:44:58.558Z",
       "slug": null,
       "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "wag_e_245f9c15d3",
-      "title": "State of Vibe 2026 中国 AI 创作者与构建者年度调研",
-      "vendor": "VibeFriends、原点学堂",
-      "type": "其他",
-      "score": 0,
-      "difficulty": null,
-      "difficultyNote": null,
-      "reward": "",
-      "rewardDetail": "标签：年度调研 / AI创作者 / 独立开发者 / 问卷调查 / Vibe",
-      "rewardTypes": [],
-      "format": "线上",
-      "participation": "站外链接报名；线上 · 主办 VibeFriends、原点学堂",
-      "winningCriteria": null,
-      "timelineNotes": null,
-      "startAt": "2026-12-28",
-      "endAt": "2026-12-28T23:59:59+08:00",
-      "deadline_date": "2026-12-28",
-      "region": "中国",
-      "officialStatus": "官方确认",
-      "url": "https://vibefriends.com/state-of-vibe/2026?partner=vibefriends&utm_source=vibefriends&utm_medium=qr&utm_campaign=state_of_vibe_2026",
-      "source": "waytoagi",
-      "estimatedEffort": null,
-      "suggestion": "值得参加",
-      "discoveredAt": "2026-12-14T14:57:38.056Z",
-      "slug": null,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "wag_e_297bc3a18b",
