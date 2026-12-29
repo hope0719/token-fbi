@@ -139,6 +139,9 @@ def _save_pct(paid, full):
 # 重建前清空旧 intel（旧版为 .html 平铺，现改为目录式 index.html，避免 404 残留）
 shutil.rmtree(INTEL, ignore_errors=True)
 os.makedirs(INTEL, exist_ok=True)
+# 清空全部程序化生成目录：本地残留旧 slug 会与线上（CF Pages 全新构建）不一致
+for _gd in ("en", "models", "free", "compare", "guides", os.path.join("ai-pick", "events")):
+    shutil.rmtree(os.path.join(DIST, _gd), ignore_errors=True)
 # 本地图片素材（assets/*）整目录复制到 dist/img/，页面上以 /img/xxx 引用
 shutil.rmtree(IMG_OUT, ignore_errors=True)
 if os.path.isdir(ASSETS):
@@ -493,6 +496,126 @@ sponsor_html = f'''
   </div>
 </div></section>'''
 
+# ---------- 邀请码专区（首页 hero 位；承载小豆及未来更多邀请码）----------
+# 数据源：data.json 顶层 invite_zone.codes，每条 {id,label,code,uses,note,url}。
+# 计数存访客浏览器 localStorage（不上传、无后端）：默认 3 次可用，第 4 次操作标记「已失效」。
+_inv_zone = d.get("invite_zone") or {}
+_inv_codes = [c for c in (_inv_zone.get("codes") or []) if c.get("id") and c.get("code")]
+_inv_default = max(1, int(_inv_zone.get("default_uses") or 3))
+_inv_cards = []
+for _c in _inv_codes:
+    _cid, _code = esc(_c.get("id", "")), esc(_c.get("code", ""))
+    _uses = max(1, int(_c.get("uses") or _inv_default))
+    _label = esc(_c.get("label") or _c.get("name") or "邀请码")
+    _note_h = f'<p class="invite-card-note">{esc(_c.get("note", ""))}</p>' if _c.get("note") else ""
+    _url_h = (f'<a class="invite-card-url" href="{esc(_c.get("url", ""))}" target="_blank" '
+              f'rel="noopener nofollow">前往使用 →</a>') if _c.get("url") else ""
+    _inv_cards.append(
+        f'<article class="invite-card" data-invite-card data-invite-id="{_cid}" '
+        f'data-uses="{_uses}" data-code="{_code}">'
+        f'<div class="invite-card-top"><span class="invite-card-label">{_label}</span>'
+        f'<span class="invite-left">剩余 <b>{_uses}</b> / {_uses} 次</span></div>'
+        f'<div class="invite-code-row"><code class="invite-code-val">{_code}</code>'
+        f'<button class="invite-copy" type="button" data-invite-copy>复制</button></div>'
+        f'{_note_h}{_url_h}</article>')
+
+_inv_body = ('<div class="invite-codes">' + "\n".join(_inv_cards) + '</div>'
+             if _inv_cards else
+             '<div class="invite-empty"><span class="invite-empty-dot"></span>'
+             '邀请码由站长统一发放，当前暂无可领取邀请码；每个码限用 3 次，请留意本站更新。</div>')
+INVITE_HERO = r'''
+<section class="hero invite-hero" id="invite-zone"><div class="wrap">
+  <div class="invite-zone-head">
+    <span class="invite-zone-tag">邀请码专区</span>
+    <h2>{INVITE_TITLE}</h2>
+    <p>{INVITE_TIP}</p>
+  </div>
+  {INVITE_BODY}
+</div></section>
+<div class="invite-tip" id="invite-tip" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var KEY='tfb_invite_v1',store={};
+  try{store=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){store={};}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
+  var cards=document.querySelectorAll('[data-invite-card]');
+  if(!cards.length)return;
+  var lastTs={};
+  function state(card){
+    var id=card.getAttribute('data-invite-id');
+    var uses=parseInt(card.getAttribute('data-uses')||'3',10)||3;
+    var s=store[id]||{};
+    return {id:id,uses:uses,used:Math.max(0,parseInt(s.used||'0',10)||0),invalid:!!s.invalid};
+  }
+  function render(card){
+    var a=state(card),left=Math.max(0,a.uses-a.used);
+    var codeEl=card.querySelector('.invite-code-val'),leftEl=card.querySelector('.invite-left'),btn=card.querySelector('[data-invite-copy]');
+    card.classList.toggle('is-invalid',a.invalid);
+    if(a.invalid){
+      codeEl.textContent='已失效';leftEl.textContent='已失效';
+      if(btn){btn.disabled=true;btn.textContent='已失效';}
+    }else{
+      codeEl.textContent=card.getAttribute('data-code')||'';
+      leftEl.innerHTML='剩余 <b>'+left+'</b> / '+a.uses+' 次';
+      if(btn){btn.disabled=false;btn.textContent='复制';}
+    }
+  }
+  function tip(msg){
+    var el=document.getElementById('invite-tip');if(!el)return;
+    el.textContent=msg;el.classList.add('show');
+    clearTimeout(el._t);el._t=setTimeout(function(){el.classList.remove('show');},2000);
+  }
+  function consume(card){
+    var a=state(card);
+    if(a.invalid){tip('该邀请码已失效');return false;}
+    var now=Date.now();
+    if(now-(lastTs[a.id]||0)<350)return false;
+    lastTs[a.id]=now;
+    if(a.used>=a.uses){
+      store[a.id]={used:a.used+1,invalid:true};save();render(card);
+      tip('已达 '+a.uses+' 次上限，邀请码已失效');return false;
+    }
+    store[a.id]={used:a.used+1,invalid:false};save();render(card);
+    return true;
+  }
+  function copyText(txt){
+    if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(txt);
+    return new Promise(function(res,rej){
+      var ta=document.createElement('textarea');ta.value=txt;
+      ta.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')?res():rej(new Error('copy failed'));}catch(e){rej(e);}
+      document.body.removeChild(ta);
+    });
+  }
+  cards.forEach(function(card){
+    render(card);
+    var btn=card.querySelector('[data-invite-copy]');
+    if(!btn)return;
+    btn.addEventListener('click',function(){
+      if(!consume(card))return;
+      copyText(card.getAttribute('data-code')||'').then(function(){
+        btn.textContent='已复制';
+        setTimeout(function(){render(card);},1400);
+      }).catch(function(){tip('复制失败，请手动选中邀请码复制');render(card);});
+    });
+  });
+  document.addEventListener('copy',function(e){
+    var card=e.target&&e.target.closest?e.target.closest('[data-invite-card]'):null;
+    if(!card){
+      var sel=window.getSelection&&window.getSelection();
+      var n=sel&&(sel.anchorNode||sel.focusNode);
+      if(n){var el=n.nodeType===3?n.parentElement:n;card=el&&el.closest?el.closest('[data-invite-card]'):null;}
+    }
+    if(card)consume(card);
+  });
+})();
+</script>
+'''.replace("{INVITE_TITLE}", esc(_inv_zone.get("title") or "小豆邀请码专区")) \
+    .replace("{INVITE_TIP}", esc(_inv_zone.get("subtitle") or
+        "每个邀请码限用 3 次；在对应邀请码区间内复制，或点击右侧「复制」按钮，均扣减 1 次；第 4 次操作后显示「已失效」。")) \
+    .replace("{INVITE_BODY}", _inv_body)
+
 # ---------- 观望区 ----------
 # 来自 data.json 的 watchlist 数组：暂时从首页撤下、持续观察是否恢复免费额度
 watchlist_rows = []
@@ -709,6 +832,35 @@ img{max-width:100%}
 .hero h1 .hl{color:var(--accent-deep)}
 .hero .sub{max-width:900px;margin:11px auto 0;color:var(--text2);font-size:14.5px;line-height:1.5;text-wrap:pretty}
 .hero .sub b{color:var(--text)}
+/* 邀请码专区（hero 位，支持多条邀请码） */
+.invite-hero{padding:26px 0 6px;text-align:center;position:relative;overflow:hidden}
+.invite-zone-head{display:flex;flex-direction:column;align-items:center;gap:7px}
+.invite-zone-tag{display:inline-block;font-family:var(--mono);font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--accent-deep);background:var(--accent-soft);border:1px solid var(--accent);padding:3px 11px;border-radius:99px}
+.invite-zone-head h2{font-size:22px;font-weight:850;letter-spacing:-.01em;color:var(--text)}
+.invite-zone-head p{max-width:760px;color:var(--text2);font-size:13.5px;line-height:1.55}
+.invite-codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:13px;max-width:960px;margin:18px auto 0;text-align:left}
+.invite-card{background:var(--bg2);border:1px solid rgba(34,52,58,.11);border-radius:14px;padding:14px 16px;box-shadow:0 3px 12px rgba(34,52,58,.05);position:relative;overflow:hidden}
+.invite-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent-deep)}
+.invite-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+.invite-card-label{font-size:14px;font-weight:800;color:var(--text)}
+.invite-left{font-family:var(--mono);font-size:12px;font-weight:750;color:var(--accent-deep);background:var(--accent-soft);padding:3px 10px;border-radius:99px;white-space:nowrap}
+.invite-left b{font-size:13.5px}
+.invite-code-row{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px dashed var(--accent-2);border-radius:10px;padding:8px 10px 8px 13px}
+.invite-code-val{flex:1;min-width:0;font-family:var(--mono);font-size:16px;font-weight:850;letter-spacing:.05em;color:var(--accent-deep);word-break:break-all;user-select:all}
+.invite-copy{appearance:none;flex-shrink:0;border:1px solid var(--accent-deep);background:var(--accent-deep);color:#fff;border-radius:8px;padding:6px 15px;font-family:var(--sans);font-size:13px;font-weight:750;cursor:pointer;transition:.16s}
+.invite-copy:hover:not(:disabled){background:#27606F}
+.invite-copy:disabled{background:var(--bg3);border-color:var(--line2);color:var(--text3);cursor:not-allowed}
+.invite-card-note{margin-top:8px;font-size:12.5px;color:var(--text2);line-height:1.5}
+.invite-card-url{display:inline-block;margin-top:7px;font-size:12.5px;font-weight:750;color:var(--accent-deep)}
+.invite-card-url:hover{text-decoration:underline}
+.invite-card.is-invalid::before{background:var(--text3)}
+.invite-card.is-invalid .invite-code-val{color:var(--text3);text-decoration:line-through}
+.invite-card.is-invalid .invite-left{background:var(--bg3);color:var(--text3)}
+.invite-empty{max-width:760px;margin:16px auto 0;background:var(--bg2);border:1px dashed var(--line2);border-radius:12px;padding:12px 16px;color:var(--text2);font-size:13px;display:inline-flex;align-items:center;gap:9px}
+.invite-empty-dot{width:8px;height:8px;border-radius:50%;background:var(--accent-deep);box-shadow:0 0 0 3px var(--accent-soft);flex-shrink:0}
+.invite-tip{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);background:var(--accent-ink);color:#fff;padding:9px 18px;border-radius:99px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.18s;z-index:99;box-shadow:0 8px 24px rgba(14,42,51,.22)}
+.invite-tip.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.invite-codes{grid-template-columns:1fr}.invite-code-val{font-size:14px}}
 /* 仅供读屏与搜索引擎读取的隐藏标题（首页视觉标题已移除） */
 .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .stats{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 18px;margin:14px 0 0;color:var(--text2);font-size:13px}
@@ -954,6 +1106,8 @@ img{max-width:100%}
   <a href="/sponsor/">合作赞助</a>
 </div></nav>
 
+{INVITE_HERO}
+
 {SPONSOR}
 
 <main class="wrap" id="list">
@@ -1123,6 +1277,7 @@ index_html = (TEMPLATE
        .replace("{JSONLD}", jsonld)
        .replace("{OG}", og_home)
        .replace("{CARDS}", "\n".join(cards_html))
+       .replace("{INVITE_HERO}", INVITE_HERO)
        .replace("{SPONSOR}", sponsor_html)
        .replace("{WATCHLIST}", watchlist_html)
        .replace("{OFFICIAL}", retired_html)
@@ -1818,6 +1973,8 @@ pub = dict(d)
 # `hidden` 是「暂不展示、不进观望区」的不渲染暂存区（条目本身由用户要求下架），
 # 一律不进入公开数据集，避免下架条目仍被 /data.json 暴露。
 pub.pop("hidden", None)
+# 邀请码专区属站长发放的专属推广资源，不进入公开数据集，避免采集站批量抓走邀请码
+pub.pop("invite_zone", None)
 # 开放数据集只保留编辑字段，剔除专属邀请与推广/返佣字段（不属于公开情报口径）
 PROMO_FIELDS = ("invite_text", "invite_url", "invite_code", "promo_url", "promo_net")
 pub["items"] = [{k: v for k, v in it.items() if k not in PROMO_FIELDS} for it in editorial]
@@ -2840,9 +2997,23 @@ p{color:#4C5A5E;margin:14px 0 26px;font-size:16px}
 <body><div class="wrap">
 <span class="dot"></span>
 <h1>404</h1>
-<p>这个页面不存在或已被移动。回到首页查看最新免费 AI 额度情报。</p>
+<p id="nf-msg">这个页面不存在或已被移动。回到首页查看最新免费 AI 额度情报。</p>
 <a class="btn" href="/">← 返回 Token FBI 首页</a>
-</div></body></html>'''
+</div>
+<script>
+(function(){
+  // 历史内容页（旧详情/旧英文页/已移除活动等）失效后，直接送回主站对应入口；
+  // 精确的 301 规则由 url_history.json 生成，这里兜底未被枚举到的旧链接。
+  var p=location.pathname||"";
+  var m=p.match(/^\/(intel|models|free|compare|guides|en\/(?:providers|models|free|compare)|ai-pick\/events)\//);
+  if(!m) return;
+  var t=m[1]==="ai-pick/events"?"/ai-pick/":"/";
+  var el=document.getElementById("nf-msg");
+  if(el) el.textContent="该页面已下架或地址已调整，正在带你返回 Token FBI 主站…";
+  location.replace(t);
+})();
+</script>
+</body></html>'''
 with open(os.path.join(DIST, "404.html"), "w", encoding="utf-8") as f:
     f.write(NOTFOUND.replace("{OG404}", og_404).replace("{LD404}", ld_404))
 
@@ -2979,5 +3150,89 @@ for _root, _dirs, _files in os.walk(DIST):
         if _changed:
             with open(_fp, "w", encoding="utf-8") as f:
                 f.write(_txt)
+
+# ---------- 历史 URL 登记与失效 301（url_history.json） ----------
+# 每次构建扫描 dist 的全部内容页形成 live 快照，与上一次快照比对：
+#   · 页面消失（更名换 slug / 下架 / 重复条目移除）→ 自动登记到 gone：
+#       同一实体（provider:<detail_slug> / intel:<detail_slug>）还有新地址 → 301 到新地址；
+#       实体已下架或无新地址 → 301 回主站首页（/）。
+#   · 页面恢复 → 自动从 gone 移除，不会误伤在架页面。
+# 活动 SSR 页（/ai-pick/events/*）随雷达快照每日增删，不逐条写规则，交给 404.html 兜底跳转。
+# 该文件必须随构建提交进仓库，CF Pages 重建时才能带上历史链。
+URL_HISTORY_FILE = os.path.join(HERE, "url_history.json")
+
+
+def finalize_url_history():
+    reg = {"version": 1, "live": {}, "gone": {}}
+    if os.path.exists(URL_HISTORY_FILE):
+        with open(URL_HISTORY_FILE, encoding="utf-8") as f:
+            reg.update(json.load(f))
+    en_inv = {es: ds for ds, es in (_seo_res.get("en_slug_map") or {}).items()}
+    live = {}
+    for root, _dirs, files in os.walk(DIST):
+        if "index.html" not in files:
+            continue
+        rel = os.path.relpath(os.path.join(root, "index.html"), DIST).replace(os.sep, "/")
+        if rel.startswith("go/") or rel.startswith("ai-pick/events/"):
+            continue
+        path = "/" if rel == "index.html" else "/" + rel[:-len("index.html")]
+        if path.startswith("/intel/"):
+            key = "intel:" + path[len("/intel/"):].strip("/")
+        elif path.startswith("/en/providers/") and path[len("/en/providers/"):].strip("/") in en_inv:
+            key = "provider:" + en_inv[path[len("/en/providers/"):].strip("/")]
+        else:
+            key = "page:" + path
+        live[path] = key
+
+    prev = reg.get("live") or {}
+    gone = {p: t for p, t in (reg.get("gone") or {}).items() if p not in live}
+    new_gone = 0
+    live_by_key = {}
+    for p, k in live.items():
+        live_by_key.setdefault(k, p)
+    for p, k in prev.items():
+        if p in live or p in gone:
+            continue
+        target = live_by_key.get(k) if k.startswith(("intel:", "provider:")) else None
+        target = target or "/"
+        if target != p:
+            gone[p] = target
+            new_gone += 1
+
+    new_reg = {"version": 1, "live": dict(sorted(live.items())), "gone": dict(sorted(gone.items()))}
+    new_txt = json.dumps(new_reg, ensure_ascii=False, indent=2) + "\n"
+    old_txt = open(URL_HISTORY_FILE, encoding="utf-8").read() if os.path.exists(URL_HISTORY_FILE) else ""
+    if new_txt != old_txt:
+        with open(URL_HISTORY_FILE, "w", encoding="utf-8") as f:
+            f.write(new_txt)
+
+    redir_path = os.path.join(DIST, "_redirects")
+    cur_redir = open(redir_path, encoding="utf-8").read() if os.path.exists(redir_path) else ""
+    used_src = set()
+    for ln in cur_redir.splitlines():
+        s = ln.strip()
+        if s and not s.startswith("#"):
+            used_src.add(s.split()[0])
+    add_lines = []
+    for src, dst in sorted(gone.items()):
+        _dsrc = quote(src, safe="/%")
+        _ddst = quote(dst, safe="/%")
+        variants = [_dsrc]
+        _trim = _dsrc.rstrip("/")
+        if _trim:
+            variants.append(_trim)
+        for v in variants:
+            if v in used_src or v == _ddst:
+                continue
+            add_lines.append(f"{v} {_ddst} 301")
+            used_src.add(v)
+    if add_lines:
+        head = "\n# 历史失效页面 301（由 build.py 依 url_history.json 自动生成，勿手工编辑）\n"
+        with open(redir_path, "w", encoding="utf-8") as f:
+            f.write(cur_redir + head + "\n".join(add_lines) + "\n")
+    print(f"url_history: live={len(live)} gone={len(gone)} new_gone={new_gone} added_redirects={len(add_lines)}")
+
+
+finalize_url_history()
 
 print(f"built: index + {detail_written} detail pages + {_seo_res['total_new_pages']} seo/en/event pages + table/sponsor/about/privacy/terms/404 + robots/sitemap({len(_all_sm)})/llms/data.json/indexnow | items={len(items)} anchor={anchored} | favicon={_fav_patched} author={_author_patched} stats={_stat_patched} newstar={_new_patched} pages")

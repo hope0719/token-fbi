@@ -49,9 +49,11 @@ python3 build.py
 1. 修改 `data.json`，新条目运行 `python3 scripts/assign_detail_ids.py` 分配固定详情 ID（该脚本同时为新条目写入 `added`＝当天日期，供首页「新增」五角星使用）。
 2. 本地验证：`python3 build.py`，检查 `dist/` 产物完整。
 3. 提交并推送到 `main`；Cloudflare Git 集成会自动重建并发布。
-4. 验证线上：`curl https://token-fbi.com/_version.txt` 应等于本次提交 SHA。未核对前不称"已上线"。
+4. 验证线上：`curl https://token-fbi.com/_version.txt` 的 40 位 SHA 应**前缀匹配**本次提交 SHA 前 7 位。未核对前不称"已上线"。
 
 > 推送到非 `main` 分支会生成预览部署，不影响生产。
+
+推送环节的完整步骤、`SSL_ERROR_SYSCALL` 诊断、push 被拒（`ai-pick` 工作流高频推进远端）的处置与版本核验探针脚本，见 **[`docs/push-runbook.md`](docs/push-runbook.md)**。要点：本机推送必须走 Clash mixed 口 `127.0.0.1:7897` 并强制 HTTP/1.1，旧的 7890 端口已失效。
 
 ## 图片素材
 

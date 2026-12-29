@@ -3,6 +3,29 @@
   "base_url": "https://token-fbi.com",
   "last_updated": "2026-12-29",
   "total": 68,
+  "invite_zone": {
+    "title": "小豆邀请码专区",
+    "subtitle": "每个邀请码限用 3 次；在对应邀请码区间内复制，或点击右侧「复制」按钮，均扣减 1 次；第 4 次操作后该码显示「已失效」。",
+    "default_uses": 3,
+    "codes": [
+      {
+        "id": "xiaodou-bkrhpk",
+        "label": "小豆邀请码",
+        "code": "BKRHPK",
+        "uses": 2,
+        "note": "邀请你认识一下小豆：你的主动个人助理，记住你的喜好，照顾你的日常。",
+        "url": "https://activity.doubao.com/ug/invite-share/M-BKRHPK"
+      },
+      {
+        "id": "xiaodou-2z7hyg",
+        "label": "小豆邀请码",
+        "code": "2Z7HYG",
+        "uses": 2,
+        "note": "邀请你认识一下小豆：你的主动个人助理，记住你的喜好，照顾你的日常。",
+        "url": "https://activity.doubao.com/ug/invite-share/M-2Z7HYG"
+      }
+    ]
+  },
   "items": [
     {
       "name": "WorkBuddy",
@@ -74,11 +97,11 @@
         "/intel/item-036-字节-trae-ai-ide/",
         "/intel/item-040-字节-trae-ai-ide/"
       ],
-      "invite_text": "我在 TRAE LAND 2026 解锁了年度角色，也给你留了张门票——新用户注册入园领咖啡，来 TRAE 桌面端把好点子落地！",
-      "invite_url": "https://annual.trae.guru/annual-report/2026?invite_code=WADTQHT62SGB",
-      "invite_code": "WADTQHT62SGB",
-      "update_source": "用户指定 2026-12-23（按用户提供链接更换 TRAE 专属邀请/下载链接为 TRAE LAND 2026 年度报告邀请页 invite_code=WADTQHT62SGB；移除已结束的 11-13~11-30 裂变积分口径）",
-      "promo_url": "https://annual.trae.guru/annual-report/2026?invite_code=WADTQHT62SGB",
+      "invite_text": "快来看看我在 TRAE LAND 2026 解锁了什么年度角色！也给你留了张门票，新用户注册入园领咖啡。你说想法，TRAE 来落地，快来 TRAE 桌面端实现你的好点子吧！",
+      "invite_url": "https://annual.trae.guru/annual-report/2026?invite_code=YX45YA87Z3Q4",
+      "invite_code": "YX45YA87Z3Q4",
+      "update_source": "用户指定 2026-12-29（按用户提供更换 TRAE LAND 2026 年度报告专属邀请码与邀请文案）",
+      "promo_url": "https://annual.trae.guru/annual-report/2026?invite_code=YX45YA87Z3Q4",
       "promo_net": "TRAE LAND 2026 年度报告邀请",
       "activity_rules": [
         "专属邀请链接为 TRAE 2026 年度报告（TRAE LAND）邀请页，链接内 invite_code 为本账号专属邀请码。",
