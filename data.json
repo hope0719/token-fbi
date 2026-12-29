@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-28",
-  "total": 66,
+  "last_updated": "2026-12-29",
+  "total": 68,
   "items": [
     {
       "name": "WorkBuddy",
@@ -1160,31 +1160,6 @@
       ]
     },
     {
-      "name": "Inception Labs（Mercury 3 扩散式大模型）",
-      "vendor": "Inception Labs",
-      "category": "model",
-      "free_type": "注册赠送",
-      "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
-      "validity": "2026-12-28",
-      "region": "国际",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://platform.inceptionlabs.ai/",
-      "intel_url": "https://docs.inceptionlabs.ai/resources/faq",
-      "signup": "访问 platform.inceptionlabs.ai 用邮箱 / Google / GitHub 注册，进入 API Keys 创建 Key，Base URL 填 https://api.inceptionlabs.ai/v1，模型名填 mercury-3。",
-      "modality": "mercury-3 · mercury-decide · mercury-voice",
-      "last_verified": "2026-12-25",
-      "update_source": "自动更新 2026-12-25（新增扫描：官方文档 support/wind-down 确认 Mercury API 12-28 关停，补截止时间）",
-      "source_urls": [
-        "https://docs.inceptionlabs.ai/get-started",
-        "https://docs.inceptionlabs.ai/resources/faq",
-        "https://www.inceptionlabs.ai/models"
-      ],
-      "detail_slug": "0121rbso",
-      "added": "2026-10-20"
-    },
-    {
       "name": "七牛云 Conatus Free（1024 免费模型季）",
       "vendor": "七牛云",
       "category": "model",
@@ -1865,6 +1840,96 @@
       ],
       "detail_slug": "0174mksw",
       "added": "2026-12-28"
+    },
+    {
+      "name": "Speechmatics（语音转文字 API 免费额度）",
+      "vendor": "Speechmatics",
+      "category": "model",
+      "free_type": "注册赠送",
+      "quota": "新注册账号赠送 $100 免费额度（1 credit = $1），免绑卡、无月费与最低消费；可用于 55+ 语种实时与批量语音转文字，开启模型训练折扣后低至 $0.16/音频小时，用完按量付费。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://www.speechmatics.com/",
+      "intel_url": "https://beta-docs.speechmatics.com/administration/plans",
+      "signup": "",
+      "modality": "Speech-to-Text（55+ 语种实时/批量转写）· Text-to-Speech",
+      "last_verified": "2026-12-29",
+      "update_source": "自动更新 2026-12-29（新增扫描：官方 plans 文档与首页一手确认新户 $100 credit、免绑卡）",
+      "source_urls": [
+        "https://beta-docs.speechmatics.com/administration/plans",
+        "https://www.speechmatics.com/",
+        "https://www.speechmatics.com/pricing/calculator"
+      ],
+      "activity_rules": [
+        "官方 plans 文档原文：Free. Get started with a $100 credit grant at no cost, with no payment card required. 1 credit = 1 US dollar；新账号注册即获 $100。",
+        "Free 档额度用尽后需升级 Pro 并添加支付方式，按实际音频时长按秒计费；未公布赠送额度有效期。",
+        "2026-08-01 前创建的账号另有一次性 $25 过渡额度（旧账号口径，不适用新用户）。"
+      ],
+      "detail_slug": "0176bvsf",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "Stability AI（Stable Image / Audio API）",
+      "vendor": "Stability AI",
+      "category": "model",
+      "free_type": "注册赠送",
+      "quota": "用 Google 社交登录新建账号即赠 25 免费积分（1 积分 = $0.01，约 $0.25），免绑卡；可用于 Stable Image Ultra/SD3.5/Core 及 Stable Audio 接口，约够 3 次 Ultra 出图或 8 次 Core 出图；用完后 $1 购 100 积分。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://platform.stability.ai/",
+      "intel_url": "https://docs.stability.ai/getting-started",
+      "signup": "",
+      "modality": "Stable Image Ultra / SD3.5 Large / Core · Stable Audio 3 / 2.5",
+      "last_verified": "2026-12-29",
+      "update_source": "自动更新 2026-12-29（新增扫描：官方 getting-started 与 llms.txt 一手确认 Google 登录赠 25 积分）",
+      "source_urls": [
+        "https://docs.stability.ai/getting-started",
+        "https://platform.stability.ai/llms.txt"
+      ],
+      "activity_rules": [
+        "官方文档原文：Creating your account with Google's social login will grant you 25 free credits；普通用户名密码注册不赠积分。",
+        "1 credit = $0.01，Ultra 出图 8 积分、SD3.5 Large 6.5 积分、Core 3 积分、Stable Audio 3 文生音频 26 积分；官方未公布积分有效期。"
+      ],
+      "detail_slug": "0177suyh",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "Netlify AI Gateway（免费档 300 Credits/月）",
+      "vendor": "Netlify",
+      "category": "tool",
+      "free_type": "免费层",
+      "quota": "Free 档 $0/月永久，含 300 Credits/月硬上限（不自动充值、不结转），可用于部署与 AI Gateway / Agent Runners 推理；AI 模型用量按 180 Credits/$1 折算，全部用于 AI 约合 $1.67/月，免绑卡。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://www.netlify.com/pricing/",
+      "intel_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+      "signup": "",
+      "modality": "AI Gateway（站点项目内调用 Claude / GPT / Gemini 等，无需自配 API Key）",
+      "last_verified": "2026-12-29",
+      "update_source": "自动更新 2026-12-29（新增扫描：官方 Credit-based pricing 与 How credits work 文档一手确认 Free 档 300 Credits/月）",
+      "source_urls": [
+        "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+        "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work"
+      ],
+      "activity_rules": [
+        "官方定价文档：Free 档 $0/月、300 credits/month with a hard limit and no auto recharge option；不提供加购与积分结转。",
+        "AI inference 按 180 credits per $1 USD 计费，涵盖 Agent Runners 与 AI Gateway；Credits 与生产部署（15/次）、计算、带宽、请求共用同一额度，实际可用于模型的额度低于 $1.67。",
+        "AI Gateway 集成在 Netlify 站点项目内通过 Functions/SDK 调用，平台注入环境变量，不是独立公开 API Key 网关。"
+      ],
+      "detail_slug": "0178vxns",
+      "added": "2026-12-29"
     }
   ],
   "retired": [
@@ -2097,6 +2162,13 @@
       "url": "https://qwenwork.cn/",
       "reason": "该条目已停止展示，不再提供额度与领取信息。",
       "detail_slug": "0098zpea",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "Inception Labs（Mercury 3 扩散式大模型）",
+      "url": "https://platform.inceptionlabs.ai/",
+      "reason": "官方公告 Inception Mercury API 于 2026-12-28 后永久关停，服务及平台数据均不可访问，新账户 1 亿免费 Tokens 随之失效（docs.inceptionlabs.ai/support/wind-down）。",
+      "detail_slug": "0121rbso",
       "legacy_detail_paths": []
     }
   ],
@@ -2849,8 +2921,8 @@
     {
       "name": "Inferaft（DeepSeek V4.1 Flash 每日免费网关）",
       "url": "https://inferaft.com/pricing",
-      "reason": "2026-12-19 新增扫描：官方定价页一手确凿「Free until March 30, 2027: 5M tokens a day on DeepSeek V4.1 Flash, without a plan or a card. Resets at 00:00 UTC」——每日 500 万 tokens、免绑卡、免订阅、国际站。只入观望原因：① 同构聚合网关，与已收录 OpenRouter/OpenCode Zen/BazaarLink 及观望区 InferX/Inferbase 高度重叠，按聚合器只留代表规则；② 免费额度仅绑 DeepSeek V4.1 Flash 单模型、其余 14 款均按量收费；③ 主体披露与大陆可用性待观察。待确认长期稳定且额度口径无变化再评估上架。",
-      "reviewed_at": "2026-12-19",
+      "reason": "2026-12-29 官方定价页 FAQ 改档：Google 登录可享每日最高 1,000 万 DeepSeek V4.1 Flash tokens（任意 5 小时最高 400 万），至 2027-01-08 UTC，限前 25,000 个工作区且视容量而定，1 月 9 日 UTC 起恢复标准限额；原口径为每日 500 万、至 2027-03-30。仍维持观望：同构聚合网关、仅单模型免费、标准限额与主体披露待观察。",
+      "reviewed_at": "2026-12-29",
       "added": "2026-12-19",
       "detail_slug": "0161tjuk"
     },
@@ -2901,6 +2973,14 @@
       "reviewed_at": "2026-12-28",
       "detail_slug": "0175nsdu",
       "added": "2026-12-28"
+    },
+    {
+      "name": "PiRouter（新年 3 天 GPT-6.2 Sol 免费）",
+      "url": "https://pirouter.ai/blog/newyear-free-3-days-gpt-6-2-sol-and-gpt-6-3-astra",
+      "reason": "2026-12-29 新增扫描：官方博客一手公布 2026-12-29 至 12-31 三天开放两条免费 GPT-6 通道——GPT-6.2 Sol（openai/gpt-6.2-sol-free，登录即 $0 余额可全量使用）与 GPT-6.3 Astra（仅累计付费 API 用量满 $50 的 Tier 2+ 工作区）；OpenAI 兼容 API，默认零数据留存。只入观望原因：① 同构模型路由网关，与已收录 OpenRouter/OpenCode Zen 等重叠，按聚合器先观望规则；② 仅 3 天窗口且旗舰档需 $50 累计付费解锁；③ 主体与长期稳定性待观察。",
+      "reviewed_at": "2026-12-29",
+      "added": "2026-12-29",
+      "detail_slug": "0179yyvz"
     }
   ],
   "hidden": [
