@@ -3080,6 +3080,17 @@ radar_src = os.path.join(HERE, "ai-pick")
 radar_out = os.path.join(DIST, "ai-pick")
 shutil.rmtree(radar_out, ignore_errors=True)
 shutil.copytree(radar_src, radar_out, ignore=shutil.ignore_patterns("README.md", "SOURCES.md"))
+# Cloudflare 对静态资源有边缘缓存（s-maxage=300，忽略客户端 no-cache），
+# 按部署 SHA 给 radar 的 JS/CSS 加版本参数，确保每次发布用户都能拿到最新前端。
+_radar_index = os.path.join(radar_out, "index.html")
+if os.path.exists(_radar_index):
+    with open(_radar_index, "r", encoding="utf-8") as _f:
+        _html = _f.read()
+    _v = _deploy_sha[:7]
+    _html = _html.replace('href="style.css"', f'href="style.css?v={_v}"')
+    _html = _html.replace('src="app.js"', f'src="app.js?v={_v}"')
+    with open(_radar_index, "w", encoding="utf-8") as _f:
+        _f.write(_html)
 
 # 生成全部程序化 SEO 专题页、英文站 /en/、活动雷达 SSR 单页与工具页
 _seo_res = seo_engine.build_seo_extensions(HERE, DIST, editorial, anchored, site=SITE)
