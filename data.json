@@ -1,7 +1,7 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "total": 68,
   "invite_zone": {
     "title": "小豆邀请码专区",
@@ -1104,25 +1104,30 @@
       "name": "蚂蚁百灵 Ling Studio",
       "vendor": "蚂蚁集团（百灵大模型）",
       "category": "model",
-      "free_type": "每日赠送",
-      "quota": "每个账号每天赠送 50 万免费计算单元（含输入与输出），每天 02:00 前完成刷新，当日未用完不结转。",
+      "free_type": "注册赠送",
+      "quota": "新用户注册即领 20 元 Token 消费券（全模型、到账起 60 天有效）；每月 1 日向新计费账户发 10 元 Token 抵扣券（仅当月有效、不结转）。原每日 50 万 Token 免费额度已停止按日发放。",
       "validity": "",
       "region": "",
       "gates": [],
       "note": "",
       "sponsored": false,
       "entry_url": "https://ling.tbox.cn/",
-      "intel_url": "https://alipaytbox.yuque.com/sxs0ba/ling/pricing",
+      "intel_url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
       "signup": "注册登录蚂蚁百灵 Ling Studio / 百宝箱，在控制台创建 API Key；首次调用前用支付宝扫码完成小程序云余额授权。",
       "modality": "Ling-3.0-flash-VL · Ring-2.5-1T · Ling-1T · Ming-flash-omni",
-      "last_verified": "2026-10-15",
-      "update_source": "自动更新 2026-10-15",
+      "last_verified": "2026-12-30",
+      "update_source": "自动更新 2026-12-30（新增扫描：官方计费升级文档确认每日 50 万 Token 免费额度已停发，改为新户 20 元消费券 + 每月 10 元抵扣券）",
       "source_urls": [
-        "https://alipaytbox.yuque.com/sxs0ba/ling/pricing",
-        "https://alipaytbox.yuque.com/sxs0ba/ling/faq"
+        "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/"
       ],
       "detail_slug": "0102isrz",
-      "added": "2026-10-15"
+      "added": "2026-10-15",
+      "activity_rules": [
+        "官方《百灵计量计费服务升级说明》明确：升级前每日 50 万 Token 免费额度不再按日发放，改为按月发放 10 元 Token 抵扣券；原权益按 Token 数量计、新权益按实际计费金额抵扣，两者不能直接换算，实际可抵扣调用量受模型价格、输入输出用量与缓存命中影响。",
+        "新用户在注册账户后立即获得 20 元 Token 消费券，适用全部模型，自实际到账起 60 天内有效，仅可抵扣模型调用消费，不可提现或转让。",
+        "每月 1 日向使用百灵新计费平台的计费账户发放 1 张价值 10 元的 Token 抵扣券，仅限发放当月使用、月末到期不结转；当月 1 日之后完成升级的，当月不补发，次月 1 日起发放。",
+        "官方于 2026-10-31 23:59:59（北京时间）对尚未升级的历史计费账户统一切换；小程序云钱包与百灵新钱包相互独立，余额不自动转移。"
+      ]
     },
     {
       "name": "书生 Intern AI（上海 AI 实验室）",
@@ -3004,6 +3009,14 @@
       "reviewed_at": "2026-12-29",
       "added": "2026-12-29",
       "detail_slug": "0179yyvz"
+    },
+    {
+      "name": "Scaleway Generative APIs（欧洲免费层 100 万 tokens）",
+      "url": "https://scaleway.com/en/pricing/model-as-a-service",
+      "reason": "2026-12-30 新增扫描：官方定价页与 Generative APIs FAQ 一手确认 Serverless 免费层——新客户前 100 万 tokens 及 60 分钟音频转录免费，第 1,000,001 token 起按量计费；覆盖 glm-5.3、deepseek-v4.1-flash-1214、qwen3.8-27b、gemma-4-26b-a4b-it、whisper-large-v3 等，OpenAI 兼容、数据中心位于法国巴黎。只入观望原因：① 官方明确「需设置信用卡并通过 KYC 方可获得正式速率限制」，与必绑卡门槛存在冲突；② 免费层为一次性额度、无长期零价模型，超额即自动按量计费。",
+      "reviewed_at": "2026-12-30",
+      "detail_slug": "0180trcw",
+      "added": "2026-12-30"
     }
   ],
   "hidden": [
