@@ -20,6 +20,34 @@ const SUG_CLASS = {'立即行动':'act-now','值得参加':'worth-doing','先关
 function esc(s){ return (s==null?'':String(s)).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function asset(img){ return 'assets/' + (img || 'path-prize-envelope.png'); }
 
+// 展示层兜底清洗：任何来源的简介/奖励说明都不应出现整排 URL 或 Markdown 链接
+function cleanText(s){
+  if(!s) return '';
+  let t = String(s);
+  t = t.replace(/\[([^\]]*)\]\(([^)]+)\)/g, (m,label)=> /https?:\/\//i.test(label) ? '' : label);
+  t = t.replace(/\b(?:https?:\/\/|www\.)[^\s<>()\[\]，。；、）】]+/gi, '');
+  t = t.replace(/(?:原活动页|详情|参考|文章|视频|链接|地址|原文|活动页|示例|作品|教程|资料|来源)\s*[:：]/g, ' ');
+  t = t.replace(/[\[\]()（）]+/g, ' ');
+  t = t.replace(/\s+/g, ' ').trim();
+  return t.replace(/^[\s，,、;；:：·\-—]+|[\s，,、;；:：·\-—]+$/g, '');
+}
+const TYPE_INTRO = {
+  '黑客松': '限时组队开发 AI 作品的黑客松活动',
+  '开发挑战': '面向开发者的 AI 技术挑战活动',
+  'AI竞赛': '围绕 AI 主题展开的竞赛与评比活动',
+  '内容创作': '围绕 AI 主题征集文章、视频等原创内容的活动',
+  '开发激励': '面向开发者的 AI 开发激励计划',
+  '权益福利': '面向用户开放的 AI 权益或福利领取活动',
+  '内测资格': '产品内测与体验官招募活动',
+  '社区活动': 'AI 主题社区交流或分享活动',
+  '其他': 'AI 相关活动',
+};
+function cardIntro(a){
+  const cleaned = cleanText(a.participation);
+  if(cleaned.length >= 6) return cleaned;
+  return `${TYPE_INTRO[a.type] || TYPE_INTRO['其他']}，具体规则见活动页`;
+}
+
 function endOf(a){ return a.endAt || a.deadline_date; }
 
 // —— 时间口径（2026-09-02 校准）——
@@ -91,7 +119,7 @@ function rewardVal(a){
 function matches(a){
   if(state.search){
     const q = state.search.toLowerCase();
-    if(!(`${a.title} ${a.vendor} ${a.reward} ${a.rewardDetail||''} ${a.type} ${a.region} ${a.officialStatus||''} ${a.suggestion||''}`).toLowerCase().includes(q)) return false;
+    if(!(`${a.title} ${a.vendor} ${a.reward} ${a.rewardDetail||''} ${a.participation||''} ${a.type} ${a.region} ${a.officialStatus||''} ${a.suggestion||''}`).toLowerCase().includes(q)) return false;
   }
   if(state.type !== 'all' && a.type !== state.type) return false;
   if(state.region !== 'all' && a.region !== state.region) return false;
@@ -163,9 +191,9 @@ function oppCard(a){
   const off = a.officialStatus ? `<span class="official-badge ${OFF_CLASS[a.officialStatus]||''}">${esc(a.officialStatus)}</span>` : '';
   const sug = a.suggestion ? `<span class="suggest-tag ${SUG_CLASS[a.suggestion]||''}">${esc(a.suggestion)}</span>` : '';
   const badges = (off || sug) ? `<div class="badge-row">${off}${sug}</div>` : '';
-  const rewardShown = a.rewardDetail || a.reward || '';
+  const rewardShown = cleanText(a.rewardDetail) || cleanText(a.reward);
   const detail = null;
-  const sum = a.participation || '';
+  const sum = cardIntro(a);
   const vendor = (a.vendor && a.vendor !== '其他' && a.vendor !== 'Unknown') ? esc(a.vendor) : '';
   const region = a.region ? esc(a.region) : '';
   const meta = [vendor, region].filter(Boolean).join(' · ');
@@ -176,7 +204,7 @@ function oppCard(a){
         ${meta ? `<p class="vendor-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>${meta}</p>` : ''}
         <div class="meta-row">${endOf(a) ? `<span class="deadline-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>${esc(fmtDate(a))} 截止</span>` : `<span class="deadline-line long-term">长期开放</span>`}${off}${sug}${chips}</div>
         <div class="score-diff-row"><span class="score-line"><span class="score-label">推荐</span>${stars(a.score)}</span><span class="diff-line"><span class="score-label">难度</span>${stars(a.difficulty)}</span>${a.difficultyNote?`<span class="diff-note">${esc(a.difficultyNote)}</span>`:''}</div>
-        ${a.reward || a.rewardDetail ? `<div class="reward-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 9l7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9z"/></svg><div class="reward-content"><b>${esc(rewardShown)}</b>${detail ? `<small>${esc(detail)}</small>` : ''}</div></div>` : ''}
+        ${rewardShown ? `<div class="reward-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 9l7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9z"/></svg><div class="reward-content"><b>${esc(rewardShown)}</b>${detail ? `<small>${esc(detail)}</small>` : ''}</div></div>` : ''}
         ${sum ? `<p class="summary">${esc(sum)}</p>` : ''}
       </div>
       <div class="card-footer">
@@ -281,7 +309,9 @@ async function init(){
     const res = await fetch('data.json', {cache:'no-store'});
     const data = await res.json();
     ALL = data.activities || [];
-    document.getElementById('updatedAt').textContent = (data.updated_at||'').slice(0,10);
+    document.getElementById('updatedAt').textContent = data.updated_at
+      ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(data.updated_at))
+      : '';
   }catch(e){
     document.getElementById('grid').innerHTML = '<div class="empty-state">数据加载失败，请检查 data.json</div>';
     return;

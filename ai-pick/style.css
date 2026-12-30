@@ -239,14 +239,17 @@ main{padding:38px 0 60px}
 .diff-line{display:inline-flex;align-items:flex-start;gap:8px;font-size:13px;letter-spacing:.02em;line-height:1.4}
 .diff-line .diff-note{flex:1;min-width:0;line-height:1.4}
 .summary{color:var(--muted);font-size:13px;line-height:1.45;margin-bottom:11px;
+  max-height:38px;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .reward-box{
   display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;
   border:1px solid var(--line);background:#fffdf880;border-radius:7px;padding:9px 11px;margin-bottom:12px;
+  max-height:76px;overflow:hidden; /* 硬性高度上限：任何来源内容都不能撑高卡片 */
 }
 .reward-box svg{width:18px;height:18px;color:var(--teal);margin-top:1px}
-.reward-content{min-width:0}
-.reward-box b{font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.4;word-break:break-word}
+.reward-content{min-width:0;max-height:58px;overflow:hidden}
+.reward-box b{font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.4;word-break:break-word;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .reward-box small{display:block;color:var(--muted);font-size:11px;margin-top:3px;line-height:1.4}
 .card-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
 .type-tag{
