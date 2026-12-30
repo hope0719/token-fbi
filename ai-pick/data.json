@@ -1,6 +1,10 @@
 {
   "site_name": "AI 活动雷达",
   "tagline": "在时间截止前找到 AI 机会",
+  "site_url": "https://token-fbi.com/ai-pick/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "AI 活动雷达（https://token-fbi.com/ai-pick/）",
   "updated_at": "2026-12-30T17:31:35.990Z",
   "source": "JS-banana/ai-opportunity-radar (airadar.laifuyou.com) + LucianaiB 飞书表「AI 活动推荐」+ events.waytoagi.com + 星匣/神游官网 + 幻光文游（Lumi）官网 五源合并 + 手工补录 33 条",
   "activities": [

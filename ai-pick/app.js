@@ -3,6 +3,8 @@ const HIDE_AFTER_MS = 86400000; // 过期宽限：截止时刻已过超过 1 天
 
 const state = { search:'', type:'all', region:'all', sort:'deadline' };
 let ALL = [];
+// 活动 id → 站内静态详情页 slug（由生产站构建时产出 /ai-pick/events-map.json；GitHub Pages 无此文件时自动留空）
+let EVENT_SLUGS = {};
 
 const TYPE_OPTIONS = ['黑客松','开发挑战','AI竞赛','权益福利','开发激励','内容创作','内测资格','社区活动','其他'];
 const REGION_OPTIONS = ['全球','中国','北美','亚太','欧洲','日本','其他'];
@@ -209,7 +211,7 @@ function oppCard(a){
       </div>
       <div class="card-footer">
         <span class="type-tag">${esc(a.type || '其他')}</span>
-        <a class="action-btn" href="${esc(a.url)}" target="_blank" rel="noopener">立即行动</a>
+        <span class="card-actions">${EVENT_SLUGS[a.id] ? `<a class="detail-link" href="events/${encodeURIComponent(EVENT_SLUGS[a.id])}/">详情页</a>` : ''}<a class="action-btn" href="${esc(a.url)}" target="_blank" rel="noopener">立即行动</a></span>
       </div>
     </div>
     ${newStar(a)}
@@ -309,6 +311,11 @@ async function init(){
     const res = await fetch('data.json', {cache:'no-store'});
     const data = await res.json();
     ALL = data.activities || [];
+    // 站内详情页映射（可选）：仅生产站构建产出；GitHub Pages 副本 404 时静默忽略，不影响主流程
+    try{
+      const mres = await fetch('events-map.json', {cache:'no-store'});
+      if(mres.ok){ const mj = await mres.json(); if(mj && mj.events && typeof mj.events === 'object') EVENT_SLUGS = mj.events; }
+    }catch(_e){}
     document.getElementById('updatedAt').textContent = data.updated_at
       ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(data.updated_at))
       : '';

@@ -1252,7 +1252,9 @@ function filterEnCards(q){{
 
 
 def _build_ai_pick_ssr(here_dir, dist_dir, anchored, site, sitemap_entries):
-    """把 ai-pick/data.json 的 258 条活动预渲染为独立静态 SEO 页面，并在 /ai-pick/ 注入可抓取目录。"""
+    """把 ai-pick/data.json 的全部活动预渲染为独立静态 SEO 页面，并在 /ai-pick/ 注入可抓取目录。
+    同时写出 /ai-pick/events-map.json（活动 id → 站内详情页 slug），供前端卡片直达详情页；
+    数据与页面按 CC BY 4.0 公开，引用须署名并附链接（见 LIC 常量）。"""
     src_json = os.path.join(here_dir, "ai-pick", "data.json")
     if not os.path.exists(src_json):
         return 0
@@ -1268,6 +1270,7 @@ def _build_ai_pick_ssr(here_dir, dist_dir, anchored, site, sitemap_entries):
     used_slugs = set()
     written = 0
     link_items = []
+    events_map = {}
 
     for idx, act in enumerate(acts):
         title = str(act.get("title") or "").strip()
@@ -1350,6 +1353,7 @@ def _build_ai_pick_ssr(here_dir, dist_dir, anchored, site, sitemap_entries):
   <a class="btn line" href="/ai-pick/">← 返回全部 AI 活动雷达（{len(acts)} 条）</a>
   <a class="btn line" href="/free/no-credit-card/">免绑卡免费大模型 API →</a>
 </section>
+<p class="radar-license" style="max-width:1160px;margin:0 auto;padding:0 20px 24px;font-size:12px;line-height:1.8;color:#6B7A7E">本条活动信息由 <a href="{site}/ai-pick/" rel="noopener">AI 活动雷达</a> 整理，数据与说明按 <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener nofollow" target="_blank">CC BY 4.0</a> 公开；转载请注明来源「AI 活动雷达」并附原文链接 {site}/ai-pick/events/{ev_slug}/ 。</p>
 """
         page_title = f"{(vendor + ' ') if vendor else ''}{title}（AI 活动与免费额度详情）｜Token FBI"
         page_desc = f"{vendor} {title}：{reward[:85]}。适用地区：{region}，{timeline}。"
@@ -1358,6 +1362,8 @@ def _build_ai_pick_ssr(here_dir, dist_dir, anchored, site, sitemap_entries):
             body_html=body_html, json_lds=[ev_ld], site=site,
         ))
         sitemap_entries.append((ev_url, lastmod))
+        if act.get("id"):
+            events_map[str(act.get("id"))] = ev_slug
         link_items.append(f'<li><a href="/ai-pick/events/{ev_slug}/">{esc((vendor + " · ") if vendor else "")}{esc(title)}</a></li>')
         written += 1
 
@@ -1371,11 +1377,17 @@ def _build_ai_pick_ssr(here_dir, dist_dir, anchored, site, sitemap_entries):
                 f'<details><summary style="cursor:pointer;font-weight:700;color:#2F6F82">全量 AI 活动静态目录（共 {written} 条，支持搜索引擎直达）</summary>'
                 '<ul style="columns:2;gap:20px;margin-top:14px;padding-left:18px;line-height:1.9">'
                 + "".join(link_items)
-                + '</ul></details></section>\n</body>'
+                + '</ul></details>'
+                f'<p style="margin:14px 0 0;font-size:12px;line-height:1.8;color:#6B7A7E">以上活动数据与说明按 <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener nofollow" target="_blank" style="color:#2F6F82">CC BY 4.0</a> 公开；引用或转载须署名「AI 活动雷达」并附链接 <a href="{site}/ai-pick/" style="color:#2F6F82">{site}/ai-pick/</a>。机器可读全量数据见 <a href="{site}/ai-pick/data.json" style="color:#2F6F82">/ai-pick/data.json</a>。</p></section>\n</body>'
             )
             raw_html = raw_html.replace("</body>", ssr_block, 1)
             with open(radar_index, "w", encoding="utf-8") as f:
                 f.write(raw_html)
+    # 活动 id → 站内详情页 slug 映射；前端 app.js 据此在卡片上挂「详情页」内链（仅 token-fbi.com 生产站存在该文件）。
+    map_path = os.path.join(dist_dir, "ai-pick", "events-map.json")
+    os.makedirs(os.path.dirname(map_path), exist_ok=True)
+    with open(map_path, "w", encoding="utf-8") as f:
+        json.dump({"site": f"{site}/ai-pick/", "license": "CC BY 4.0", "events": events_map}, f, ensure_ascii=False, separators=(",", ":"))
     return written
 
 

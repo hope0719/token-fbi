@@ -252,6 +252,12 @@ main{padding:38px 0 60px}
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .reward-box small{display:block;color:var(--muted);font-size:11px;margin-top:3px;line-height:1.4}
 .card-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
+.card-actions{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}
+.detail-link{
+  display:inline-flex;align-items:center;color:var(--teal-dark);font-size:13px;font-weight:700;
+  min-height:40px;padding:0 2px;text-decoration:none;border-bottom:1px dashed #08727066;white-space:nowrap;
+}
+.detail-link:hover{color:var(--teal);border-bottom-style:solid}
 .type-tag{
   display:inline-flex;align-items:center;background:var(--teal-soft);color:var(--teal-dark);
   border:1px solid #08727047;border-radius:5px;min-height:26px;padding:0 10px;font-size:13px;font-weight:820;
