@@ -251,31 +251,6 @@
       ]
     },
     {
-      "name": "火山引擎 Ark 协作计划（字节）",
-      "vendor": "",
-      "category": "model",
-      "free_type": "长期免费",
-      "quota": "免费额度约 200 万 token/天、每日重置，可叠加部分第三方模型；无截止时间。使用体验：用起来比较闹心，需要经常去后台查看，最近模型更替也比较快；但总的来说质量是很好的",
-      "validity": "",
-      "region": "",
-      "gates": [],
-      "note": "",
-      "sponsored": false,
-      "entry_url": "https://console.volcengine.com/ark/region:cn-beijing/openManagement/rewardPlan",
-      "intel_url": "https://console.volcengine.com/ark/region:cn-beijing/openManagement/rewardPlan",
-      "last_verified": "2026-09-28",
-      "modality": "豆包 Doubao 系列（Seed / Pro）",
-      "signup": "",
-      "detail_slug": "0010wxvr",
-      "legacy_detail_paths": [
-        "/intel/item-009-火山引擎-ark-协作计划-字节/",
-        "/intel/item-011-火山引擎-ark-协作计划-字节/",
-        "/intel/item-013-火山引擎-ark-协作计划-字节/",
-        "/intel/item-014-火山引擎-ark-协作计划-字节/",
-        "/intel/item-018-火山引擎-ark-协作计划-字节/"
-      ]
-    },
-    {
       "name": "美团 catpaw（App）",
       "vendor": "",
       "category": "tool",
@@ -1968,6 +1943,39 @@
       ],
       "detail_slug": "0178vxns",
       "added": "2026-12-29"
+    },
+    {
+      "name": "openKylin Token 中心（开放麒麟）",
+      "vendor": "openKylin 社区",
+      "category": "model",
+      "free_type": "每日签到",
+      "quota": "安装 openKylin 3.0 后，在系统「Token 中心」申请 Key 并每日签到领取免费 Token；官方未写死每日数量，投稿人亲测约 100 万+/日、连续签到可达约 250 万/日（以客户端显示为准）。",
+      "validity": "",
+      "region": "大陆",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://www.openkylin.top/news/4131-cn.html",
+      "intel_url": "https://www.openkylin.top/downloads",
+      "signup": "下载并安装 openKylin 3.0 → 打开预装「Token 中心」→「Token 申请和管理」审批通过后领取 API Key（只显示一次）→「打卡签到」每日签到领取额度。",
+      "modality": "Qwen3.8-Max · Qwen3.7-Max/Plus · DeepSeek-V4-Pro · DeepSeek-V4.1-Flash（OpenAI 兼容网关 https://llm-gateway.openkylin.top/v1）",
+      "last_verified": "2026-12-31",
+      "update_source": "用户投稿（issue #12）+ 官方公告 2026-12-31 核验：openKylin Token 中心上新，5 款热门大模型免费用；需安装 openKylin 3.0 系统，签到额度以客户端为准",
+      "source_urls": [
+        "https://www.openkylin.top/news/4131-cn.html",
+        "https://www.openkylin.top/news/4098-cn.html",
+        "https://bbs.openkylin.top/t/topic/173753",
+        "https://www.openkylin.top/downloads"
+      ],
+      "activity_rules": [
+        "官方公告《openKylin Token 中心上新！5 款热门大模型免费用》（2026-09-09）：安装 openKylin 3.0 后可在系统「Token 中心」申请 API Key，并通过每日签到领取免费 Token，官方页未写死每日具体 Token 数。",
+        "投稿人 2026-12 客户端亲测：单日签到约 100 万+ Token，连续签到可达约 250 万 Token/日；以客户端显示为准，非官方标价。",
+        "接入网关 OpenAI 兼容：https://llm-gateway.openkylin.top/v1；论坛 2026-10-13 模型清单含 qwen3.8-max、qwen3.7-max、qwen3.7-plus、deepseek-v4-pro、deepseek-v4.1-flash。",
+        "高门槛提示：须安装 openKylin 3.0 系统并使用 Token 中心 GUI；需账号审批与设备绑定；API Key 只显示一次，丢失需重置。"
+      ],
+      "detail_slug": "0181okyl",
+      "added": "2026-12-31"
     }
   ],
   "retired": [
@@ -2038,13 +2046,6 @@
       "url": "https://token.taiha.cn",
       "reason": "中转聚合平台，以 ?aff= 返佣链接推广，非官方免费额度来源。",
       "detail_slug": "0063dugd",
-      "legacy_detail_paths": []
-    },
-    {
-      "name": "B.AI（AI 模型聚合平台）",
-      "url": "https://chat.b.ai",
-      "reason": "免费模型已全部取消，改为全站一折付费，平台内已无免费额度。",
-      "detail_slug": "0064odpj",
       "legacy_detail_paths": []
     },
     {
@@ -2211,6 +2212,30 @@
     }
   ],
   "watchlist": [
+    {
+      "name": "北洛 API（每日签到余额）",
+      "url": "https://beiluoxi.xyz/daily-checkin",
+      "reason": "2026-12-31 投稿核验（issue #10）：站方投稿称每日签到随机 $0.01–$0.10 站内余额、连续签到 7 天可加领 $0.20–$0.30，可通过 OpenAI SDK 接入 GPT/Claude/Gemini/Grok/DeepSeek 等。只入观望原因：① 官网当前为通用 Sub2API 前端，未展示可核验的免费模型清单与签到规则原文；② 单日额度极小（$0.01 起），且未确认免费模型是否命中本站精选 6 模型门槛。",
+      "reviewed_at": "2026-12-31",
+      "detail_slug": "0182blqx",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "B.AI（AI 模型聚合平台）",
+      "url": "https://chat.b.ai",
+      "reason": "2026-12-31 按 issue #7 复核：DeepSeek 等模型已改为限时五折/付费，但仍有 hy3、mimo-v2.5、glm-5.3-flash、qwen3.8-flash 等免费模型（此前「免费模型全部取消、全站一折」表述有误）。免费档领取条件与长期稳定性待进一步核验，暂转观望，后续重评是否回架。",
+      "reviewed_at": "2026-12-31",
+      "detail_slug": "0064odpj",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "火山引擎 Ark 协作计划（字节）",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/openManagement/rewardPlan",
+      "reason": "2026-12-31 按 issue #8 反馈复核：2026-10-08 起部分模型退出协作奖励计划，目前仅剩 Doubao-Seed-Evolving 可用；豆包系列不属本站精选 6 模型门槛，且免费模型更替频繁。转入观望，待恢复覆盖精选模型后再回架。",
+      "reviewed_at": "2026-12-31",
+      "detail_slug": "0010wxvr",
+      "added": "2026-12-31"
+    },
     {
       "name": "百度千帆（文心）",
       "url": "https://qianfan.cloud.baidu.com",
