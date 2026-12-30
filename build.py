@@ -500,7 +500,8 @@ sponsor_html = f'''
 # 数据源：data.json 顶层 invite_zone.codes，每条 {id,label,code,uses,note,url}。
 # 计数存访客浏览器 localStorage（不上传、无后端）：默认 3 次可用，第 4 次操作标记「已失效」。
 _inv_zone = d.get("invite_zone") or {}
-_inv_codes = [c for c in (_inv_zone.get("codes") or []) if c.get("id") and c.get("code")]
+_inv_enabled = _inv_zone.get("enabled", True) is not False
+_inv_codes = [c for c in (_inv_zone.get("codes") or []) if c.get("id") and c.get("code")] if _inv_enabled else []
 _inv_default = max(1, int(_inv_zone.get("default_uses") or 3))
 _inv_cards = []
 for _c in _inv_codes:
@@ -523,7 +524,7 @@ _inv_body = ('<div class="invite-codes">' + "\n".join(_inv_cards) + '</div>'
              if _inv_cards else
              '<div class="invite-empty"><span class="invite-empty-dot"></span>'
              '邀请码由站长统一发放，当前暂无可领取邀请码；每个码限用 3 次，请留意本站更新。</div>')
-INVITE_HERO = r'''
+_INVITE_HERO_HTML = r'''
 <section class="hero invite-hero" id="invite-zone"><div class="wrap">
   <div class="invite-zone-head">
     <span class="invite-zone-tag">邀请码专区</span>
@@ -615,6 +616,8 @@ INVITE_HERO = r'''
     .replace("{INVITE_TIP}", esc(_inv_zone.get("subtitle") or
         "每个邀请码限用 3 次；在对应邀请码区间内复制，或点击右侧「复制」按钮，均扣减 1 次；第 4 次操作后显示「已失效」。")) \
     .replace("{INVITE_BODY}", _inv_body)
+# enabled=false 时整块下架（含空态占位与脚本），不留任何渲染痕迹
+INVITE_HERO = _INVITE_HERO_HTML if (_inv_enabled and _inv_codes) else ""
 
 # ---------- 观望区 ----------
 # 来自 data.json 的 watchlist 数组：暂时从首页撤下、持续观察是否恢复免费额度
