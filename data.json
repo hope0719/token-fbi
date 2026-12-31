@@ -1982,7 +1982,7 @@
       "vendor": "Adaption Labs",
       "category": "model",
       "free_type": "注册赠送",
-      "quota": "新账号免绑卡赠 1,000 Credits（1 Credit=、永不过期），可调用 9 款托管开源模型 API；Free 档 25 RPM/25 万 TPM，限非商用、导出公开。",
+      "quota": "新账号免绑卡赠 1,000 Credits（1 Credit=1 美元、永不过期），可调用 9 款托管开源模型 API；Free 档 25 RPM/25 万 TPM，限非商用、导出公开。",
       "validity": "",
       "region": "国际",
       "gates": [],
@@ -2001,7 +2001,7 @@
         "https://tahoo.tech/resources/adaption-1000-free-credits-ai-datasets-model-training"
       ],
       "activity_rules": [
-        "官方 2026-12-29 X 公告与 12-30 多家实测（ailyre / aipromonow / tahoo / aiworkhard / newscast）一致：新账号注册即到 1,000 Credits，1 Credit=、不过期、免绑卡；邀请注册额外 +250 属邀请奖励，不计入卡面基础额度。",
+        "官方 2026-12-29 X 公告与 12-30 多家实测（ailyre / aipromonow / tahoo / aiworkhard / newscast）一致：新账号注册即到 1,000 Credits，1 Credit=1 美元、不过期、免绑卡；邀请注册额外 +250 属邀请奖励，不计入卡面基础额度。",
         "官方文档 docs.adaptionlabs.ai/inference-stacks/models：9 款托管模型按 credits/百万 tokens 计价，Free 档 25 次/分钟、250,000 tokens/分钟；DeepSeek-V4.1-Flash 输入 0.30、输出 1.20 credits/百万 tokens。",
         "限制：Free 档产物不可商用、导出默认公开且数据可能被用于训练；标准免费档月度额度为 100 credits，1,000 为当前活动发放、官方未公布截止日且可能随时调整，以账户余额为准；产品处于 beta。"
       ],
@@ -3087,7 +3087,7 @@
     {
       "name": "Spro（HridaAI AI 网关 Free 档）",
       "url": "https://spro.hridaai.com/pricing",
-      "reason": "2026-12-31 新增扫描：官方定价页 Free /bin/zsh/月、免绑卡、10K 次/月、2 RPM、1 API Key，仅 4+ 提供商免费模型（含限时免费的 Qwen3.5 9B Abliterated），/bin/zsh markup；同页另写「10 requests per month」口径冲突。只入观望原因：① 同构 AI 网关，与已收 OpenRouter/Kilo/OpenCode Zen 高度重叠；② 官方免费档请求数口径自相矛盾，需实测确认。",
+      "reason": "2026-12-31 新增扫描：官方定价页 Free 0 美元/月、免绑卡、10K 次/月、2 RPM、1 API Key，仅 4+ 提供商免费模型（含限时免费的 Qwen3.5 9B Abliterated），0 markup；同页另写「10 requests per month」口径冲突。只入观望原因：① 同构 AI 网关，与已收 OpenRouter/Kilo/OpenCode Zen 高度重叠；② 官方免费档请求数口径自相矛盾，需实测确认。",
       "reviewed_at": "2026-12-31",
       "added": "2026-12-31",
       "detail_slug": "0184bfhe"
@@ -3095,7 +3095,7 @@
     {
       "name": "ReOpenly（10 美元新户欢迎额度）",
       "url": "https://reopenly.com/",
-      "reason": "2026-12-31 新增扫描：官方首页与 Terms 确认新账号赠 、免绑卡、余额不过期，可用于 Qwen3.5-9B / Inkling-2-Mini 的 OpenAI 兼容推理与云端微调（/bin/zsh.03/分钟），一次性邮箱不发。只入观望原因：① 海外小型微调/推理站，主体为巴西 SENZAFINE，稳定性与大陆可用性待观察；② 属新户欢迎额度而非长期免费模型层，额度用尽即计费。",
+      "reason": "2026-12-31 新增扫描：官方首页与 Terms 确认新账号赠 10 美元、免绑卡、余额不过期，可用于 Qwen3.5-9B / Inkling-2-Mini 的 OpenAI 兼容推理与云端微调（0.03 美元/分钟），一次性邮箱不发。只入观望原因：① 海外小型微调/推理站，主体为巴西 SENZAFINE，稳定性与大陆可用性待观察；② 属新户欢迎额度而非长期免费模型层，额度用尽即计费。",
       "reviewed_at": "2026-12-31",
       "added": "2026-12-31",
       "detail_slug": "0185vktt"
