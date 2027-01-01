@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2026-12-31",
-  "total": 69,
+  "last_updated": "2027-01-01",
+  "total": 71,
   "invite_zone": {
     "title": "小豆邀请码专区",
     "subtitle": "每个邀请码限用 3 次；在对应邀请码区间内复制，或点击右侧「复制」按钮，均扣减 1 次；第 4 次操作后该码显示「已失效」。",
@@ -33,7 +33,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "限时活动",
-      "quota": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。",
+      "quota": "Hy4.1 flash 客户端限免至 2027-01-31；DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 12-31 起两周限免至 2027-01-14（每日赠送免费额度、非无限量）。仅客户端限免，不提供通用免费 API；免费档每月 500 积分、签到每日补 100。",
       "validity": "2027-01-31",
       "region": "",
       "gates": [],
@@ -41,8 +41,8 @@
       "sponsored": false,
       "entry_url": "https://www.codebuddy.cn/events/invitee/?inviteCode=vc82opw08b41v&fromSource=invite_general",
       "intel_url": "https://www.codebuddy.cn/events/invitee/?inviteCode=vc82opw08b41v&fromSource=invite_general",
-      "last_verified": "2026-12-25",
-      "modality": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+      "last_verified": "2027-01-01",
+      "modality": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · GLM-5.3-Flash · Kimi-K3.1-Pro",
       "signup": "安装并登录 WorkBuddy 客户端，在模型列表中选择 Hy4.1 flash 即可体验新活动；具体免费额度、重置时间和积分扣费以客户端实时提示为准。邀请注册奖励及其他权益见此前核验的活动规则。",
       "activity_rules": [
         "Hy4.1 flash（2026-12-24 发布）：WorkBuddy 首发接入，公告客户端限时免费至 2027 年 1 月 31 日。与原 Hy4 flash 的 2026-12-31 限免是两个不同活动。新模型支持文本和图片输入、文本输出，最长 100 万上下文；PPT、文档、表格、前端和电脑操作能力提升。限免不等于无限量，也不包含通用免费 API；新模型的每日额度、重置时间、超额扣费及具体截止时刻以客户端活动说明为准。参考：腾讯混元官方模型发布 https://github.com/Tencent-Hunyuan/Hy4.1-flash ；WorkBuddy 公告报道 https://www.ithome.com/1/046/823.htm 。",
@@ -60,9 +60,10 @@
         "2026-12-01 复核：Hy4 flash 限免已延期至 12-31；新户 2,000 积分与邀请奖励均于 11-30 到期结束，现可白拿的是免费档每月 500 积分 + Buddy 签到每日 100 积分。",
         "2026-12-09 此前核验的客户端倍率：Hy4 0.29×、Hy4 flash 0.00×（限时免费）、均衡 0.50×、极致 1.00×；倍率与免费档额度以客户端实时提示为准。 Hy4.1 flash 新活动请以客户端最新提示为准。",
         "2026-11-17 起国际版已与国内版合并，本站只保留国内版卡片；国际版模型清单与倍率同国内版，没有可免费使用的国外模型（GPT/Claude/Gemini 等均不在免费范围）。",
-        "2026-11-30 延期公告要点：官方对每日免费额度做合理分配、订阅用户额度更高；触及免费限额后可消耗积分继续使用，页面会提示额度重置时间；当日资源繁忙时进入排队。Hy4 flash 具视觉理解能力，但生图/生视频任务会切到多模态模型并正常扣积分。"
+        "2026-11-30 延期公告要点：官方对每日免费额度做合理分配、订阅用户额度更高；触及免费限额后可消耗积分继续使用，页面会提示额度重置时间；当日资源繁忙时进入排队。Hy4 flash 具视觉理解能力，但生图/生视频任务会切到多模态模型并正常扣积分。",
+        "2026-12-31 新年限免公告（腾讯新闻/凤凰网科技、AIbase 同口径）：个人版与企业旗舰版全量开放；Hy4.1 flash 限免延至 2027-01-31，DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 自 2026-12-31 起两周限免至 2027-01-14；活动期每日赠送免费额度，订阅用户配额更高，客户端模型列表标「限时免费」，不是无限量、也不提供通用 API。"
       ],
-      "update_source": "2026-12-25 核对 12-24 WorkBuddy 新模型限免公告及腾讯混元官方发布（https://www.ithome.com/1/046/823.htm；https://github.com/Tencent-Hunyuan/Hy4.1-flash）；用户指定 2026-12-09（换专属邀请链接：codebuddy.cn → workbuddy.cn，inviteCode=vc82opw08b41v；同时复核邀请奖励仍在发放）；用户指定 2027-01-01（专属邀请链接更换为 codebuddy.cn/events/invitee/?inviteCode=vc82opw08b41v&fromSource=invite_general）；用户指定 2027-01-01（专属邀请链接更换为 codebuddy.cn/events/invitee/?inviteCode=vc82opw08b41v&fromSource=invite_general）",
+      "update_source": "自动更新 2027-01-01（新增扫描：12-31 新年限免公告新增 DS-V4.1-Flash / GLM-5.3-Flash 至 01-14，Hy4.1 flash 至 01-31 已记）",
       "detail_slug": "0001hgwg",
       "legacy_detail_paths": [
         "/intel/item-000-workbuddy/",
@@ -434,7 +435,7 @@
       "vendor": "",
       "category": "tool",
       "free_type": "免费层",
-      "quota": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。",
+      "quota": "免费模型 12 款（Big Pickle、Crux-Alpha、Muse Ember 1.1、Tidepool Alpha、Iceman、DeepSeek V4.1 Flash 1214、Flint 1.1、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Jev 1.13），均标 limited time、未公布截止日。",
       "validity": "免费名单滚动轮换，以 /models 实时列表为准",
       "region": "",
       "gates": [],
@@ -442,8 +443,8 @@
       "sponsored": false,
       "entry_url": "https://opencode.ai/zen",
       "intel_url": "https://opencode.ai/zen",
-      "last_verified": "2026-12-25",
-      "modality": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free",
+      "last_verified": "2027-01-01",
+      "modality": "Big Pickle · Crux-Alpha Free · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · DeepSeek V4.1 Flash 1214 Free · Flint 1.1 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Jev 1.13 Free",
       "signup": "",
       "detail_slug": "0021agqn",
       "legacy_detail_paths": [
@@ -454,13 +455,13 @@
         "/intel/item-025-opencode-zen/",
         "/intel/item-029-opencode-zen/"
       ],
-      "update_source": "自动更新 2026-12-25（新增扫描：官方 docs/console/models 免费池 12→11 款，Hy4.1 flash 与 DeepSeek V4.1 Flash 1214 上位、SubQ Savant 1.4 移出）",
+      "update_source": "自动更新 2027-01-01（巡检：官方 docs/zen 免费池 11→12 款，新增 Crux-Alpha Free）",
       "source_urls": [
         "https://opencode.ai/zen",
         "https://www.logeshwaran.org/2026/10/opencode-install-zen-go-pricing-ollama.html"
       ],
       "activity_rules": [
-        "免费模型以 docs/console/models 的 Free models 段为准，共 11 款：DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13。2026-12-25 复核：SubQ Savant 1.4 已移出免费池，Hy4 flash 升级为 Hy4.1 flash Free，DeepSeek V4.1 Flash Free 换为 1214 版；Muse Ember 1.1 有部分地区与每日请求上限。",
+        "免费模型以 docs/zen 定价表全 Free 行与 Free models 段为准，2027-01-01 复核共 12 款：Big Pickle、Crux-Alpha、Muse Ember 1.1、Tidepool Alpha、Iceman、DeepSeek V4.1 Flash 1214、Flint 1.1、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Jev 1.13；新增 Crux-Alpha Free 为匿名（stealth）模型，官方注明数据可能用于训练；Muse Ember 1.1 有部分地区与每日请求上限。",
         "免费档仅限在 OpenCode 客户端内使用；通过其他客户端调用需付费模型或 OpenCode Go 订阅。",
         "免费模型均标注 limited time、未公布截止日；地域限制以各模型说明为准（此前 Beam Free 曾限制中国大陆及港澳，已移出免费表）。",
         "近期下线（Deprecated models）：LongCat-2.0（11-22）、GLM 5.2 与 5.1（11-19）、Gemini 3.1 Pro 与 Gemini 3 Flash（11-17）。"
@@ -471,16 +472,16 @@
       "vendor": "",
       "category": "model",
       "free_type": "限时活动",
-      "quota": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
-      "validity": "2026-12-31",
+      "quota": "三期（2027-01-01~06-30）10 亿文本 Token + 10 万张生图 + 14 亿视频 Token（需单独领），申请成功后 6 个月有效；限小程序及云开发控制台，非通用免费 API。",
+      "validity": "2027-06-30",
       "region": "",
       "gates": [],
       "note": "做小程序，千万不要使用云开发！千万不要使用云开发！千万不要使用云开发！",
       "sponsored": false,
       "entry_url": "https://cloud.tencent.com/developer/article/2705075",
       "intel_url": "https://docs.cloudbase.net/ai/ai-inspire-plan-usage-governance",
-      "last_verified": "2026-12-20",
-      "modality": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview",
+      "last_verified": "2027-01-01",
+      "modality": "hy4-flash · hy4 · deepseek-v4.1-flash-1214 · hy-image-v3.5-preview · pixverse-video-v7",
       "signup": "",
       "detail_slug": "0022behf",
       "legacy_detail_paths": [
@@ -491,14 +492,13 @@
         "/intel/item-026-微信-ai-小程序成长计划-云开发-cloudbase/",
         "/intel/item-030-微信-ai-小程序成长计划-云开发-cloudbase/"
       ],
-      "update_source": "自动更新 2026-11-09；2026-12-20 按腾讯云公告与使用指南人工复核调用来源和模型。",
+      "update_source": "自动更新 2027-01-01（巡检：官方小程序成长计划三期 2027-01-01 开启，10 亿文本 + 10 万张生图 + 14 亿视频 Token，至 06-30）",
       "activity_rules": [
-        "AI 资源包：单个小程序可领 10 亿大模型 Token 生文额度 + 10 万张 AI 生图额度 + 免费云开发个人版环境（6 个月），资源包自申请成功之日起 6 个月有效。",
-        "2026 年 12 月 24 日起，仅小程序基础库、小程序发起且以用户身份调用的云函数／云托管，以及云开发控制台可抵扣赠送额度。",
-        "网页、脚本、第三方 API 和 AI 工具不抵扣赠送额度。仅在已启用对应模型且有可抵扣的资源点套餐时扣除套餐额度，否则调用失败。",
-        "文本额度支持 hy4-flash、hy4、deepseek-v4.1-flash、deepseek-v4.1-flash-1017；生图额度支持 hy-image-v3.5-preview。其他模型不抵扣赠送额度。",
-        "报名入口：微信公众平台 → 行业能力 → 小程序成长计划；全行业类目开放，小游戏开发者走 MP 后台「游戏能力地图 → AI 成长计划」，待遇相同。",
-        "额度用尽后可切换 CloudBase 资源点套餐抵扣；用量达 80%、90%、100% 时通过微信公众号消息提醒。"
+        "三期（2027-01-01~2027-06-30）：单个小程序可领 10 亿文本 Token、10 万张 AI 生图；另有 14 亿视频模型 Token（pixverse-video-v7）需在小程序成长计划页面单独领取，不随 AI 资源包自动发放。资源包自申请成功之日起 6 个月有效。",
+        "文本模型：hy4-flash、hy4、deepseek-v4.1-flash-1214；生图模型：hy-image-v3.5-preview；视频模型：pixverse-video-v7。生文模型单次输入不得超过 50k Token，超出触发风控暂停使用。",
+        "2026 年 12 月 24 日起，仅小程序基础库、小程序发起且以用户身份调用的云函数／云托管，以及云开发控制台可抵扣赠送额度；网页、脚本、第三方 API 和 AI 工具不可抵扣。",
+        "报名入口：微信公众平台 → 行业能力 → 小程序成长计划；小游戏开发者走 MP 后台「游戏能力地图 → AI 成长计划」，待遇相同。一个小程序账号只能参与一次。",
+        "生文 Token 耗尽后平台不在套餐外单独收费，改为从云开发资源点套餐抵扣；若仍是配额制套餐，调用会失败。生图与视频额度耗尽后云开发套餐暂不支持抵扣，需自行接入其他模型厂商。"
       ],
       "guide": {
         "title": "如何领取并使用小程序赠送额度",
@@ -1226,9 +1226,9 @@
       "name": "腾讯云 TokenHub（大模型服务平台）",
       "vendor": "",
       "category": "model",
-      "free_type": "限时活动",
-      "quota": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
-      "validity": "2026-12-31",
+      "free_type": "注册赠送",
+      "quota": "每个语言及多模态理解模型各 100 万 Tokens（领取后 1 年）；生视频 50 积分、混元生3D 100–500 积分；以控制台可领为准。",
+      "validity": "",
       "region": "",
       "gates": [],
       "note": "",
@@ -1236,11 +1236,17 @@
       "entry_url": "https://console.cloud.tencent.com/tokenhub/models",
       "intel_url": "https://cloud.tencent.com/document/product/1823/130053",
       "signup": "",
-      "modality": "腾讯混元 · DeepSeek-V4.1-Flash · Kimi · MiniMax 等",
-      "last_verified": "2026-12-26",
-      "update_source": "自动更新 2026-12-26（巡检：官方《新人免费体验包》12-24 更新，3D 3.6 系列 500 积分、新增多模态理解模型 100 万 Tokens，活动仍至 12-31）",
+      "modality": "Hy4.1 flash · Hy4 · DeepSeek-V4.1-Flash-1214 · GLM-5.4 · Kimi K3.1 Pro · MiniMax-M4 等",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（巡检：官方文档 12-31 到期但 01-01 产品页仍展示 100 万免费体验包，改注册赠送、不编造新截止日）",
       "detail_slug": "0133ivna",
-      "added": "2026-11-04"
+      "added": "2026-11-04",
+      "activity_rules": [
+        "官方文档《新人免费体验包》写本期活动截至 2026-12-31，后续视运营情况延续或调整、以页面展示或平台公告为准；2027-01-01 产品页仍展示「100 万 tokens 免费体验包」，以控制台实际可领为准。",
+        "领取方式：开通 TokenHub 后在模型广场右上角点「新用户福利免费体验」勾选模型领取，或在开通管理页领取、首次调用时自动领取；每个主账号每个模型仅限领取一次，免费额度从领取时起算、过期自动失效。",
+        "领取每个模型的免费资源包会自动冻结部分账户金额（混元语言模型 30 美元、其他语言模型 10 美元），资源销毁后退回；未开启后付费时免费额度用尽自动停止，不会产生意外账单。",
+        "生视频免费包 50 积分（HY-Video-1.5 / YT-Video-2.0 等，365 天）；混元生3D 3.6 系列 500 积分、旧款 100 积分（365 天）；多模态理解模型各 100 万 Tokens，具体有效期以控制台显示为准。"
+      ]
     },
     {
       "name": "腾讯 EdgeOne Makers（AI 网关）",
@@ -1272,8 +1278,8 @@
       "vendor": "国家超算互联网",
       "category": "event",
       "free_type": "限时活动",
-      "quota": "客户端每日登录领 3000 万 SCNet-Max Tokens（领后 7 天有效），新户另领 1 亿 GLM-5.3-Flash Tokens（30 天）；仅限客户端，至 12-31。",
-      "validity": "2026-12-31",
+      "quota": "客户端每日登录领 1000 万 Tokens（2027-01-01~31、领后 3 天有效）；新客另领 1000 万 GLM-5.3-Flash（30 天、MaaS 专场至 02-28）；仅限客户端，可当 API 用。",
+      "validity": "2027-01-31",
       "region": "",
       "gates": [],
       "note": "",
@@ -1281,21 +1287,15 @@
       "entry_url": "https://www.scnet.cn/",
       "intel_url": "https://www.scnet.cn/home/subject/center/index.html",
       "signup": "",
-      "modality": "SCNet-Max · GLM-5.3-Flash · 科学计算智能体（客户端）",
-      "last_verified": "2026-12-30",
-      "update_source": "自动更新 2026-12-30（用户截图核实 + 官方活动中心一手确认：12-08 起客户端由「旗舰模型不限量」改为每日领 3000 万 SCNet-Max Tokens、7 天有效，纠正原卡过期口径；SCNet-Max 与 DeepSeek V4.1 Flash 1214 的等价说法仅第三方指纹推测，不作官方确认）",
+      "modality": "客户端指定模型 · GLM-5.3-Flash · 科学计算智能体",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（巡检：官方公众号确认 01 月客户端每日 1000 万延期、MaaS 专场延至 02-28，删去已结束的 3000 万与 1 亿口径）",
       "activity_rules": [
-        "活动期：2026 年 11 月 6 日至 12 月 31 日 23:59（原定 11 月 30 日结束，官方 2026-11-30 稿确认延至 12-31）；客户端免费政策自 12-08 起已由「旗舰级模型词元不限量」调整为「每日登录领取 3000 万 SCNet-Max Tokens」。",
-        "每日 3000 万（官方活动中心「超算互联网智能体客户端 · 每日登录即领3000万Tokens」一手确认，截止 2026-12-31）：需下载 SCNet 客户端，手机号注册并完成实名认证（2026-12-29 起平台新增实名要求），每日在右上角「福利领取」手动领取，单笔领取后 7 天有效、过期清零；仅适用于 SCNet-Max 模型，选其他模型不扣该额度。",
-        "每日 3000 万（官方活动中心「超算互联网智能体客户端 · 每日登录即领3000万Tokens」一手确认，截止 2026-12-31）：需下载 SCNet 客户端，手机号注册并完成实名认证（2026-12-29 起平台新增实名要求），每日在右上角「福利领取」手动领取，单笔领取后 7 天有效、过期清零；仅适用于 SCNet-Max 模型，选其他模型不扣该额度。",
-        "新户礼：11 月 9 日起在 SCNet 官网完成注册，可领 1 亿词元科学计算智能体应用额度，用于文献梳理、参数试算、结果解释等环节。",
-        "智能体覆盖材料研发、生物医药、工业仿真、气象模拟等场景，支持安装技能、接入 MCP 与插件，可接飞书、钉钉协同。",
-        "同活动另有 0.1 元秒杀 5000 万词元包、Token Plan 5.4 折起、满减券等付费权益，不属于免费额度。",
-        "1 亿词元与每日 3000 万额度仅在官方客户端内生效，网页端与 API 走单独计费；该批免费权益原定 11-30 结束，现已随年终钜惠整期延至 12-31。赠送 Tokens 优先扣减，用完后将自动扣减现金余额，建议开启「仅使用免费额度」或不绑定支付方式。",
-        "1 亿词元与每日 3000 万额度仅在官方客户端内生效，网页端与 API 走单独计费；该批免费权益原定 11-30 结束，现已随年终钜惠整期延至 12-31。赠送 Tokens 优先扣减，用完后将自动扣减现金余额，建议开启「仅使用免费额度」或不绑定支付方式。",
-        "另有 SCNet MaaS「新客尝鲜」量包：2026-08-13 至 12-31 期间首次注册的账号可领 1000 万 GLM-5.3-Flash Tokens（1024K 上下文），到账后 30 天内有效，每账号 1 份、先到先得，与双 11 的 1 亿词元额度互不冲抵；实际发放模型可能按供给调整。",
-        "关于「SCNet-Max 就是套皮 DeepSeek V4.1 Flash 1214」：非官方确认。第三方 DSH 插件的模型行为指纹检测称其最接近 DeepSeek-V4.1-Flash-1214（参考库相对置信度 95.1%，仅 1 轮 3 个有效样本），并明确注明「指纹结果不是官方身份确认」，本站不采用「套皮」定性。",
-        "关于「SCNet-Max 就是套皮 DeepSeek V4.1 Flash 1214」：非官方确认。第三方 DSH 插件的模型行为指纹检测称其最接近 DeepSeek-V4.1-Flash-1214（参考库相对置信度 95.1%，仅 1 轮 3 个有效样本），并明确注明「指纹结果不是官方身份确认」，本站不采用「套皮」定性。"
+        "官方公众号 2027-01-01 推文确认延期一个月：2027 年 1 月 1 日至 31 日，新老用户下载并登录最新版超算互联网客户端，每日在首页活动入口免费领 1000 万 Tokens（原 12 月每日 3000 万档期已结束）；每账号每天 1 次，单笔自领取起 3 天有效，优先扣最早到期额度，适用指定模型以领取页为准。",
+        "MaaS 特惠专场官方活动页确认延至 2027-02-28：新注册用户可免费领 1000 万 GLM-5.3-Flash（1024K 上下文）量包，实时到账、到账后 30 天有效，每账号限领一次，实际发放模型可能按供应调整。",
+        "免费客户端额度与 1000 万新客量包仅限官方客户端／平台内生效；赠送 Tokens 优先扣减，用完后将自动扣减现金余额，建议开启「仅使用免费额度」或不绑定支付方式。",
+        "同活动另有 0.1 元秒杀量包、Token Plan 折扣、满减券等付费权益，不属于免费额度。",
+        "关于「SCNet-Max 就是套皮 DeepSeek V4.1 Flash 1214」：非官方确认，第三方指纹检测样本极小且自注不作身份确认，本站不采用「套皮」定性。"
       ],
       "detail_slug": "0136ggaf",
       "added": "2026-11-09",
@@ -1487,12 +1487,12 @@
       ]
     },
     {
-      "name": "ScaleDown（5 款任务型模型 12 月免费）",
+      "name": "ScaleDown（约束解码模型）",
       "vendor": "ScaleDown",
       "category": "model",
-      "free_type": "限时活动",
-      "quota": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
-      "validity": "2026-12-31",
+      "free_type": "注册赠送",
+      "quota": "新账号注册即送 5,000 万 tokens、免绑卡；Compress/Summarize/Extract/Classify 四款任务型模型按 $0.05/百万 tokens 计费。",
+      "validity": "",
       "region": "国际",
       "gates": [],
       "note": "",
@@ -1500,16 +1500,15 @@
       "entry_url": "https://scaledown.ai",
       "intel_url": "https://docs.scaledown.ai/introduction",
       "signup": "在 scaledown.ai 注册后于控制台自助创建 API Key，无需绑卡；Base URL 为 https://api.scaledown.ai。",
-      "modality": "Classify · Extract · Toolcall · Summarize · Compress（任务型约束解码模型，单次上下文上限 100 万 tokens）",
-      "last_verified": "2026-12-07",
-      "update_source": "自动更新 2026-12-07（新增扫描：官方 docs 写明自助建 Key「free for December」，首页 50M free tokens、免绑卡）",
+      "modality": "Compress · Summarize · Extract · Classify（任务型约束解码模型，单次上下文上限 100 万 tokens）",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（巡检：12 月全免窗口结束、官网改 5000 万注册赠送，free_type 改注册赠送并清空过去日期）",
       "detail_slug": "0149cepi",
       "added": "2026-12-07",
       "activity_rules": [
-        "免费窗口为 2026 年 12 月整月（官方 docs 原文 free for December），结束后按每百万 tokens 0.05 美元计费。",
-        "五个模型均为任务型约束解码模型，不生成自由文本：Classify 按标签体系分类、Extract 按自定义字段抽取、Toolcall 选工具、Summarize 摘要、Compress 压缩上下文。",
-        "新账号另赠 5,000 万 tokens 起步额度，与 12 月免费窗口并行，无需绑定信用卡。",
-        "单次请求上下文上限 100 万 tokens，适合批量分类、抽取等重复性文本处理。"
+        "2026 年 12 月「5 款任务型模型全月无限免费」活动已结束；2027-01-01 官网首页改为「50M free tokens to start, no credit card needed」，仅保留新账号 5,000 万 tokens 起步赠送，赠送额度的有效期以控制台显示为准。",
+        "官网当前列出四款模型：Compress（压缩上下文）、Summarize（摘要）、Extract（结构化抽取）、Classify（分类），统一 REST API、1M 上下文；常规价 $0.05/百万 tokens。",
+        "Toolcall 仍在文档目录中，但已从官网首页四模型列表移出，免费状态无一手确认。"
       ],
       "source_urls": [
         "https://scaledown.ai",
@@ -1732,9 +1731,9 @@
       "name": "Fish Audio（S3 Pro 免费 TTS API）",
       "vendor": "Fish Audio",
       "category": "model",
-      "free_type": "限时活动",
-      "quota": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
-      "validity": "2026-12-31",
+      "free_type": "免费层",
+      "quota": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方定价文档 2027 年仍列为免费档。",
+      "validity": "",
       "region": "国际",
       "gates": [],
       "note": "",
@@ -1743,12 +1742,12 @@
       "intel_url": "https://docs.fish.audio/developer-platform/models-pricing/pricing-and-rate-limits",
       "signup": "",
       "modality": "s3-pro-free（S3 Pro 文本转语音，68 种语言）",
-      "last_verified": "2026-12-25",
-      "update_source": "自动更新 2026-12-25（新增扫描：官方博客与定价文档一手确认 s3-pro-free $0 可用至 12-31）",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（巡检：官方 2027 定价文档与模型弃用页仍列 s3-pro-free 为 $0 免费档，改免费层并清空 12-31 过去日期）",
       "activity_rules": [
         "把请求头 model 设为 s3-pro-free 即免费调用同一 S3 Pro 模型（定价表 $0.00 / M UTF-8 字节），仅限合理使用范围内的测试、原型与开发，不含企业协议下的 TTFA / DPA / ZDR 保障。",
-        "官方博客「Try S3 Pro for free with s3-pro-free (Available through December 31, 2026)」给出截止日；按量付费档月费 $0、默认 5 并发，请求需 Bearer API Key，可在 fish.audio 免费注册获取。",
-        "免费变体接受 latency: \"low\" 但按 balanced 延迟运行；调用端点 POST https://api.fish.audio/v1/tts，支持 [bracket] 指令、多角色对话与即时声音克隆。"
+        "官方定价与弃用文档（含 2027-01-01 起新价目）均将 s3-pro-free 列为当前可用免费档、未标截止日；12-02 博客中的「Available through December 31, 2026」未同步更新，以定价文档为准。",
+        "按量付费档月费 $0、默认 5 并发，请求需 Bearer API Key，可在 fish.audio 免费注册获取；s3-pro-free 接受 latency: \"low\" 但按 balanced 延迟运行，仅支持默认语速与音量。"
       ],
       "detail_slug": "0169bsts",
       "added": "2026-12-25"
@@ -2007,6 +2006,57 @@
       ],
       "detail_slug": "0183lgll",
       "added": "2026-12-31"
+    },
+    {
+      "name": "CodeRabbit（个人开发者每月 50 美元评审额度）",
+      "vendor": "CodeRabbit",
+      "category": "tool",
+      "free_type": "免费层",
+      "quota": "个人开发者免费档每月 50 Carrot 积分（1 Carrot=1 美元、即 $50/月），PR 评审、CLI 与 Coding Agent 共用；公开仓库评审另按独立限率免费。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://www.coderabbit.ai/pricing",
+      "intel_url": "https://www.coderabbit.ai/pricing",
+      "signup": "使用个人 GitHub 账号在官网登录开始免费使用；公开仓库 PR 评审无需付费。",
+      "modality": "PR 代码评审 · CLI 本地变更评审 · Agentic 代码审查",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（新增扫描：官方定价页一手确认个人开发者每月 50 Carrot 免费额度）",
+      "activity_rules": [
+        "官方定价页原文：Individual developers get 50 free credits ($50) every month；1 Carrot = $1，个人 GitHub 账号对应一个月度共享余额，覆盖 CodeRabbit Review、Coding Agent、Verify 等产品。",
+        "公开仓库的 PR 评审走单独免费限率、不消耗月度 Carrot 额度；Free plan 支持在 CodeRabbit CLI 中对本地改动做有限次评审。",
+        "单次评审基础扣费上限 5 Carrots（$5），附加项单独计费；月度积分不结转，用量与扣费以控制台为准。"
+      ],
+      "detail_slug": "0186nffu",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "Unstructured（个人方案 $150 解析额度）",
+      "vendor": "Unstructured",
+      "category": "tool",
+      "free_type": "注册赠送",
+      "quota": "Personal 个人方案注册一次性赠 $150 额度，免绑卡；文档、图片、音频、视频解析按页/分钟计费，Balanced 约 15,000 页，用完需最低充值 $50。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://www.unstructured.io/pricing/",
+      "intel_url": "https://www.unstructured.io/pricing/",
+      "signup": "注册 Personal 个人方案 → 创建 API Key 调用 Transform（MCP / API）或 Pipelines（ETL）。",
+      "modality": "文档/图片/音视频结构化解析（Balanced / Fast / Best / Hi-Res / VLM）",
+      "last_verified": "2027-01-01",
+      "update_source": "自动更新 2027-01-01（新增扫描：官方定价页一手确认 Personal 一次性 $150 免费额度、免绑卡）",
+      "activity_rules": [
+        "官方定价页：Personal 方案「Includes $150 in credit, one time. No card required.」，Add balance any time, from $50；Team / Business 方案没有这笔免费额度。",
+        "按量单价：Balanced $0.010/页、Best $0.015/页、Hi-Res/VLM 更高；音频 $0.015/分钟、含声音视频 $0.060/分钟；计费前扣除赠送额度，具体以账户余额为准。"
+      ],
+      "detail_slug": "0187mkat",
+      "added": "2027-01-01"
     }
   ],
   "retired": [
@@ -3099,6 +3149,22 @@
       "reviewed_at": "2026-12-31",
       "added": "2026-12-31",
       "detail_slug": "0185vktt"
+    },
+    {
+      "name": "OpenCSG AI Gateway（实名送 ¥30 Token 券）",
+      "url": "https://opencsg.com/",
+      "reason": "2027-01-01 新增扫描：free-llm 当日新源记录 OpenCSG（开源社区 AI Gateway，OpenAI 兼容 BaseURL https://opencsg.com/aigateway/v1），实名认证后送 ¥30 token 券、免绑卡，列 DeepSeek V4.1 Flash 1214 / Qwen3.8 Flash / GLM 5.3 Flash 等 8 款模型。只入观望原因：① 官网为 SPA 无法一手复核券额与有效期，仅单一追踪站口径；② 同构聚合网关，与已收 OpenRouter / 硅基流动等重叠。",
+      "reviewed_at": "2027-01-01",
+      "added": "2027-01-01",
+      "detail_slug": "0188dygn"
+    },
+    {
+      "name": "Inferway（Qwen4 35B 每日 150 万 Token 免费档）",
+      "url": "https://inferway.ai/",
+      "reason": "2027-01-01 新增扫描：官网首页一手写「Sign up no credit card」、Qwen4 35B-A3B Uncensored Free tier 1.5M tokens/day，OpenAI 兼容 https://api.inferway.ai/v1；二手清单另报 qwen3.8-27b-uncensored 每日 60 万，官网未直接印证。只入观望原因：① 同构聚合网关，与已收代表高度重叠；② 每日免费额度口径存在 150 万 vs 260 万冲突，主体与长期稳定性待观察。",
+      "reviewed_at": "2027-01-01",
+      "added": "2027-01-01",
+      "detail_slug": "0189hbth"
     }
   ],
   "hidden": [
