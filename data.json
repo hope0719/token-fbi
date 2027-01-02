@@ -1,8 +1,8 @@
 {
   "site": "Token FBI · Token 情报局",
   "base_url": "https://token-fbi.com",
-  "last_updated": "2027-01-01",
-  "total": 71,
+  "last_updated": "2027-01-02",
+  "total": 72,
   "invite_zone": {
     "title": "小豆邀请码专区",
     "subtitle": "每个邀请码限用 3 次；在对应邀请码区间内复制，或点击右侧「复制」按钮，均扣减 1 次；第 4 次操作后该码显示「已失效」。",
@@ -1802,32 +1802,6 @@
       "added": "2026-12-27"
     },
     {
-      "name": "Sybil（Manifold Labs）",
-      "vendor": "Manifold Labs",
-      "category": "event",
-      "free_type": "限时活动",
-      "quota": "全站开源权重模型网页对话与 OpenAI 兼容 API 全部免费，不扣 credits、不耗套餐额度；免绑卡，至太平洋时间 2027-01-01 09:00（北京时间 01-02 01:00），结束后无免费档。",
-      "validity": "2027-01-01",
-      "region": "国际",
-      "gates": [],
-      "note": "",
-      "card_promo": "",
-      "sponsored": false,
-      "entry_url": "https://sybil.com/pricing",
-      "intel_url": "https://docs.sybil.com/guides/billing",
-      "signup": "",
-      "modality": "DeepSeek V4.1 Flash 1214 · GLM 5.3 Flash · MiniMax M3.1 Flash · Nemotron 3.5 Super VL · Qwen3.8 27B · Gemma 4 31B · gpt-oss 120B 等全站开源权重模型",
-      "last_verified": "2026-12-28",
-      "update_source": "自动更新 2026-12-28（新增扫描：官方定价页与计费文档一手确认全模型免费至 2027-01-01 09:00 PT）",
-      "activity_rules": [
-        "官方定价页原文：Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan.",
-        "计费文档说明：免费期内 chat 与 API 均不收费、不消耗套餐额度，但每次请求仍计入 Usage 页；需注册账号并创建 API Key（邮箱或 Google 登录，无需绑卡），Base URL 为 https://api.hub.sybil.com/v1。",
-        "免费期内未付费的请求数据可能被平台留存，官方建议不要提交隐私或敏感内容；活动结束后 Starter $20/月起或按量充值。"
-      ],
-      "detail_slug": "0173uves",
-      "added": "2026-12-28"
-    },
-    {
       "name": "蚂蚁数科 DTMaaS（Token Plan 免费版）",
       "vendor": "蚂蚁数科",
       "category": "tool",
@@ -2057,6 +2031,58 @@
       ],
       "detail_slug": "0187mkat",
       "added": "2027-01-01"
+    },
+    {
+      "name": "Zapier MCP（成功工具调用限时免费）",
+      "vendor": "Zapier",
+      "category": "tool",
+      "free_type": "限时活动",
+      "quota": "成功 MCP 工具调用免费、不扣 Tasks 额度，至美东时间 2027-01-05 12:00（北京时间 01-06 01:00）；之后每次计 1 Task，构建与测试不扣费。",
+      "validity": "2027-01-05",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://zapier.com/mcp",
+      "intel_url": "https://zapier.com/mcp",
+      "signup": "",
+      "modality": "MCP 工具调用（10,000+ 应用、90,000+ 触发器与动作）",
+      "last_verified": "2027-01-02",
+      "update_source": "自动更新 2027-01-02（新增扫描：官方 zapier.com/mcp FAQ 一手确认 01-05 起按 Tasks 计费）",
+      "activity_rules": [
+        "官方 zapier.com/mcp FAQ 原文：Starting at 12 p.m. ET Jan. 5, 2027, successful Zapier MCP tool calls will use 1 task from your plan's allowance. Zapier MCP tool calls are free until then.",
+        "官方同页说明：通过 Zapier MCP 构建、测试与发布 Next Gen Zap 不消耗 Tasks；此后普通应用动作按 1 Task/次计费，具体扣减以账号套餐为准。",
+        "第三方清单（aihr.wang 1 月版）称免费版与试用账号每天最多 250 次成功调用，官方页面未直接标注该数字，以账号实际额度为准。"
+      ],
+      "detail_slug": "0190blbl",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "CodSpeed（Hobby 每月 $50 性能 Agent 额度）",
+      "vendor": "CodSpeed",
+      "category": "tool",
+      "free_type": "长期免费",
+      "quota": "Hobby 档 $0/月、免绑卡，每月赠 $50 额度供 AI Performance Agent 与 Macro Runner 共用；最多 5 名活跃贡献者，用完暂停至次月重置。",
+      "validity": "",
+      "region": "国际",
+      "gates": [],
+      "note": "",
+      "card_promo": "",
+      "sponsored": false,
+      "entry_url": "https://codspeed.io/pricing",
+      "intel_url": "https://codspeed.io/pricing",
+      "signup": "官网注册 Hobby 免费计划并关联 GitHub 仓库，安装 CodSpeed 后启用 PR 性能检查与 @codspeedbot。",
+      "modality": "AI 性能审查 Agent · PR 性能回归检测 · Macro Runner",
+      "last_verified": "2027-01-02",
+      "update_source": "自动更新 2027-01-02（新增扫描：官方定价页一手确认 Hobby 档 $50/月免费 credits、免绑卡）",
+      "activity_rules": [
+        "官方定价页原文：Hobby $0 /month, Free, no credit card required, $50 in free monthly credits；Macro Runner minutes 与 Performance Agent 共用该额度，用尽后相关用量暂停，次月新额度到账恢复。",
+        "活跃贡献者上限 5 人：按过去 30 天内在启用 CodSpeed 的仓库提交或参与 PR 的人员计；公开仓库仅计有写权限者，机器人不计。",
+        "免费档含 3 个月性能历史、PR 性能检查（CPU/墙钟/内存）与 @codspeedbot 主动优化建议。"
+      ],
+      "detail_slug": "0191urqu",
+      "added": "2027-01-02"
     }
   ],
   "retired": [
@@ -2289,6 +2315,13 @@
       "url": "https://platform.inceptionlabs.ai/",
       "reason": "官方公告 Inception Mercury API 于 2026-12-28 后永久关停，服务及平台数据均不可访问，新账户 1 亿免费 Tokens 随之失效（docs.inceptionlabs.ai/support/wind-down）。",
       "detail_slug": "0121rbso",
+      "legacy_detail_paths": []
+    },
+    {
+      "name": "Sybil（Manifold Labs）",
+      "url": "https://sybil.com/pricing",
+      "reason": "全站开源模型限时免费活动已于太平洋时间 2027-01-01 09:00（北京时间 2027-01-02 01:00）结束；官方定价页已切为付费订阅或按量充值，并明确写明无常驻免费档。",
+      "detail_slug": "0173uves",
       "legacy_detail_paths": []
     }
   ],
@@ -3065,8 +3098,8 @@
     {
       "name": "Inferaft（DeepSeek V4.1 Flash 每日免费网关）",
       "url": "https://inferaft.com/pricing",
-      "reason": "2026-12-29 官方定价页 FAQ 改档：Google 登录可享每日最高 1,000 万 DeepSeek V4.1 Flash tokens（任意 5 小时最高 400 万），至 2027-01-08 UTC，限前 25,000 个工作区且视容量而定，1 月 9 日 UTC 起恢复标准限额；原口径为每日 500 万、至 2027-03-30。仍维持观望：同构聚合网关、仅单模型免费、标准限额与主体披露待观察。",
-      "reviewed_at": "2026-12-29",
+      "reason": "2027-01-02 官方定价页 FAQ 一手纠错：Free daily text tokens ended on December 30, 2026（免费每日文本 Token 已提前 9 天结束），页面数据 freeDaily=null、freeSignupTokens=0，文本请求须用预付费 credits 或订阅；仅剩 Z-Image-Turbo 每日 5 张免费图片（韩国时间零点重置）。此前 12-29 记录的「每日 1,000 万至 2027-01-08」已失效，不进 items，继续观望。",
+      "reviewed_at": "2027-01-02",
       "added": "2026-12-19",
       "detail_slug": "0161tjuk"
     },
@@ -3165,6 +3198,22 @@
       "reviewed_at": "2027-01-01",
       "added": "2027-01-01",
       "detail_slug": "0189hbth"
+    },
+    {
+      "name": "AI API（aiapi.network 19 款 :free 模型限时免费）",
+      "url": "https://aiapi.network/free",
+      "reason": "2027-01-02 新增扫描：官方页一手确认 19 款 :free 文本模型输入输出 $0 至 2027-01-31 23:59 UTC，免绑卡、20 次/分与 4 并发、单次回答上限 16,384 tokens、全账号共享每日预算、限前 100,000 名额。只入观望：同构聚合网关，与已收 OpenRouter / 硅基流动等重叠，共享预算与名额稳定性待观察。",
+      "reviewed_at": "2027-01-02",
+      "added": "2027-01-02",
+      "detail_slug": "0192poyo"
+    },
+    {
+      "name": "Onysoft AI Gateway（38 款模型元旦限免延期）",
+      "url": "https://api.onysoft.com/blog/ucretsiz-yapay-zeka-modelleri-yilbasi",
+      "reason": "2027-01-02 新增扫描：官方博客 12-31 更新确认 38 款模型加 :onysoft 后缀免费至 2027-01-10 23:59（土耳其时间 UTC+3），邮箱/Google/GitHub 验证即可、无需充值；每账号 50 次/日、单次输出至 4,096 tokens，预算耗尽可能提前结束。只入观望：海外小型聚合网关，与已收代表重叠，主体与稳定性待观察。",
+      "reviewed_at": "2027-01-02",
+      "added": "2027-01-02",
+      "detail_slug": "0193qdnu"
     }
   ],
   "hidden": [
